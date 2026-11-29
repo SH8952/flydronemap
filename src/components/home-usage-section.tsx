@@ -25,6 +25,7 @@ import { getTool } from "@/lib/tools";
  *   - 마지막 단계: { title, summary } → 카드 아래 "참고용" 안내 박스.
  * 카드 아이콘·단계 그룹(위치/조건/판단)·관련 링크는 아래 상수로 단계 순서에 맞춰 둔다.
  * 단계를 늘리거나 순서를 바꾸면 이 상수도 messages 와 같이 맞춰야 한다.
+ * 2026-11-29: 모바일에서도 카드를 2열로 배치(스크롤 길이 감소). 마지막 "참고용" 안내 박스는 짝이 없어 계속 한 줄 전체 폭.
  */
 type UsageChip = { level: "ok" | "wn" | "bd" | "tag"; text: string };
 type UsageStep = {
@@ -90,13 +91,13 @@ export async function HomeUsageSection() {
     <section className="flex flex-col gap-4 border-t border-border pt-10">
       <h2 className="text-xl font-semibold tracking-tight">{t("usageTitle")}</h2>
 
-      <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ol className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
         {cards.map((step, i) => {
           const Icon = STEP_ICONS[Math.min(i, STEP_ICONS.length - 1)];
           const phaseIndex = STEP_PHASE[Math.min(i, STEP_PHASE.length - 1)];
           const related = relatedLinks(i);
           return (
-            <li key={i} className="flex flex-col gap-3 rounded-xl border border-border bg-card p-5">
+            <li key={i} className="flex min-w-0 flex-col gap-3 rounded-xl border border-border bg-card p-3.5 sm:p-5">
               <div className="flex items-center justify-between">
                 <span
                   aria-hidden="true"
@@ -112,7 +113,7 @@ export async function HomeUsageSection() {
                   {phaseIndex + 1}. {phases[phaseIndex]}
                 </span>
                 <h3 className="text-[15px] font-semibold text-foreground">{step.title}</h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">{step.summary}</p>
+                <p className="text-[13px] leading-relaxed text-muted-foreground sm:text-sm">{step.summary}</p>
               </div>
 
               {step.chips ? (
