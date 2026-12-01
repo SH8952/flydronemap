@@ -29,6 +29,48 @@ const STATIC_PATHS = [
   ...TOOLS.map((tool) => `/tools/${tool.slug}`),
 ];
 
+/**
+ * 사이트맵 표면 축소 실험(2026-12-01).
+ *
+ * 독일어(de) 상세 페이지(가이드·국가 규정·도구) 중 서치 콘솔에서 아직 한 번도
+ * 크롤링되지 않은 71개("발견됨, 현재 색인이 생성되지 않음")는 사이트맵에서만
+ * 제외한다. 페이지 자체는 그대로 열리고 noindex도 걸지 않으며, 언어 전환·내부
+ * 링크·hreflang도 그대로다. 이미 색인된 아래 21개 상세 페이지와 de의 홈·법적
+ * 페이지·목록 페이지는 계속 사이트맵에 둔다.
+ *
+ * 되돌리는 법: 이 상수와 `isListedInSitemap` 호출 3곳(아래)을 지우면 de 전체가
+ * 다시 사이트맵에 들어간다. 새 de 페이지가 색인되면 아래 Set에 경로를 추가한다.
+ */
+const DE_INDEXED_DETAIL_PATHS = new Set([
+  "/guides/beginner-drone-flying-practice-step-by-step",
+  "/guides/camera-settings-for-flying-in-strong-wind",
+  "/guides/compass-calibration-and-magnetic-interference",
+  "/guides/dew-point-and-drone-lens-fogging",
+  "/guides/do-you-need-drone-insurance-checklist",
+  "/guides/drone-wind-resistance-by-model",
+  "/guides/faa-part-107-explained",
+  "/guides/gps-jamming-and-spoofing-explained-for-drone-pilots",
+  "/guides/gps-multipath-error-explained-for-drone-pilots",
+  "/guides/how-humidity-affects-drone-electronics",
+  "/guides/how-to-extend-drone-flight-time",
+  "/guides/korea-drone-license-and-registration-guide",
+  "/guides/lightning-and-thunderstorm-drone-safety",
+  "/guides/remote-id-requirements-explained",
+  "/guides/return-to-home-settings-explained",
+  "/guides/solar-wind-and-drone-communication-interference",
+  "/guides/temperature-and-drone-battery-performance",
+  "/guides/visibility-and-safe-drone-flight-standards",
+  "/guides/what-is-the-kp-index",
+  "/regulations/es",
+  "/tools/line-of-sight-calculator",
+]);
+
+function isListedInSitemap(locale: string, path: string): boolean {
+  if (locale !== "de") return true;
+  const isDetail = /^\/(guides|regulations|tools)\/[^/]+$/.test(path);
+  return !isDetail || DE_INDEXED_DETAIL_PATHS.has(path);
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   // 정적 페이지·국가 규정 페이지에는 lastModified를 넣지 않는다. 예전에는 빌드할
   // 때마다 "지금"을 넣었는데, 실제 수정과 무관하게 항상 바뀌는 lastmod는 구글이
@@ -38,35 +80,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const changeFrequency: "weekly" | "monthly" =
       path === "" || path === "/guides" ? "weekly" : "monthly";
     const isTool = path.startsWith("/tools");
-    const priority = path === "" ? 1 : path === "/guides" ? 0.7 : isTool ? 0.6 : 0.3;
+    const priority =
+      path === "" ? 1 : path === "/guides" ? 0.7 : isTool ? 0.6 : 0.3;
 
-    return routing.locales.map((locale) => ({
-      url: `${SITE_URL}/${locale}${path}`,
-      changeFrequency,
-      priority,
-      alternates: {
-        languages: languageAlternates(path),
-      },
-    }));
+    return routing.locales
+      .filter((locale) => isListedInSitemap(locale, path))
+      .map((locale) => ({
+        url: `${SITE_URL}/${locale}${path}`,
+        changeFrequency,
+        priority,
+        alternates: {
+          languages: languageAlternates(path),
+        },
+      }));
   });
 
   const guideEntries = routing.locales.flatMap((locale) =>
-    getAllGuidesMeta(locale as Locale).map((guide) => ({
-      url: `${SITE_URL}/${locale}/guides/${guide.slug}`,
-      lastModified: new Date(guide.updatedAt ?? guide.publishedAt),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-      alternates: {
-        languages: languageAlternates(
-          `/guides/${guide.slug}`,
-          getGuideLocales(guide.slug),
-        ),
-      },
-    })),
+    getAllGuidesMeta(locale as Locale)
+      .filter((guide) => isListedInSitemap(locale, `/guides/${guide.slug}`))
+      .map((guide) => ({
+        url: `${SITE_URL}/${locale}/guides/${guide.slug}`,
+        lastModified: new Date(guide.updatedAt ?? guide.publishedAt),
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        alternates: {
+          languages: languageAlternates(
+            `/guides/${guide.slug}`,
+            getGuideLocales(guide.slug),
+          ),
+        },
+      })),
   );
 
   const regulationEntries = routing.locales.flatMap((locale) =>
-    REGULATION_COUNTRIES.map((country) => ({
+    REGULATION_COUNTRIES.filter((country) =>
+      isListedInSitemap(locale, `/regulations/${country.id}`),
+    ).map((country) => ({
       url: `${SITE_URL}/${locale}/regulations/${country.id}`,
       changeFrequency: "monthly" as const,
       priority: 0.5,

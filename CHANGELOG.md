@@ -1,3 +1,13 @@
+## 2026-12-01 — 애드센스 재검토 준비: de 미크롤링 71개 사이트맵 제외(표면 축소 실험) + About에 운영자 드론 장비 소개
+- 배경: exifnd.com 검토 요청이 12/1 거절(사유 동일). FlyDroneMap은 사이트별 제한이 달라 재요청 가능. 프로젝트 공통 작업 대화방의 점검 문서(`adsense-task-flydronemap-2026-12-01`)·3사이트 비교 문서를 참고하되 사용자 위임(모든 내용 Claude 판단)에 따라 아래만 진행.
+- 변경 1 — `src/app/sitemap.ts`(표면 축소 실험): 서치 콘솔 11-27 기준 한 번도 크롤링되지 않은 독일어(de) 상세 페이지 71개(가이드 54·규정 9·도구 8)를 사이트맵에서만 제외. 이미 색인된 de 상세 21개(가이드 19·규정 es·도구 line-of-sight)와 de 홈·법적 페이지·목록 페이지, 다른 4개 언어 전부는 그대로. 사이트맵 510 → 439개. 페이지 자체·noindex·내부 링크·hreflang·언어 전환은 변경 없음(삭제 없음). 가이드 lastmod는 실제 updatedAt이라 손대지 않음.
+- 되돌리는 법: `sitemap.ts` 의 `DE_INDEXED_DETAIL_PATHS`/`isListedInSitemap` 및 호출 3곳 삭제(또는 `git revert <이번 커밋>`). 새 de 페이지가 색인되면 Set에 경로 추가.
+- 변경 2 — About 페이지(`about/page.tsx`, `legal-page.tsx`에 `children` 선택 속성 추가, `messages/{ko,en,ja,es,de}.json`의 `About.description`·`About.gear`): ExifLens About를 레퍼런스로 "운영자의 드론 장비" 섹션(드론·컨트롤러, 드론 액세서리, 함께 쓰는 영상 장비 3개 표, 월 단위 구입 시기, "거쳐 간 장비") 추가, 문의 섹션은 맨 아래. 메타 description 추가. 사용자가 전에 ExifLens About용으로 직접 전달한 구매 내역 중 드론 관련분만 사용했고 비행 횟수·지역 등 확인되지 않은 경험은 쓰지 않음.
+- 검증: `tsc --noEmit`·eslint 0 오류, 5개 언어 JSON 파싱·항목 수·문의 섹션 순서 확인. 로컬 확인 요청: `/ko/about`(5개 언어 모두)·`/sitemap.xml`(<url> 439개).
+- 부작용: de 미크롤링 페이지가 사이트맵 경로로는 더 이상 알려지지 않음(내부 링크·hreflang으로는 계속 발견 가능). About 페이지가 길어짐.
+- 백업: `.backups/backup_20261201_063629_adsense-prep-sitemap-about_사전`.
+- 상태: 푸시 대기(로컬 확인 후).
+
 ## 2026-12-01 — 개발자 전용 모바일(DEV) 전환 버튼 + 푸터를 ExifLens 형식(2단·언어 링크)으로 통일
 - 요청: exiflens에 만든 로컬 전용 PC/모바일 전환 버튼을 FlyDroneMap에도 적용, 푸터는 exifnd.com과 같은 형식으로.
 - 변경 1 — 개발자 전용 버튼(`src/components/dev-viewport-toggle.tsx` 신규): 푸터 방문자 카운터 오른쪽 `모바일 (DEV)`. 누르면 현재 주소를 갤럭시 S24 울트라 크기(412×915) iframe 으로 열어 실제 모바일 폭의 반응형 규칙을 확인, `PC (Esc)`/Esc 로 복귀. `NODE_ENV !== "development"` 면 null 이라 배포본에는 버튼·코드가 없음(배포 빌드 정적 파일에서 해당 문자열 0건 확인). iframe 안에서는 버튼 숨김.
@@ -1682,7 +1692,7 @@
 ## 2026-09-02 — VWorld 서비스URL 수정으로 WMS 503 오류 해결 확인
 
 - 사용자가 브이월드 마이포털 인증키 관리 화면에서 서비스URL을 `https://flydronemap.com`(www 없음) → `https://www.flydronemap.com`으로 수정 완료
-- Claude가 실제 배포 사이트(https://www.flydronemap.com/ko, 인천 지점)에서 Claude in Chrome으로 재검증: 페이지에 로드된 VWorld WMS 타일 72개 전수 조사 결과 전부 정상 로드(complete: true, 256x256, 깨진 이미지 0건) — 지난번 발견된 503 오류가 해결됨을 확인
+- Claude가 실제 배포 사이트(https://www.flydronemap.com/ko, 인천 지점)에서 Claude in Chrome으로 재검증: 페이지에 로드된 VWorld WMS 타일 71개 전수 조사 결과 전부 정상 로드(complete: true, 256x256, 깨진 이미지 0건) — 지난번 발견된 503 오류가 해결됨을 확인
 - 이전 진단(바로 위 항목)에서 추정한 "서비스URL에 www 버전 도메인이 등록되어 있지 않아 Referer 불일치로 거부되었다"는 가설이 사용자의 실제 등록 정보 확인 및 이번 수정으로 사실로 확인됨
 - 코드 변경 없음(VWorld 대시보드 설정 변경 + 실사이트 재검증만 수행) — 공역 레이어 지도 오버레이 기능 정상 복구
 
@@ -1904,7 +1914,7 @@
 ## 2026-09-02 — VWorld 서비스URL 수정으로 WMS 503 오류 해결 확인
 
 - 사용자가 브이월드 마이포털 인증키 관리 화면에서 서비스URL을 `https://flydronemap.com`(www 없음) → `https://www.flydronemap.com`으로 수정 완료
-- Claude가 실제 배포 사이트(https://www.flydronemap.com/ko, 인천 지점)에서 Claude in Chrome으로 재검증: 페이지에 로드된 VWorld WMS 타일 72개 전수 조사 결과 전부 정상 로드(complete: true, 256x256, 깨진 이미지 0건) — 지난번 발견된 503 오류가 해결됨을 확인
+- Claude가 실제 배포 사이트(https://www.flydronemap.com/ko, 인천 지점)에서 Claude in Chrome으로 재검증: 페이지에 로드된 VWorld WMS 타일 71개 전수 조사 결과 전부 정상 로드(complete: true, 256x256, 깨진 이미지 0건) — 지난번 발견된 503 오류가 해결됨을 확인
 - 이전 진단(바로 위 항목)에서 추정한 "서비스URL에 www 버전 도메인이 등록되어 있지 않아 Referer 불일치로 거부되었다"는 가설이 사용자의 실제 등록 정보 확인 및 이번 수정으로 사실로 확인됨
 - 코드 변경 없음(VWorld 대시보드 설정 변경 + 실사이트 재검증만 수행) — 공역 레이어 지도 오버레이 기능 정상 복구
 

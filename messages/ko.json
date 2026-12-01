@@ -520,6 +520,90 @@
   },
   "About": {
     "title": "FlyDroneMap 소개",
+    "description": "FlyDroneMap을 만들고 운영하는 개인 운영자와 직접 구입해 쓰는 드론 장비, 데이터 출처와 정정 원칙을 소개합니다.",
+    "gear": {
+      "heading": "운영자의 드론 장비",
+      "intro": "FlyDroneMap은 사진·영상 촬영에 드론을 쓰는 개인 운영자가 만들고 관리합니다. 아래는 운영자가 직접 구입해 쓰는 드론 관련 장비입니다. 목록에 없는 주변 액세서리도 있습니다.",
+      "columns": {
+        "name": "장비",
+        "use": "용도",
+        "purchased": "구입 시기"
+      },
+      "groups": [
+        {
+          "name": "드론과 컨트롤러",
+          "items": [
+            {
+              "name": "DJI Air 3S",
+              "note": "드론 (플라이 모어 콤보 + DJI RC 2)",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "Sunnylife Metal Control Sticks for DJI RC / RC 2 (red)",
+              "note": "메탈 컨트롤 스틱",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "Sunnylife Silicone Cover for DJI RC 2",
+              "note": "조종기 실리콘 케이스",
+              "date": "2024년 10월"
+            }
+          ]
+        },
+        {
+          "name": "드론 액세서리",
+          "items": [
+            {
+              "name": "Freewell Drones Filter Kit 13 Pack for DJI Air 3S (FW-A3S-PRO)",
+              "note": "ND·PL·UV·LPR·글로우 미스트 1/4 등 13종 드론 필터 키트",
+              "date": "2025년 3월"
+            },
+            {
+              "name": "Sunnylife Carbon Propellers for DJI Air 3S / Air 3",
+              "note": "카본 프로펠러",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "Sunnylife Propeller Holder for DJI Air 3S / Air 3 (orange)",
+              "note": "프로펠러 홀더",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "Sunnylife Landing Gear for DJI Air 3 (orange)",
+              "note": "착륙 다리 확장",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "Sunnylife Multi-Combo Case for DJI Air 3S / Air 3",
+              "note": "배터리 7개 수납 숄더백형 드론 가방",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "Drone LiPo Safe Battery Bag",
+              "note": "배터리 보관용 안전 파우치",
+              "date": "2025년 3월"
+            }
+          ]
+        },
+        {
+          "name": "함께 쓰는 영상 장비",
+          "items": [
+            {
+              "name": "DJI Osmo Pocket 3",
+              "note": "휴대용 짐벌 카메라 (크리에이터 콤보)",
+              "date": "2024년 10월"
+            },
+            {
+              "name": "DJI Osmo Action 4 Adventure Combo",
+              "note": "액션 카메라",
+              "date": "2024년 7월"
+            }
+          ]
+        }
+      ],
+      "previousHeading": "거쳐 간 장비",
+      "previous": "DJI Mini 3 Pro"
+    },
     "sections": [
       {
         "heading": "FlyDroneMap란",

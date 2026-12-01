@@ -520,6 +520,90 @@
   },
   "About": {
     "title": "Acerca de FlyDroneMap",
+    "description": "Conoce a la persona que crea y gestiona FlyDroneMap, el equipo de dron que compra y usa, y cómo se tratan las fuentes de datos y las correcciones.",
+    "gear": {
+      "heading": "El equipo de dron del autor",
+      "intro": "FlyDroneMap está creado y gestionado por una persona que usa drones para trabajos de foto y vídeo. A continuación figura el equipo relacionado con drones que ha comprado y utiliza. Algunos accesorios menores no aparecen en la lista.",
+      "columns": {
+        "name": "Equipo",
+        "use": "Uso",
+        "purchased": "Compra"
+      },
+      "groups": [
+        {
+          "name": "Dron y mando",
+          "items": [
+            {
+              "name": "DJI Air 3S",
+              "note": "Dron (Fly More Combo + DJI RC 2)",
+              "date": "oct 2024"
+            },
+            {
+              "name": "Sunnylife Metal Control Sticks for DJI RC / RC 2 (red)",
+              "note": "Palancas de control de metal",
+              "date": "oct 2024"
+            },
+            {
+              "name": "Sunnylife Silicone Cover for DJI RC 2",
+              "note": "Funda de silicona para el mando",
+              "date": "oct 2024"
+            }
+          ]
+        },
+        {
+          "name": "Accesorios del dron",
+          "items": [
+            {
+              "name": "Freewell Drones Filter Kit 13 Pack for DJI Air 3S (FW-A3S-PRO)",
+              "note": "Kit de 13 filtros para dron: ND, PL, UV, LPR, Glow Mist 1/4 y más",
+              "date": "mar 2025"
+            },
+            {
+              "name": "Sunnylife Carbon Propellers for DJI Air 3S / Air 3",
+              "note": "Hélices de carbono",
+              "date": "oct 2024"
+            },
+            {
+              "name": "Sunnylife Propeller Holder for DJI Air 3S / Air 3 (orange)",
+              "note": "Soporte para hélices",
+              "date": "oct 2024"
+            },
+            {
+              "name": "Sunnylife Landing Gear for DJI Air 3 (orange)",
+              "note": "Tren de aterrizaje extendido",
+              "date": "oct 2024"
+            },
+            {
+              "name": "Sunnylife Multi-Combo Case for DJI Air 3S / Air 3",
+              "note": "Bolso de hombro para dron con espacio para 7 baterías",
+              "date": "oct 2024"
+            },
+            {
+              "name": "Drone LiPo Safe Battery Bag",
+              "note": "Bolsa de seguridad para guardar baterías",
+              "date": "mar 2025"
+            }
+          ]
+        },
+        {
+          "name": "Equipo de vídeo complementario",
+          "items": [
+            {
+              "name": "DJI Osmo Pocket 3",
+              "note": "Cámara con estabilizador de mano (Creator Combo)",
+              "date": "oct 2024"
+            },
+            {
+              "name": "DJI Osmo Action 4 Adventure Combo",
+              "note": "Cámara de acción",
+              "date": "jul 2024"
+            }
+          ]
+        }
+      ],
+      "previousHeading": "Equipo anterior",
+      "previous": "DJI Mini 3 Pro"
+    },
     "sections": [
       {
         "heading": "Qué es FlyDroneMap",
