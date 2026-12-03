@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
+import { createPortal } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import { formatWindMs } from "@/lib/wind-units";
 import {
@@ -12,6 +13,7 @@ import {
   Radio,
   ShieldAlert,
   Loader2,
+  X,
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -248,6 +250,21 @@ export function DroneDashboard({
     id: string;
     zones: StaticZone[];
   } | null>(null);
+  // 정적 구역 나라(싱가포르·대만·필리핀·인도·일본)의 긴 안내·출처 문구를 담은 '자세히 보기' 모달.
+  const [staticDetailOpen, setStaticDetailOpen] = useState(false);
+  useEffect(() => {
+    if (!staticDetailOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setStaticDetailOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [staticDetailOpen]);
   // 접속 직후 IP 기반 자동 위치 감지가 거의 항상 실행되므로(아래 useEffect),
   // 기본값을 true로 두어 첫 렌더부터 로딩 스켈레톤(최종 대시보드와 비슷한 높이)이
   // 보이게 한다 — false로 시작하면 "검색해주세요" 문구(매우 작음) → 로딩 스피너
@@ -1412,14 +1429,60 @@ export function DroneDashboard({
               <>
                 {selectedStaticCountry.approximate ? (
                   <p className="mt-2 text-xs font-medium leading-snug text-amber-600 dark:text-amber-400">
-                    {t("staticAirspaceApproxNotice")}
+                    {t(
+                      selectedStaticCountry.id === "jp"
+                        ? "staticAirspaceApproxNoticeJp"
+                        : "staticAirspaceApproxNotice",
+                    )}
                   </p>
                 ) : null}
-                <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
-                  {t(`staticAirspaceNotes.${selectedStaticCountry.id}`)}
-                </p>
+                {/* 긴 국가별 안내·출처 문구는 카드 높이가 커지지 않도록 모달로 보여준다. */}
+                <button
+                  type="button"
+                  onClick={() => setStaticDetailOpen(true)}
+                  className="mt-3 block text-xs font-medium text-primary underline underline-offset-2"
+                >
+                  {t("staticAirspaceMoreButton")}
+                </button>
+                {staticDetailOpen
+                  ? createPortal(
+                      <div
+                        className="fixed inset-0 z-[2000] flex items-center justify-center bg-black/60 p-4"
+                        onClick={() => setStaticDetailOpen(false)}
+                      >
+                        <div
+                          role="dialog"
+                          aria-modal="true"
+                          aria-label={t("staticAirspaceDetailTitle", {
+                            country: countryDisplayName ?? "",
+                          })}
+                          className={cn(
+                            "max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-lg border border-border bg-background p-5 text-pretty shadow-xl",
+                            locale === "ko" && "break-keep",
+                          )}
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          <div className="mb-3 flex items-start justify-between gap-3">
+                            <h2 className="text-base font-semibold">
+                              {t("staticAirspaceDetailTitle", {
+                                country: countryDisplayName ?? "",
+                              })}
+                            </h2>
+                            <button
+                              type="button"
+                              autoFocus
+                              onClick={() => setStaticDetailOpen(false)}
+                              aria-label={t("staticAirspaceDetailClose")}
+                              className="rounded p-1 text-muted-foreground hover:bg-muted"
+                            >
+                              <X className="size-4" />
+                            </button>
+                          </div>
+                          <p className="text-xs leading-relaxed text-muted-foreground">
+                            {t(`staticAirspaceNotes.${selectedStaticCountry.id}`)}
+                          </p>
                 {selectedStaticCountry.id === "sg" ? (
-                  <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
                     Contains information from &quot;Prohibited Drone flying
                     areas at NParks Nature Reserves, Nature Parks and
                     Gardens&quot; and &quot;Protected Area under Section 7 Air
@@ -1437,7 +1500,7 @@ export function DroneDashboard({
                   </p>
                 ) : null}
                 {selectedStaticCountry.id === "jp" ? (
-                  <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
                     出典：
                     <a
                       href="https://www.e-stat.go.jp/"
@@ -1450,13 +1513,46 @@ export function DroneDashboard({
                     （総務省統計局）「令和2年国勢調査 人口集中地区境界データ」を加工して作成。
                   </p>
                 ) : null}
+                          <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                            {t("airspaceSourcesNote")}
+                          </p>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="mt-4"
+                            onClick={() => setStaticDetailOpen(false)}
+                          >
+                            {t("staticAirspaceDetailClose")}
+                          </Button>
+                        </div>
+                      </div>,
+                      document.body,
+                    )
+                  : null}
               </>
-            ) : null}
-            <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
-              {t("airspaceSourcesNote")}
-            </p>
+            ) : (
+              <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+                {t("airspaceSourcesNote")}
+              </p>
+            )}
+            {/* 정적 구역 나라: 두 버튼을 한 줄에 나란히(좁으면 자연스럽게 줄바꿈).
+                그 외 나라는 `contents` 로 기존 배치를 그대로 유지한다. */}
+            <div
+              className={
+                selectedStaticCountry ? "mt-3 flex flex-wrap gap-2" : "contents"
+              }
+            >
             {priorityRegulationId && regulationOfficialUrl ? (
-              <Button variant="outline" size="sm" className="mt-3" asChild>
+              <Button
+                variant="outline"
+                size="sm"
+                className={
+                  selectedStaticCountry
+                    ? "flex-1 whitespace-nowrap px-2"
+                    : "mt-3"
+                }
+                asChild
+              >
                 <a
                   href={regulationOfficialUrl}
                   target="_blank"
@@ -1470,7 +1566,12 @@ export function DroneDashboard({
             ) : null}
 
             {selectedStaticCountry?.officialMapUrl ? (
-              <Button variant="outline" size="sm" className="mt-3" asChild>
+              <Button
+                variant="outline"
+                size="sm"
+                className="flex-1 whitespace-nowrap px-2"
+                asChild
+              >
                 <a
                   href={selectedStaticCountry.officialMapUrl}
                   target="_blank"
@@ -1482,6 +1583,7 @@ export function DroneDashboard({
                 </a>
               </Button>
             ) : null}
+            </div>
 
             {!selectedWmsCountry &&
             !selectedStaticCountry &&

@@ -301,7 +301,7 @@
     "weatherModelNote": "modellbasierte Momentanwerte",
     "kpFeedNote": "geschätzter planetarer K-Index",
     "kpStaleWarning": "Der letzte Kp-Wert ist älter als 3 Stunden und spiegelt die aktuelle Lage möglicherweise nicht wider. Bitte später erneut prüfen.",
-    "airspaceSourcesNote": "Quellen der Luftraumebenen: FAA UAS Facility Map (USA), ENAIRE (ES), DIPUL (DE), BAZL/swisstopo (CH), DGAC/IGN (FR), data.gov.sg (SG), CAA (TW), OurAirports (PH/IN, Näherung), e-Stat (JP, dicht besiedelte Gebiete), VWorld (KR). Nur zur Orientierung – vor dem Flug in der offiziellen App oder Karte prüfen.",
+    "airspaceSourcesNote": "Quellen der Luftraumebenen: FAA UAS Facility Map (USA), ENAIRE (ES), DIPUL (DE), BAZL/swisstopo (CH), DGAC/IGN (FR), data.gov.sg (SG), CAA (TW), OurAirports (PH/IN/JP, Flughafenumgebung, Näherung), e-Stat (JP, dicht besiedelte Gebiete), VWorld (KR). Nur zur Orientierung – vor dem Flug in der offiziellen App oder Karte prüfen.",
     "wmsAirspaceCategories": {
       "chZone": "Drohnen-Einschränkungsgebiet",
       "frProhibited": "Flug verboten *",
@@ -337,17 +337,25 @@
       "inRed5": "Innerhalb von 5 km um einen Flughafen (Näherung · vermutete rote Zone)",
       "inYellow58": "Gelbe Zone 5–8 km vom Flughafen (Näherung · Luftraumkarte Indien 2021)",
       "inYellow812": "Gelbe Zone 8–12 km vom Flughafen, über 200 ft (Näherung)",
-      "jpDid": "Dicht besiedeltes Gebiet (DID) – Flug nur mit Erlaubnis/Genehmigung (nur zur Orientierung)"
+      "jpDid": "Dicht besiedeltes Gebiet (DID) – Flug nur mit Erlaubnis/Genehmigung (nur zur Orientierung)",
+      "jpAirApproach": "Anflugfläche des Flughafens (Näherung · Genehmigung oberhalb der Fläche nötig)",
+      "jpAirHorizontal": "Horizontalfläche des Flughafens (Näherung · Genehmigung über 45 m nötig)",
+      "jpAirConical": "Kegelfläche des Flughafens (Näherung · Genehmigung oberhalb der Fläche nötig)",
+      "jpAirExtApproach": "Verlängerte Anflugfläche des Flughafens (Näherung · Genehmigung oberhalb der Fläche nötig)"
     },
     "staticAirspaceNotes": {
       "sg": "Diese Karte zeigt nur zwei offene Datensätze der Regierung Singapurs: die Drohnenverbotsgebiete der NParks (Daten von Okt. 2025) und die Schutzgebiete nach Abschnitt 7 des Air Navigation Act (Daten von Apr. 2024). Die 5-km-Zonen um Flughäfen, genehmigungspflichtige Gebiete und vorübergehende Beschränkungsgebiete sind nicht enthalten; prüfe daher immer die OneMap-Drohnenabfrage, auf die die CAAS verweist. Diese Website ist kein offizieller Dienst der Regierung Singapurs und wird von keiner Behörde unterstützt.",
       "tw": "Diese Karte basiert auf der Datei (KML) vom April 2024 mit Verbots- und Beschränkungsgebieten der taiwanischen Zivilluftfahrtverwaltung (CAA). Von Landkreisen oder Städten festgelegte Gebiete und spätere Änderungen sind möglicherweise nicht enthalten, und die genauen Abstände und Höhenregeln je Zone müssen in den CAA-Bekanntmachungen geprüft werden. Aktuelle Informationen findest du über die Luftraumabfrage im CAA-Drohnenportal.",
       "ph": "Dies ist keine offizielle Zonenkarte. Sie wendet die Vorgabe aus dem CAAP-Hinweis der Philippinen („keine Drohnen im Umkreis von 10 km um einen Flughafen“) auf Flughafenkoordinaten von OurAirports (gemeinfrei) an. Der Hinweis nennt weder die betroffenen Flughäfen noch den Bezugspunkt der Entfernung, daher können die tatsächlichen Zonen abweichen; Militäranlagen und andere Verbotsgebiete sind nicht enthalten. Prüfe vor dem Flug immer die offiziellen Hinweise der CAAP.",
       "in": "Dies ist keine offizielle Zonenkarte. Sie nähert die gelben Zonen aus der indischen Luftraumkarten-Mitteilung von 2021 (5–8 km und 8–12 km vom Flughafenrand) mit Start- und Landebahn- bzw. Flughafenkoordinaten von OurAirports (gemeinfrei) an. Für den inneren Bereich nennt die Mitteilung keinen Radius, daher ist alles innerhalb von 5 km als vermutete rote Zone markiert; Grenzgebiete, Militäranlagen und andere rote Zonen sowie Änderungen seit 2021 sind nicht enthalten. Prüfe immer die offizielle DGCA-Digital-Sky-Luftraumkarte.",
-      "jp": "Nur zur Orientierung. Dies ist eine vereinfachte Kopie der Grenzen der dicht besiedelten Gebiete (DID) aus Japans Volkszählung 2020, veröffentlicht vom Statistikbüro Japans (MIC). Sie kann von den Gebieten abweichen, in denen tatsächlich eine Genehmigung nötig ist, und taugt nicht für rechtliche Einschätzungen. Luftraum rund um Flughäfen, Flugverbotszonen und andere Beschränkungen sind nicht enthalten – prüfen Sie vor dem Flug die Karte der Geospatial Information Authority, DIPS und andere offizielle Quellen. Diese Website ist kein offizieller Dienst der japanischen Regierung und wird von keiner Behörde unterstützt."
+      "jp": "Dicht besiedelte Gebiete (DID) sind eine vereinfachte Kopie der Grenzen aus Japans Volkszählung 2020 des Statistikbüros (MIC), nur zur Orientierung; sie können von den Gebieten abweichen, in denen tatsächlich eine Genehmigung nötig ist, und taugen nicht für rechtliche Einschätzungen. Die Bereiche um Flughäfen sind keine offizielle Karte, sondern Näherungen, berechnet aus Flughafen- und Bahnkoordinaten von OurAirports (gemeinfrei) und den Maßen der Durchführungsverordnung zum Luftfahrtgesetz (Radius der Horizontalfläche, Anflugfläche usw.). Eine Genehmigung ist im Luftraum oberhalb jeder Fläche nötig, und die Höhe der Fläche ist ortsabhängig (die Horizontalfläche liegt bei 45 m); fragen Sie den Flughafenbetreiber nach der erlaubten Flughöhe. Die Breiten der Anflugflächen sind Annahmen; Stützpunkte der Selbstverteidigungsstreitkräfte/US-Streitkräfte und Heliports sind nicht enthalten. Rund um die Flughäfen New Chitose, Narita, Haneda, Chubu, Kansai, Itami, Fukuoka und Naha gilt nach dem Gesetz zum Verbot kleiner unbemannter Fluggeräte grundsätzlich ein Flugverbot, mit Zustimmung des Betreibers oder Voranmeldung; diese Bereiche sind auf der Karte nicht eingezeichnet. Prüfen Sie immer die Karte der Geospatial Information Authority, DIPS und andere offizielle Quellen. Diese Website ist kein offizieller Dienst der japanischen Regierung und wird von keiner Behörde unterstützt."
     },
     "staticAirspacePartialNotice": "Dieser Ort liegt nicht in den hier enthaltenen Zonendaten. Die Daten decken nur einige Zonen ab; das bedeutet nicht, dass es keine Beschränkungen gibt. Prüfe immer die offizielle Karte.",
     "staticAirspaceApproxNotice": "Die Ebene dieses Landes ist keine offizielle Zonenkarte, sondern eine Näherung aus Flughafenkoordinaten und den veröffentlichten Regelabständen.",
+    "staticAirspaceApproxNoticeJp": "Die Luftraumebenen um Flughäfen in Japan sind keine offizielle Karte, sondern Näherungen aus Flughafenkoordinaten und den Zahlen der Vorschriften (DID sind eine vereinfachte Kopie von MIC-Daten, nur zur Orientierung).",
+    "staticAirspaceMoreButton": "Details und Quellen anzeigen",
+    "staticAirspaceDetailTitle": "Zu den Luftraumdaten für {country}",
+    "staticAirspaceDetailClose": "Schließen",
     "airspaceDisclaimerStaticGeneric": "Referenzinformation mit Näherungszonen, keine Rechtsberatung. Prüfen Sie vor jedem Flug die Regeln bei der Luftfahrtbehörde von {country} und in der offiziellen Drohnenkarte.",
     "staticCountryNames": {
       "in": {

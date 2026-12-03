@@ -36,6 +36,18 @@
  *   법적 판단용이 아니므로 화면에는 '참고용'으로만 보여준다.) 공항 주변 공역은 포함되지 않는다.
  *   출처는 e-Stat이며 '가공해서 작성'했음과 정부 보증이 아님을 화면에 함께 표기한다.
  *   파일이 커서(전국 약 5MB) 선택 위치 주변 도도부현 파일만 받는다 — `shards` 참고.
+ *
+ * [일본 JP — 공항 주변 근사 구역(approximate: true), 2026-12-03 추가]
+ *   일본은 공항 주변 공역(제한표면)을 내려받을 수 있는 공식 지오데이터가 없다(국토교통성은 PDF·화면 지도만 제공).
+ *   그래서 OurAirports(퍼블릭 도메인)의 공항 기준점·활주로 끝점과 航空法施行規則의 수치로 계산했다
+ *   (`public/airspace/jp-airport-zones.json`, 공항 85곳 — 정기편 공항만; `extraDataUrls` 로 일본이면 항상 함께 받는다).
+ *   - 착륙대 등급: 활주로 길이로 결정(제75조 제2항), 수평표면 반경은 등급별(제3조, 높이 45m).
+ *   - 진입표면: 활주로 끝+60m 지점에서 3,000m 앞까지, 3,000m 지점 폭 좌우 600m(경사 1/50). 시작 폭은 코드 번호별 착륙대
+ *     규격(제79조)에서 A~D=280m, 나머지=150m 로 가정(계기착륙·정밀진입 여부는 공개 데이터가 없어 알 수 없음).
+ *   - 연장진입·원추표면(도쿄·나리타·주부·간사이·정령공항 16곳, 국토교통성 가이드라인 기준): 무인기 허가 상한 150m 에
+ *     닿는 곳까지만 그린다(연장진입 7,500m, 원추 수평표면 반경+5,250m, 최대 16,500m).
+ *   - 허가가 필요한 것은 표면의 '상공'(施行規則 제236조의71)이고 허가 가능한 높이는 장소마다 달라 화면에 문의 안내를 함께 쓴다.
+ *   - 8개 주요 공항의 소형무인기등비행금지법 구역(약 1km)과 자위대·미군 기지·헬리포트는 포함하지 않는다.
  */
 import { getCountryCode } from "@/lib/country-info";
 
@@ -58,6 +70,8 @@ export type StaticAirspaceCountryDef = {
    * margin(도)만큼 넓힌 상자가 선택 위치를 포함하는 조각만 내려받는다.
    */
   shards?: { margin: number; bboxes: Record<string, [number, number, number, number]> };
+  /** 조각 파일과 별도로, 이 나라이면 항상 함께 받는 전국 단위 파일(일본 공항 주변 근사 구역). */
+  extraDataUrls?: string[];
   /** 같은 이름의 구역이 여러 분류에 걸리면 앞쪽(우선순위 높은) 분류만 보여준다. */
   categories: StaticAirspaceCategoryDef[];
   /** 지도 우하단 출처 표기(HTML, Leaflet attribution 형식). */
@@ -126,9 +140,17 @@ export const STATIC_AIRSPACE_COUNTRIES: StaticAirspaceCountryDef[] = [
     id: "jp",
     countryCodes: ["JP"],
     dataUrl: `/airspace/jp-did/{shard}.json?v=${DATA_VERSION}`,
-    categories: [{ id: "jpDid", color: "#6366f1" }],
+    approximate: true,
+    extraDataUrls: [`/airspace/jp-airport-zones.json?v=${DATA_VERSION}`],
+    categories: [
+      { id: "jpAirApproach", color: "#dc2626" },
+      { id: "jpAirHorizontal", color: "#f97316" },
+      { id: "jpAirConical", color: "#f59e0b" },
+      { id: "jpAirExtApproach", color: "#eab308" },
+      { id: "jpDid", color: "#6366f1" },
+    ],
     mapAttribution:
-      '「<a href="https://www.e-stat.go.jp/" target="_blank" rel="noopener noreferrer">政府統計の総合窓口(e-Stat)</a>」(総務省統計局)の令和2年国勢調査 人口集中地区境界データを加工して作成',
+      '「<a href="https://www.e-stat.go.jp/" target="_blank" rel="noopener noreferrer">政府統計の総合窓口(e-Stat)</a>」(総務省統計局)の令和2年国勢調査 人口集中地区境界データを加工して作成. Airport-vicinity zones: approximate, computed from <a href="https://ourairports.com/" target="_blank" rel="noopener noreferrer">OurAirports</a> (public domain) and 航空法施行規則',
     officialMapUrl:
       "https://maps.gsi.go.jp/#8/35.556250/139.731674/&base=std&ls=std%7Cdid2020%7Ckokuarea&blend=0&disp=111&lcd=kokuarea",
     shards: {
@@ -243,14 +265,18 @@ async function loadShardCodes(
   country: StaticAirspaceCountryDef,
   codes: string[],
 ): Promise<StaticZone[] | null> {
-  const parts = await Promise.all(
-    codes.map((code) =>
+  const parts = await Promise.all([
+    ...codes.map((code) =>
       fetchZoneFile(
         `${country.id}:${code}`,
         country.dataUrl.replace("{shard}", code),
       ),
     ),
-  );
+    // 조각과 상관없이 항상 받는 전국 단위 파일(있을 때만).
+    ...(country.extraDataUrls ?? []).map((url, i) =>
+      fetchZoneFile(`${country.id}:extra${i}`, url),
+    ),
+  ]);
   if (parts.some((z) => z === null)) return null;
   return parts.flatMap((z) => z ?? []);
 }
