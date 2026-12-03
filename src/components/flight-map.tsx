@@ -59,6 +59,13 @@ export type AirspaceOverlayLayer = {
   attribution?: string;
 };
 
+/** 정적 데이터 방식 공역(싱가포르·대만 — src/lib/static-airspace.ts)을 분류별로 묶은 다각형. */
+export type StaticZoneMapLayer = {
+  id: string;
+  color: string;
+  positions: [number, number][][][];
+};
+
 type FlightMapProps = {
   latitude: number;
   longitude: number;
@@ -78,7 +85,22 @@ type FlightMapProps = {
   /** Arbitrary UI (e.g. the layer toggle panel) absolutely positioned on top
    * of the map, inside the same relative wrapper. */
   mapOverlay?: ReactNode;
+  /** 정적 구역 데이터(싱가포르·대만)를 지도에 색 다각형으로 그린다. 클릭은 지도로 통과시킨다. */
+  staticZoneLayers?: StaticZoneMapLayer[];
+  /** staticZoneLayers 의 데이터 출처 표기(HTML, Leaflet attribution 형식). */
+  staticZoneAttribution?: string;
 };
+
+function AddAttribution({ text }: { text: string }) {
+  const map = useMap();
+  useEffect(() => {
+    map.attributionControl.addAttribution(text);
+    return () => {
+      map.attributionControl.removeAttribution(text);
+    };
+  }, [map, text]);
+  return null;
+}
 
 function RecenterOnChange({ lat, lon }: { lat: number; lon: number }) {
   const map = useMap();
@@ -118,6 +140,8 @@ export function FlightMap({
   clickHintText,
   airspaceOverlayLayers,
   mapOverlay,
+  staticZoneLayers,
+  staticZoneAttribution,
 }: FlightMapProps) {
   const zoneColor = restricted ? "#ef4444" : "#3b82f6";
 
@@ -157,6 +181,25 @@ export function FlightMap({
               />
             ))
           : null}
+
+        {staticZoneLayers?.map((layer) =>
+          layer.positions.length > 0 ? (
+            <Polygon
+              key={`static-${layer.id}`}
+              positions={layer.positions}
+              pathOptions={{
+                color: layer.color,
+                weight: 1,
+                fillColor: layer.color,
+                fillOpacity: 0.22,
+                interactive: false,
+              }}
+            />
+          ) : null,
+        )}
+        {staticZoneLayers && staticZoneAttribution ? (
+          <AddAttribution text={staticZoneAttribution} />
+        ) : null}
 
         {airspaceOverlayLayers?.map((layer) => {
           const url = layer.wmsUrl ?? VWORLD_WMS_URL;

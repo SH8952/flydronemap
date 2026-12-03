@@ -1,4 +1,5 @@
 import { iso1A2Code } from "@rapideditor/country-coder";
+import type { RegulationCountryId } from "@/lib/country-regulations";
 
 /**
  * 좌표(lat/lon)를 ISO 3166-1 alpha-2 국가 코드(예: "KR")로 변환한다.
@@ -18,34 +19,48 @@ export function getCountryCode(
 ): string | undefined {
   try {
     const code = iso1A2Code([longitude, latitude]);
+    // 홍콩은 기본 판정에서 중국(CN)으로 묶여 나온다. 홍콩만 별도 규정 항목(hk)이
+    // 있으므로 영토 단위 판정이 HK 일 때만 HK 로 돌려준다(본토·마카오는 CN 그대로,
+    // 푸에르토리코·괌 등 미국 영토도 기존처럼 US 로 유지). 2026-12-03 추가.
+    if (
+      code === "CN" &&
+      iso1A2Code([longitude, latitude], { level: "territory" }) === "HK"
+    ) {
+      return "HK";
+    }
     return code ?? undefined;
   } catch {
     return undefined;
   }
 }
 
-/** 이 사이트가 국가별 규정 카탈로그(country-regulations.ts)를 갖춘 10개국. */
-const PRIORITY_COUNTRY_CODES = new Set(["US", "KR", "JP", "ES", "DE", "FR", "CH", "GB", "CA", "AU"]);
+/** 이 사이트가 국가별 규정 카탈로그(country-regulations.ts)를 갖춘 15개국(2026-12-03 아시아 5개국 추가). */
+const PRIORITY_COUNTRY_CODES = new Set([
+  "US",
+  "KR",
+  "JP",
+  "ES",
+  "DE",
+  "FR",
+  "CH",
+  "GB",
+  "CA",
+  "AU",
+  "TH",
+  "TW",
+  "SG",
+  "PH",
+  "HK",
+]);
 
-/** ISO 국가 코드가 규정 카탈로그를 갖춘 10개국(미국/한국/일본/스페인/독일/프랑스/스위스/영국/캐나다/호주) 중
- * 하나인지 확인하고, 맞다면 country-regulations.ts의 소문자 id로 변환한다. */
+/** ISO 국가 코드가 규정 카탈로그를 갖춘 국가 중 하나인지 확인하고, 맞다면 country-regulations.ts의 소문자 id로 변환한다. */
 export function toPriorityRegulationId(
   countryCode: string | undefined,
-): "us" | "kr" | "jp" | "es" | "de" | "fr" | "ch" | "gb" | "ca" | "au" | undefined {
+): RegulationCountryId | undefined {
   if (!countryCode) return undefined;
   const upper = countryCode.toUpperCase();
   if (!PRIORITY_COUNTRY_CODES.has(upper)) return undefined;
-  return upper.toLowerCase() as
-    | "us"
-    | "kr"
-    | "jp"
-    | "es"
-    | "de"
-    | "fr"
-    | "ch"
-    | "gb"
-    | "ca"
-    | "au";
+  return upper.toLowerCase() as RegulationCountryId;
 }
 
 /**

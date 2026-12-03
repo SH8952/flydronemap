@@ -106,7 +106,7 @@ export default async function RegulationsIndexPage({
         ))}
       </div>
 
-      {/* 2026-12-03 국가 비교표: 10개국의 등록·조종 자격·고도 제한 핵심 3가지를 나란히 요약(새 URL 없이 기존 목록 페이지 안에 배치).
+      {/* 2026-12-03 국가 비교표: 등록된 모든 국가의 등록·조종 자격·고도 제한 핵심 3가지를 나란히 요약(새 URL 없이 기존 목록 페이지 안에 배치).
           값은 messages의 Regulations.compare(각 국가 페이지에 이미 공식 자료로 확인해 둔 내용 기준). 되돌리려면 이 섹션과 compare 키를 제거. */}
       <section className="flex flex-col gap-3">
         <h2 className="text-xl font-semibold tracking-tight">

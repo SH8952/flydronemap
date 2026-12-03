@@ -30,7 +30,12 @@ export type RegulationCountryId =
   | "ch"
   | "gb"
   | "ca"
-  | "au";
+  | "au"
+  | "th"
+  | "tw"
+  | "sg"
+  | "ph"
+  | "hk";
 
 export type RegulationLinkKey =
   | "official"
@@ -232,6 +237,62 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
       },
     ],
   },
+  // 2026-12-03 1차 확대(아시아 여행 인기국). 지도 데이터는 없어 요약·핵심 규정·체크리스트·공식 링크만 제공.
+  // 사이트맵에는 ko·en만 포함(sitemap.ts의 NEW_REGULATION_IDS).
+  {
+    id: "th",
+    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    hasMapData: false,
+    capital: { latitude: 13.7563, longitude: 100.5018 },
+    links: [
+      { key: "official", url: "https://www.caat.or.th" },
+      { key: "registration", url: "https://uasportal.caat.or.th" },
+      { key: "flightApproval", url: "https://anyregis.nbtc.go.th" },
+    ],
+  },
+  {
+    id: "tw",
+    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    hasMapData: false,
+    capital: { latitude: 25.033, longitude: 121.5654 },
+    links: [
+      { key: "official", url: "https://www.caa.gov.tw/article.aspx?a=188&lang=1" },
+      { key: "registration", url: "https://drone.caa.gov.tw/en-US" },
+    ],
+  },
+  {
+    id: "sg",
+    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    hasMapData: false,
+    capital: { latitude: 1.3521, longitude: 103.8198 },
+    links: [
+      { key: "official", url: "https://www.caas.gov.sg/unmanned-aircraft/" },
+      { key: "registration", url: "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/" },
+      { key: "airspaceMap", url: "https://www.caas.gov.sg/unmanned-aircraft/no-fly-zones-and-ua-flying-areas/" },
+    ],
+  },
+  {
+    id: "ph",
+    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    hasMapData: false,
+    capital: { latitude: 14.5995, longitude: 120.9842 },
+    links: [
+      { key: "official", url: "https://www.caap.gov.ph/rpas-regulations/" },
+      { key: "registration", url: "https://caap.gov.ph/rpa-registration-2" },
+      { key: "flightApproval", url: "https://www.caap.gov.ph/types-of-operations/" },
+    ],
+  },
+  {
+    id: "hk",
+    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    hasMapData: false,
+    capital: { latitude: 22.3193, longitude: 114.1694 },
+    links: [
+      { key: "official", url: "https://www.cad.gov.hk/english/sua_overview_regulatoryreq.html" },
+      { key: "registration", url: "https://esua.cad.gov.hk/web/?lang=en_US" },
+      { key: "airspaceMap", url: "https://esua.cad.gov.hk/web/droneMap?lang=en_US" },
+    ],
+  },
 ];
 
 export function getRegulationCountry(
@@ -258,6 +319,12 @@ export const REGULATIONS_VERIFIED_ON_BY_COUNTRY: Partial<
 > = {
   fr: "2026-11-02",
   ch: "2026-11-02",
+  // 2026-12-03: 1차 확대 5개국(각 공식 페이지를 이 날짜에 직접 열어 확인하고 작성)
+  th: "2026-12-03",
+  tw: "2026-12-03",
+  sg: "2026-12-03",
+  ph: "2026-12-03",
+  hk: "2026-12-03",
 };
 
 export function getRegulationVerifiedOn(id: RegulationCountryId): string {
@@ -322,5 +389,35 @@ export const REGULATION_SOURCES: Record<
     { name: "CASA — Drone weight categories and requirements", url: "https://www.casa.gov.au/drones/operator-accreditation-certificate/drone-weight-categories-and-requirements" },
     { name: "CASA — Flying near airports", url: "https://www.casa.gov.au/drones/drone-rules/flying-near-airports" },
     { name: "CASA — Registration", url: "https://www.casa.gov.au/knowyourdrone/registration" },
+  ],
+  th: [
+    { name: "Thailand Government — Flying a Drone in Thailand: Updated Guide for Tourists (from 6 Feb 2026)", url: "https://thailand.go.th/issue-focus-detail/flying-a-drone-in-thailand--updated-guide-for-tourists-from-6-feb-2026" },
+    { name: "Thailand Government — Updated Guide for Tourists Regarding Flying a Drone in Thailand", url: "https://thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand" },
+    { name: "Tourism Authority of Thailand (TAT) — Flying a Drone in Thailand: Updated Guide for Tourists", url: "https://www.tatnews.org/2026/06/flying-a-drone-in-thailand-updated-guide-for-tourists/" },
+  ],
+  tw: [
+    { name: "交通部民用航空局 — 無人機專區", url: "https://www.caa.gov.tw/article.aspx?a=188&lang=1" },
+    { name: "民航局 — 第99條之14 遙控無人機操作規範", url: "https://www.caa.gov.tw/article.aspx?a=2430&lang=1" },
+    { name: "民航局 — 第99條之12 外國人", url: "https://www.caa.gov.tw/article.aspx?a=2428&lang=1" },
+    { name: "民航局 — 第99條之13 活動區域", url: "https://www.caa.gov.tw/article.aspx?a=2429&lang=1" },
+    { name: "民航局 — 第118條之1~之3 罰則", url: "https://www.caa.gov.tw/article.aspx?a=2435&lang=1" },
+    { name: "Remotely Piloted Aircraft Management Information System (CAA)", url: "https://drone.caa.gov.tw/en-US" },
+  ],
+  sg: [
+    { name: "CAAS — Unmanned Aircraft", url: "https://www.caas.gov.sg/unmanned-aircraft/" },
+    { name: "CAAS — Requirements for flying unmanned aircraft", url: "https://www.caas.gov.sg/unmanned-aircraft/requirements-for-flying-ua/" },
+    { name: "CAAS — Operator and activity permits", url: "https://www.caas.gov.sg/unmanned-aircraft/operator-and-activity-permits/" },
+    { name: "CAAS — UA registration and deregistration", url: "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/" },
+  ],
+  ph: [
+    { name: "CAAP — Philippine Civil Aviation Regulations (RPAS)", url: "https://www.caap.gov.ph/rpas-regulations/" },
+    { name: "CAAP — Remotely Piloted Aircraft Registration", url: "https://caap.gov.ph/rpa-registration-2" },
+    { name: "CAAP — Remotely Piloted Aircraft Controller Certificate", url: "https://www.caap.gov.ph/rpa-controller-certificate/" },
+    { name: "CAAP — Types of Operations", url: "https://www.caap.gov.ph/types-of-operations/" },
+  ],
+  hk: [
+    { name: "CAD — Regulatory Requirements (small unmanned aircraft)", url: "https://www.cad.gov.hk/english/sua_overview_regulatoryreq.html" },
+    { name: "CAD — General Safety Guidelines for Flying SUA", url: "https://www.cad.gov.hk/english/sua_safetyreg_safetyguidelines.html" },
+    { name: "CAD — Tips for Visitors", url: "https://cad.gov.hk/english/sua_tipsforvisitors.html" },
   ],
 };

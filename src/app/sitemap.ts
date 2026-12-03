@@ -65,7 +65,22 @@ const DE_INDEXED_DETAIL_PATHS = new Set([
   "/tools/line-of-sight-calculator",
 ]);
 
+/**
+ * 2026-12-03 규정 국가 1차 확대(태국·대만·싱가포르·필리핀·홍콩): 페이지는 5개 언어로 만들되 사이트맵에는
+ * ko·en만 넣어 표면 확대를 줄인다. 색인 상황을 보고 ja·es·de를 추가하려면 이 Set과 아래 조건을 지운다.
+ */
+const NEW_REGULATION_IDS = new Set(["th", "tw", "sg", "ph", "hk"]);
+
 function isListedInSitemap(locale: string, path: string): boolean {
+  const regMatch = path.match(/^\/regulations\/([^/]+)$/);
+  if (
+    regMatch &&
+    NEW_REGULATION_IDS.has(regMatch[1]) &&
+    locale !== "ko" &&
+    locale !== "en"
+  ) {
+    return false;
+  }
   if (locale !== "de") return true;
   const isDetail = /^\/(guides|regulations|tools)\/[^/]+$/.test(path);
   return !isDetail || DE_INDEXED_DETAIL_PATHS.has(path);

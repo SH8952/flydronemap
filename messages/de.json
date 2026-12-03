@@ -23,6 +23,7 @@
     "searchPlaceholder": "Stadt oder Flughafen suchen …",
     "useMyLocationButton": "Meinen Standort verwenden",
     "countryJumpPlaceholder": "Land auswählen",
+    "countryJumpPartialLabel": "{country} (teilweise)",
     "myLocation": "Mein Standort",
     "loadingText": "Flugbedingungen werden geladen …",
     "airspaceCheckingText": "Luftraumbeschränkungen werden geprüft …",
@@ -300,7 +301,7 @@
     "weatherModelNote": "modellbasierte Momentanwerte",
     "kpFeedNote": "geschätzter planetarer K-Index",
     "kpStaleWarning": "Der letzte Kp-Wert ist älter als 3 Stunden und spiegelt die aktuelle Lage möglicherweise nicht wider. Bitte später erneut prüfen.",
-    "airspaceSourcesNote": "Quellen der Luftraumebenen: FAA UAS Facility Map (USA), ENAIRE (ES), DIPUL (DE), BAZL/swisstopo (CH), DGAC/IGN (FR), VWorld (KR). Nur zur Orientierung – vor dem Flug in der offiziellen App oder Karte prüfen.",
+    "airspaceSourcesNote": "Quellen der Luftraumebenen: FAA UAS Facility Map (USA), ENAIRE (ES), DIPUL (DE), BAZL/swisstopo (CH), DGAC/IGN (FR), data.gov.sg (SG), CAA (TW), VWorld (KR). Nur zur Orientierung – vor dem Flug in der offiziellen App oder Karte prüfen.",
     "wmsAirspaceCategories": {
       "chZone": "Drohnen-Einschränkungsgebiet",
       "frProhibited": "Flug verboten *",
@@ -326,6 +327,18 @@
       "ch": "Zonennamen und Regeln werden so angezeigt, wie sie das Schweizer Bundesamt für Zivilluftfahrt (BAZL) veröffentlicht – auf der deutschen Seite auf Deutsch, sonst auf Englisch. Vorübergehende oder lokale Einschränkungen sind möglicherweise nicht enthalten; prüfen Sie vor dem Flug die offizielle Karte.",
       "fr": "* Nach der französischen „espaces“-Verordnung vom 3. Dezember 2020 können Ausnahmen gelten. Vorübergehende Sperrungen sind nicht enthalten, manche Verbote sind nur teilweise abgebildet; prüfen Sie vor dem Flug die offizielle Karte."
     },
+    "staticAirspaceCategories": {
+      "np": "NParks-Naturschutzgebiet/Park (Drohnen verboten)",
+      "pa": "Schutzgebiet nach dem Luftfahrtgesetz (Protected Area)",
+      "ai": "Drohnenverbotszone an Flughäfen (CAA-Bekanntmachung)",
+      "ao": "Erweiterte Flughafenzone (KML-Bezeichnung: über 200 ft verboten)",
+      "rc": "Verbots-/Beschränkungsgebiet der CAA (RCR)"
+    },
+    "staticAirspaceNotes": {
+      "sg": "Diese Karte zeigt nur zwei offene Datensätze der Regierung Singapurs: die Drohnenverbotsgebiete der NParks (Daten von Okt. 2025) und die Schutzgebiete nach Abschnitt 7 des Air Navigation Act (Daten von Apr. 2024). Die 5-km-Zonen um Flughäfen, genehmigungspflichtige Gebiete und vorübergehende Beschränkungsgebiete sind nicht enthalten; prüfe daher immer die OneMap-Drohnenabfrage, auf die die CAAS verweist. Diese Website ist kein offizieller Dienst der Regierung Singapurs und wird von keiner Behörde unterstützt.",
+      "tw": "Diese Karte basiert auf der Datei (KML) vom April 2024 mit Verbots- und Beschränkungsgebieten der taiwanischen Zivilluftfahrtverwaltung (CAA). Von Landkreisen oder Städten festgelegte Gebiete und spätere Änderungen sind möglicherweise nicht enthalten, und die genauen Abstände und Höhenregeln je Zone müssen in den CAA-Bekanntmachungen geprüft werden. Aktuelle Informationen findest du über die Luftraumabfrage im CAA-Drohnenportal."
+    },
+    "staticAirspacePartialNotice": "Dieser Ort liegt nicht in den hier enthaltenen Zonendaten. Die Daten decken nur einige Zonen ab; das bedeutet nicht, dass es keine Beschränkungen gibt. Prüfe immer die offizielle Karte.",
     "wmsAirspaceLegendTitle": "Legende der offiziellen Karte",
     "airspaceDisclaimerWmsCountry": "Referenzinformation auf Basis offizieller offener Daten, keine Rechtsberatung. Prüfen Sie vor jedem Flug die Regeln bei der Luftfahrtbehörde von {country} und in der offiziellen Drohnenkarte.",
     "airspaceOfficialMapButton": "Offizielle Drohnenkarte {country} öffnen",
@@ -1011,6 +1024,151 @@
         },
         "metaTitle": "Australien Drohnenregeln: CASA-Regeln erklärt",
         "metaDescription": "Drohnenregeln in Australien (CASA): Freizeit- und gewerbliche Flüge, 120-m-Grenze, 30 m zu Personen, 5,5 km zu Flughäfen und Drohnen-Sicherheits-Apps."
+      },
+      "th": {
+        "name": "Thailand",
+        "capital": "Bangkok",
+        "authority": "Zivilluftfahrtbehörde Thailands (CAAT) · Nationale Rundfunk- und Telekommunikationskommission (NBTC)",
+        "summary": [
+          "In Thailand beaufsichtigt die Zivilluftfahrtbehörde Thailands (CAAT) die Drohnen, und die Nationale Rundfunk- und Telekommunikationskommission (NBTC) kümmert sich um die Eigentums- und Funkfrequenzregistrierung. Laut dem Leitfaden der thailändischen Regierung für Touristen muss jede Drohne unabhängig vom Gewicht bei der NBTC registriert werden; bei der CAAT müssen zusätzlich Drohnen mit Kamera oder Aufnahmegerät sowie Drohnen über 2 kg registriert werden. Ohne Registrierung bei beiden Stellen darf eine Drohne nicht betrieben werden.",
+          "Die CAAT-Registrierung, der Online-Wissenstest und die Flugfreigaben laufen über das CAAT-UAS-Portal. Besucher brauchen zum Anlegen des Kontos eine thailändische SIM-Karte, und der Leitfaden nennt eine Pflicht-Haftpflichtversicherung von mindestens 1.000.000 Baht. Die Regeln wurden seit 2025 mehrfach geändert (CAAT-Bekanntmachungen vom Februar und Juni 2026); inzwischen wird beschrieben, dass nach Registrierung, Versicherung und Flugfreigabe landesweit grundsätzlich geflogen werden darf, ausgenommen kontrollierte Bezirke in sieben Provinzen.",
+          "Da sich die Bekanntmachungen ändern, solltest du vor der Reise die aktuellen Regeln bei der CAAT bestätigen. Flüge innerhalb von 9 km um einen Flughafen, über Regierungsgebäuden, Krankenhäusern oder Militärzonen sowie über Stadtgebieten oder Menschenansammlungen sind ohne Genehmigung nicht erlaubt."
+        ],
+        "highlights": [
+          "Registriere jede Drohne bei der NBTC. Bei der CAAT musst du sie zusätzlich registrieren, wenn sie eine Kamera oder ein Aufnahmegerät hat oder mehr als 2 kg wiegt. Drohnen über 25 kg brauchen außerdem die schriftliche Genehmigung des Verkehrsministers. Bringe die Registriernummer an der Drohne an (Buchstaben von mindestens 3 mm bei Drohnen unter 25 kg).",
+          "Besucher legen ein Konto im CAAT-UAS-Portal an; dafür braucht man für die Identitätsprüfung per Einmalpasswort eine thailändische SIM-Karte. Die Flugfreigabe über das Portal wird vor jedem Flug beantragt.",
+          "Schließe eine Haftpflichtversicherung von mindestens 1.000.000 Baht ab; sie kann im Land oder im Ausland abgeschlossen werden. Der Online-Wissenstest der CAAT führt zu einem Drohnenpilotenzertifikat, das 2 Jahre gültig ist; bei Nichtbestehen kannst du ihn nach 24 Stunden wiederholen.",
+          "Fliege höchstens 90 m (300 ft) über Grund, bei Tageslicht und in Sichtweite, und bleibe aus Wolken heraus. Flüge über 90 m oder bei Nacht brauchen die vorherige schriftliche Genehmigung der CAAT.",
+          "Halte bei Drohnen unter 2 kg mindestens 30 m Abstand zu Personen, Fahrzeugen und Bauwerken, bei Drohnen von 2–25 kg mindestens 50 m. Bleibe ohne Genehmigung mindestens 9 km von Flughäfen entfernt. Verstöße können mit bis zu einem Jahr Haft, einer Geldstrafe von bis zu 40.000 Baht oder beidem geahndet werden."
+        ],
+        "checklist": [
+          "Registriere die Drohne vor dem Flug bei der NBTC und, falls erforderlich, bei der CAAT, und führe den Registrierungsnachweis mit.",
+          "Richte dein Konto im CAAT-UAS-Portal ein (thailändische SIM-Karte nötig) und beantrage vor jedem Flug die Flugfreigabe.",
+          "Schließe eine Haftpflichtversicherung von mindestens 1.000.000 Baht ab und führe die Police mit.",
+          "Prüfe die aktuelle CAAT-Bekanntmachung zu Sperrbezirken und Flughafenzonen und fliege unter 90 m, bei Tageslicht und in Sichtweite."
+        ],
+        "links": {
+          "official": "CAAT (Zivilluftfahrtbehörde Thailands)",
+          "registration": "CAAT-UAS-Portal",
+          "flightApproval": "NBTC-Drohnenregistrierung"
+        },
+        "metaTitle": "Drohnenregeln in Thailand: Registrierung, Versicherung und Flugfreigabe",
+        "metaDescription": "Drohnenregeln in Thailand für Besucher: NBTC- und CAAT-Registrierung, Versicherung über 1.000.000 Baht, Höhenlimit von 90 m, Abstände zu Flughäfen und Sperrzonen sowie das CAAT-UAS-Portal."
+      },
+      "tw": {
+        "name": "Taiwan",
+        "capital": "Taipeh",
+        "authority": "Zivilluftfahrtverwaltung (CAA)",
+        "summary": [
+          "In Taiwan beaufsichtigt die Zivilluftfahrtverwaltung (CAA) die Drohnen. Registrierung und damit verbundene Verfahren laufen über das Drohnenportal der CAA; die Anforderungen hängen vom Gewicht der Drohne und von der Nutzung ab, daher solltest du im Portal vor dem Flug die für dein Fluggerät geltenden Regeln prüfen.",
+          "Die CAA legt die Regeln für Pilotenzertifikate fest, und ein in einem anderen Land ausgestelltes Zertifikat gilt in Taiwan nicht automatisch: Ausländische Zertifikate müssen von der CAA anerkannt werden. Wer fliegen möchte, sollte sich damit rechtzeitig vor der Reise befassen.",
+          "Der Leitfaden der CAA nennt eine maximale Höhe von 400 ft (etwa 122 m) und Flüge nur bei Tageslicht. Bekanntmachungen und Zoneninformationen werden auf der Website der CAA aktualisiert; bestätige die aktuellen Regeln dort vor jeder Reise."
+        ],
+        "highlights": [
+          "Erledige Registrierung und damit verbundene Verfahren über das CAA-Drohnenportal und prüfe dort, welche Gewichts- und Nutzungskategorien für deine Drohne gelten.",
+          "Fliege höchstens 400 ft (etwa 122 m) über Grund und nur bei Tageslicht.",
+          "Die Regeln für Pilotenzertifikate legt die CAA fest. Ein Zertifikat aus einem anderen Land braucht die Anerkennung der CAA, bevor du dich in Taiwan darauf verlassen kannst.",
+          "Prüfe die aktuellen CAA-Bekanntmachungen zu Sperrgebieten, etwa rund um Flughäfen, bevor du einen Flugplatz auswählst."
+        ],
+        "checklist": [
+          "Öffne das CAA-Drohnenportal und bestätige die Registrierungsregeln für Gewicht und Nutzung deiner Drohne.",
+          "Wenn du ein Pilotenzertifikat aus einem anderen Land hast, prüfe, ob die CAA es anerkennt.",
+          "Plane nur Flüge bei Tageslicht und bleibe unter 400 ft (etwa 122 m).",
+          "Lies vor dem Flug die neuesten CAA-Bekanntmachungen zu Sperrgebieten."
+        ],
+        "links": {
+          "official": "CAA (Zivilluftfahrtverwaltung)",
+          "registration": "CAA-Drohnenportal"
+        },
+        "metaTitle": "Drohnenregeln in Taiwan: CAA-Registrierung, Zertifikate und 122-m-Limit",
+        "metaDescription": "Drohnenregeln in Taiwan für Besucher: Registrierung im CAA-Drohnenportal, Anerkennung von Pilotenzertifikaten, das Limit von 400 ft (etwa 122 m) nur bei Tageslicht und wo du aktuelle Bekanntmachungen findest."
+      },
+      "sg": {
+        "name": "Singapur",
+        "capital": "Singapur",
+        "authority": "Zivilluftfahrtbehörde Singapurs (CAAS)",
+        "summary": [
+          "In Singapur werden unbemannte Luftfahrzeuge von der Zivilluftfahrtbehörde Singapurs (CAAS) reguliert. Eine Drohne über 250 g muss registriert werden und ein Registrierungsetikett tragen, das 25 S$ kostet. Leichtere Drohnen unterliegen keiner Registrierungspflicht, doch die Luftraumregeln gelten für sie trotzdem.",
+          "Die Schulungsanforderungen steigen mit Gewicht und Zweck. Laut CAAS ist für Drohnen über 1,5 kg ein Basic Training Certificate nötig und für Drohnen über 7 kg oder bei gewerblicher Nutzung eine Pilot Licence. Flüge über 200 ft AMSL, in der Nähe von Flughäfen oder in Sperrgebieten brauchen eine Class-2-Genehmigung der CAAS.",
+          "Singapur hat einen kleinen, stark ausgelasteten Luftraum mit vielen Flugverbotszonen. Prüfe daher vor jeder Flugplanung die CAAS-Seiten zu Flugverbotszonen und Flugbereichen."
+        ],
+        "highlights": [
+          "Registriere eine Drohne über 250 g bei der CAAS und bringe das Registrierungsetikett (25 S$) an.",
+          "Eine Drohne über 1,5 kg braucht ein Basic Training Certificate. Über 7 kg oder bei gewerblicher Nutzung ist eine Pilot Licence nötig.",
+          "Für Flüge über 200 ft AMSL, in der Nähe von Flughäfen und in Sperrgebieten ist eine Class-2-Genehmigung der CAAS erforderlich.",
+          "Prüfe deinen Standort vor jedem Flug anhand der CAAS-Seiten zu Flugverbotszonen und Flugbereichen für unbemannte Luftfahrzeuge."
+        ],
+        "checklist": [
+          "Prüfe das Gewicht deiner Drohne und registriere sie bei der CAAS, wenn sie schwerer als 250 g ist.",
+          "Bestätige, ob Gewicht oder Zweck ein Basic Training Certificate oder eine Pilot Licence erfordern.",
+          "Sieh dir die CAAS-Flugverbotszonen und Flugbereiche für deinen geplanten Ort an.",
+          "Beantrage eine Class-2-Genehmigung, wenn du über 200 ft AMSL, nahe einem Flughafen oder in einem Sperrgebiet fliegen willst."
+        ],
+        "links": {
+          "official": "CAAS (Zivilluftfahrtbehörde Singapurs)",
+          "registration": "CAAS-Drohnenregistrierung",
+          "airspaceMap": "CAAS-Flugverbotszonen und Flugbereiche"
+        },
+        "metaTitle": "Drohnenregeln in Singapur: Registrierung ab 250 g, Genehmigungen und Flugverbotszonen",
+        "metaDescription": "Drohnenregeln in Singapur für Besucher: CAAS-Registrierung über 250 g, das 25-S$-Etikett, Schulungszertifikate nach Gewicht, Class-2-Genehmigungen und die Flugverbotszonen, die du vor dem Flug prüfen solltest."
+      },
+      "ph": {
+        "name": "Philippinen",
+        "capital": "Manila",
+        "authority": "Zivilluftfahrtbehörde der Philippinen (CAAP)",
+        "summary": [
+          "Auf den Philippinen werden ferngesteuerte Luftfahrzeuge von der Zivilluftfahrtbehörde der Philippinen (CAAP) reguliert. Eine gewerblich genutzte Drohne muss unabhängig vom Gewicht bei der CAAP registriert werden, eine nicht gewerblich genutzte erst ab 7 kg.",
+          "Für den gewerblichen Betrieb und für Drohnen ab 7 kg ist ein Remote-Pilot-Zertifikat (Controller Certificate) nötig; das Mindestalter beträgt 18 Jahre. Flüge außerhalb der üblichen Grenzen brauchen ein Special Flight Permit: über 400 ft AGL, bei Nacht, innerhalb von 10 km um einen Flughafen und über dicht besiedelten Gebieten.",
+          "Prüfe vor der Flugplanung die CAAP-Seiten zu RPAS-Vorschriften, Registrierung und Betriebsarten, um das aktuelle Verfahren zu kennen."
+        ],
+        "highlights": [
+          "Registriere gewerblich genutzte Drohnen unabhängig vom Gewicht bei der CAAP. Eine nicht gewerbliche Drohne braucht die Registrierung ab 7 kg.",
+          "Gewerbliche Betreiber und Betreiber von Drohnen ab 7 kg brauchen ein Remote-Pilot-Zertifikat (Controller Certificate) und müssen mindestens 18 Jahre alt sein.",
+          "Die übliche Höhengrenze liegt bei 400 ft AGL. Flüge darüber brauchen ein Special Flight Permit.",
+          "Ein Special Flight Permit ist auch für Nachtflüge, Flüge innerhalb von 10 km um einen Flughafen und Flüge über dicht besiedelten Gebieten nötig."
+        ],
+        "checklist": [
+          "Entscheide, ob dein Flug gewerblich ist, und vergleiche das Drohnengewicht mit der 7-kg-Grenze.",
+          "Registriere dich bei der CAAP, wenn die Regeln es verlangen, und bestätige, welches Pilotenzertifikat du brauchst.",
+          "Beantrage ein Special Flight Permit, wenn du über 400 ft AGL, bei Nacht, nahe einem Flughafen oder über dicht besiedelten Gebieten fliegen willst.",
+          "Lies vor dem Flug die CAAP-Seiten zu den Betriebsarten."
+        ],
+        "links": {
+          "official": "CAAP-RPAS-Vorschriften",
+          "registration": "CAAP-RPA-Registrierung",
+          "flightApproval": "CAAP-Betriebsarten"
+        },
+        "metaTitle": "Drohnenregeln auf den Philippinen: CAAP-Registrierung, Pilotenzertifikat und Genehmigungen",
+        "metaDescription": "Drohnenregeln auf den Philippinen für Besucher: CAAP-Registrierung für gewerbliche Drohnen und Drohnen ab 7 kg, das Remote-Pilot-Zertifikat, das 400-ft-Limit und Special Flight Permits."
+      },
+      "hk": {
+        "name": "Hongkong",
+        "capital": "Hongkong",
+        "authority": "Zivilluftfahrtabteilung (CAD)",
+        "summary": [
+          "In Hongkong werden kleine unbemannte Luftfahrzeuge von der Zivilluftfahrtabteilung (CAD) reguliert. Eine Drohne über 250 g muss über das Online-System eSUA der CAD registriert werden.",
+          "Das Mindestalter zum Fliegen beträgt 14 Jahre, und als fortgeschritten eingestufte Einsätze erfordern eine erweiterte Qualifikation. Die maximale Höhe beträgt 300 ft (etwa 90 m) über Grund.",
+          "Auf der eSUA-Website gibt es außerdem eine Drohnenkarte, mit der du prüfen kannst, wo geflogen werden darf. Prüfe vor der Flugplanung die CAD-Seite zu den regulatorischen Anforderungen für die aktuellen Regeln."
+        ],
+        "highlights": [
+          "Registriere eine Drohne über 250 g vor dem Flug im eSUA-System der CAD.",
+          "Piloten müssen mindestens 14 Jahre alt sein.",
+          "Als fortgeschritten eingestufte Einsätze erfordern eine erweiterte Qualifikation.",
+          "Bleibe unter 300 ft (etwa 90 m) über Grund und prüfe deinen Standort auf der eSUA-Drohnenkarte."
+        ],
+        "checklist": [
+          "Prüfe das Gewicht deiner Drohne und registriere sie in eSUA, wenn sie schwerer als 250 g ist.",
+          "Stelle sicher, dass der Pilot mindestens 14 Jahre alt ist.",
+          "Prüfe, ob dein geplanter Einsatz als fortgeschritten gilt und eine erweiterte Qualifikation erfordert.",
+          "Sieh dir vor jedem Flug die eSUA-Drohnenkarte für deinen Standort an."
+        ],
+        "links": {
+          "official": "CAD-Anforderungen",
+          "registration": "CAD-eSUA-Registrierung",
+          "airspaceMap": "eSUA-Drohnenkarte"
+        },
+        "metaTitle": "Drohnenregeln in Hongkong: eSUA-Registrierung ab 250 g und 300-ft-Limit",
+        "metaDescription": "Drohnenregeln in Hongkong für Besucher: eSUA-Registrierung über 250 g, Mindestalter 14 Jahre, erweiterte Qualifikationen, das Limit von 300 ft (etwa 90 m) und die eSUA-Drohnenkarte."
       }
     },
     "relatedGuidesTitle": "Ähnliche Ratgeber",
@@ -1075,6 +1233,31 @@
           "registration": "Für Freizeitflüge nicht nötig; für berufliche Flüge nötig",
           "pilot": "Freizeit: keine. Beruflich: Betreiberakkreditierung oder Fernpilotenlizenz",
           "altitude": "120 m über Grund"
+        },
+        "th": {
+          "registration": "NBTC-Registrierung für jede Drohne; zusätzlich CAAT-Registrierung bei Kamera oder über 2 kg",
+          "pilot": "Online-Wissenstest der CAAT; Zertifikat 2 Jahre gültig",
+          "altitude": "90 m (300 ft), bei Tageslicht und in Sichtweite"
+        },
+        "tw": {
+          "registration": "Über das CAA-Drohnenportal; Regeln nach Gewicht und Nutzung dort prüfen",
+          "pilot": "Zertifikatsregeln legt die CAA fest; ausländische Zertifikate brauchen CAA-Anerkennung",
+          "altitude": "400 ft (etwa 122 m), nur bei Tageslicht"
+        },
+        "sg": {
+          "registration": "Drohnen über 250 g; Registrierungsetikett 25 S$",
+          "pilot": "Basic Training Certificate über 1,5 kg; Pilot Licence über 7 kg oder bei gewerblicher Nutzung",
+          "altitude": "Class-2-Genehmigung über 200 ft AMSL, nahe Flughäfen und in Sperrgebieten"
+        },
+        "ph": {
+          "registration": "Gewerbliche Drohnen jeden Gewichts; nicht gewerbliche ab 7 kg",
+          "pilot": "Controller Certificate bei gewerblicher Nutzung oder ab 7 kg; Mindestalter 18",
+          "altitude": "400 ft AGL; darüber, bei Nacht, innerhalb von 10 km um Flughäfen und über dicht besiedelten Gebieten Special Flight Permit"
+        },
+        "hk": {
+          "registration": "Drohnen über 250 g, über eSUA",
+          "pilot": "Mindestalter 14; fortgeschrittene Einsätze brauchen eine erweiterte Qualifikation",
+          "altitude": "300 ft (etwa 90 m) über Grund"
         }
       }
     }

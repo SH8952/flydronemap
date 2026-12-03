@@ -80,6 +80,24 @@ export function isInGermany(latitude: number, longitude: number): boolean {
   return getCountryCode(latitude, longitude) === "DE";
 }
 
+/** FAA 공역 데이터(UAS Facility Map·Class B/C/D/E 등)가 다루는 미국 및 영토. */
+const FAA_COVERAGE_COUNTRY_CODES = new Set([
+  "US", "PR", "VI", "GU", "AS", "MP", "UM",
+]);
+
+/**
+ * 이 좌표에 미국 FAA 공역 조회를 적용해도 되는지 판정한다(2026-12-03 추가).
+ * 이전에는 한국·스페인·독일·스위스·프랑스가 아닌 모든 좌표에 FAA 조회를 실행해,
+ * 미국 데이터에 구역이 없는 나라(태국·일본·영국 등)에서도 "해당하는 공역
+ * 제한이 확인되지 않았습니다"가 표시됐다 — 데이터가 없는 것을 '제한 없음'으로
+ * 읽히게 하는 오해 소지가 있었다. 국가를 판별할 수 없는 좌표(공해상·경계 근처)는
+ * 기존 동작을 그대로 유지하기 위해 true 로 둔다.
+ */
+export function isInFaaCoverage(latitude: number, longitude: number): boolean {
+  const code = getCountryCode(latitude, longitude);
+  return code === undefined || FAA_COVERAGE_COUNTRY_CODES.has(code);
+}
+
 /**
  * Queries the FAA's public UAS Facility Map polygon layer for the grid cell
  * containing the given point, returning its ceiling altitude if one exists.
@@ -182,6 +200,10 @@ export async function fetchAirspaceCeiling(
   if (getWmsAirspaceCountry(latitude, longitude)) {
     // 스위스·프랑스도 마찬가지로 /api/{ch,fr}-airspace-lookup이 별도로 수행한다
     // (src/lib/wms-airspace-countries.ts) — 지리적으로 무관한 FAA 호출 방지.
+    return null;
+  }
+  if (!isInFaaCoverage(latitude, longitude)) {
+    // 미국이 아닌 나라는 FAA 데이터와 무관하다 — 불필요한 외부 호출을 하지 않는다.
     return null;
   }
   return fetchFaaAirspaceCeiling(latitude, longitude);

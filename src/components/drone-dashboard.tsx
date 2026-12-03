@@ -46,7 +46,12 @@ import {
   getDeAirspaceLayer,
   getDeQualifiedLayerName,
 } from "@/lib/de-airspace-layers";
-import { isInSouthKorea, isInSpain, isInGermany } from "@/lib/airspace";
+import {
+  isInSouthKorea,
+  isInSpain,
+  isInGermany,
+  isInFaaCoverage,
+} from "@/lib/airspace";
 import {
   getCountryCode,
   getCountryDisplayName,
@@ -71,6 +76,15 @@ import {
   fetchDeAirspaceZones,
   type DeAirspaceZones,
 } from "@/lib/de-airspace-lookup-client";
+import {
+  STATIC_AIRSPACE_COUNTRIES,
+  buildStaticZoneLayers,
+  getStaticAirspaceCountry,
+  loadStaticZones,
+  lookupStaticZones,
+  type StaticAirspaceZones,
+  type StaticZone,
+} from "@/lib/static-airspace";
 import { getWmsAirspaceCountry } from "@/lib/wms-airspace-countries";
 import {
   fetchWmsAirspaceZones,
@@ -186,6 +200,9 @@ type DashboardData = {
   // 스위스·프랑스(src/lib/wms-airspace-countries.ts) 지점 조회 결과 — 위와 동일한
   // 이유로 별개 필드로 병렬 저장한다. src/app/api/{ch,fr}-airspace-lookup/route.ts 참고.
   wmsAirspaceZones: WmsAirspaceZones;
+  // 싱가포르·대만(src/lib/static-airspace.ts) 지점 조회 결과 — 정적 파일 기반이라
+  // 일부 구역만 담고 있다(구역 밖이어도 '제한 없음'으로 표시하지 않는다).
+  staticAirspaceZones: StaticAirspaceZones;
 };
 
 function windRisk(gustKmh: number): "low" | "moderate" | "high" {
@@ -224,6 +241,11 @@ export function DroneDashboard({
   const [selected, setSelected] = useState<GeocodeResult | null>(null);
   const [countryPickerValue, setCountryPickerValue] = useState("");
   const [data, setData] = useState<DashboardData | null>(null);
+  // 싱가포르·대만 선택 시 지도에 그릴 구역 데이터(src/lib/static-airspace.ts).
+  const [staticZoneSet, setStaticZoneSet] = useState<{
+    id: string;
+    zones: StaticZone[];
+  } | null>(null);
   // 접속 직후 IP 기반 자동 위치 감지가 거의 항상 실행되므로(아래 useEffect),
   // 기본값을 true로 두어 첫 렌더부터 로딩 스켈레톤(최종 대시보드와 비슷한 높이)이
   // 보이게 한다 — false로 시작하면 "검색해주세요" 문구(매우 작음) → 로딩 스피너
@@ -353,7 +375,9 @@ export function DroneDashboard({
       const inGermany = isInGermany(lat, lon);
       // 스위스·프랑스 — 해당하면 그 나라 정의, 아니면 undefined.
       const wmsCountry = getWmsAirspaceCountry(lat, lon);
-      const [res, krZone, usZones, esZones, deZones, wmsZones] =
+      // 싱가포르·대만 — 정적 구역 파일을 브라우저가 받아 직접 판정한다(서버 호출 없음).
+      const staticCountry = getStaticAirspaceCountry(lat, lon);
+      const [res, krZone, usZones, esZones, deZones, wmsZones, staticZones] =
         await Promise.all([
           fetch(`/api/dashboard?lat=${lat}&lon=${lon}`),
           inKorea ? fetchKoreaAirspaceZones(lat, lon) : Promise.resolve(null),
@@ -361,7 +385,9 @@ export function DroneDashboard({
           // src/app/api/us-airspace-lookup/route.ts 참고. 한국·스페인·독일·
           // 스위스·프랑스는 각자 전용 데이터 소스가 있으므로 여기서 제외한다
           // (무의미한 외부 호출 방지).
-          inKorea || inSpain || inGermany || wmsCountry
+          // 미국이 아닌 나라(태국·일본·영국 등)도 제외 — 미국 데이터를 적용하면
+          // '제한 없음'으로 오해될 수 있다(isInFaaCoverage 참고).
+          inKorea || inSpain || inGermany || wmsCountry || !isInFaaCoverage(lat, lon)
             ? Promise.resolve(null)
             : fetchUsAirspaceZones(lat, lon),
           // 스페인 지점의 ENAIRE ZGUAS 조회 — src/app/api/es-airspace-lookup/route.ts 참고.
@@ -372,6 +398,7 @@ export function DroneDashboard({
           wmsCountry
             ? fetchWmsAirspaceZones(wmsCountry, lat, lon, locale)
             : Promise.resolve(null),
+          staticCountry ? loadStaticZones(staticCountry) : Promise.resolve(null),
         ]);
       if (!res.ok) throw new Error("failed");
       const json = (await res.json()) as DashboardData;
@@ -383,6 +410,15 @@ export function DroneDashboard({
       json.esAirspaceZones = esZones;
       json.deAirspaceZones = deZones;
       json.wmsAirspaceZones = wmsZones;
+      json.staticAirspaceZones =
+        staticCountry && staticZones
+          ? lookupStaticZones(staticCountry, staticZones, lat, lon)
+          : null;
+      setStaticZoneSet(
+        staticCountry && staticZones
+          ? { id: staticCountry.id, zones: staticZones }
+          : null,
+      );
       setData(json);
     } catch {
       setError(t("errorText"));
@@ -556,10 +592,26 @@ export function DroneDashboard({
         (l) => l.key === "official",
       )?.url
     : undefined;
+  // 상세 공역 데이터는 없지만 공식 공역 지도 링크가 있는 나라(싱가포르·홍콩 등)용.
+  const regulationCountryDef = priorityRegulationId
+    ? getRegulationCountry(priorityRegulationId)
+    : undefined;
+  const regulationAirspaceMapUrl =
+    regulationCountryDef && !regulationCountryDef.hasMapData
+      ? regulationCountryDef.links.find((l) => l.key === "airspaceMap")?.url
+      : undefined;
   // 스위스·프랑스 — 선택 위치가 이 나라들이면 지도 오버레이/안내 문구에 쓴다.
   const selectedWmsCountry = selected
     ? getWmsAirspaceCountry(selected.latitude, selected.longitude)
     : undefined;
+  // 싱가포르·대만 — 일부 구역만 담은 정적 데이터(src/lib/static-airspace.ts).
+  const selectedStaticCountry = selected
+    ? getStaticAirspaceCountry(selected.latitude, selected.longitude)
+    : undefined;
+  const staticZoneLayers =
+    selectedStaticCountry && staticZoneSet?.id === selectedStaticCountry.id
+      ? buildStaticZoneLayers(selectedStaticCountry, staticZoneSet.zones)
+      : undefined;
   const prioritySummary = priorityRegulationId
     ? (
         tReg.raw(`countries.${priorityRegulationId}.summary`) as
@@ -623,6 +675,14 @@ export function DroneDashboard({
             {REGULATION_COUNTRIES.filter((c) => c.hasMapData).map((c) => (
               <SelectItem key={c.id} value={c.id}>
                 {tReg(`countries.${c.id}.name`)}
+              </SelectItem>
+            ))}
+            {/* 일부 구역 데이터만 있는 나라(싱가포르·대만, src/lib/static-airspace.ts) — '(일부)' 표시. */}
+            {STATIC_AIRSPACE_COUNTRIES.map((c) => (
+              <SelectItem key={c.id} value={c.id}>
+                {t("countryJumpPartialLabel", {
+                  country: tReg(`countries.${c.id}.name`),
+                })}
               </SelectItem>
             ))}
           </SelectContent>
@@ -750,6 +810,8 @@ export function DroneDashboard({
                       ]
                     : undefined
           }
+          staticZoneLayers={staticZoneLayers}
+          staticZoneAttribution={selectedStaticCountry?.mapAttribution}
           mapOverlay={
             <>
               {!data || loading ? (
@@ -1002,7 +1064,14 @@ export function DroneDashboard({
           </div>
 
           {/* Airspace card */}
-          <div className="rounded-lg border border-border p-5">
+          {/* 한국어는 단어(띄어쓰기) 단위로만 줄바꿈 — 글자 중간에서 끊기는 것을 막는다.
+              일본어는 띄어쓰기가 없어 break-keep 을 쓰면 넘치므로 한국어에만 적용한다. */}
+          <div
+            className={cn(
+              "rounded-lg border border-border p-5 text-pretty",
+              locale === "ko" && "break-keep",
+            )}
+          >
             <div className="mb-3 flex items-center gap-2 font-semibold">
               <ShieldAlert className="size-4" />
               {countryDisplayName
@@ -1073,7 +1142,8 @@ export function DroneDashboard({
             !data.usAirspaceZones &&
             !data.esAirspaceZones &&
             !data.deAirspaceZones &&
-            !data.wmsAirspaceZones ? (
+            !data.wmsAirspaceZones &&
+            !data.staticAirspaceZones ? (
               <p className="text-sm text-muted-foreground">
                 {t("airspaceNoData")}
               </p>
@@ -1247,6 +1317,33 @@ export function DroneDashboard({
                 {t("krNoRestriction")}
               </div>
             ) : null}
+
+            {/* 싱가포르·대만(src/lib/static-airspace.ts) — 일부 구역만 담은 정적 데이터라
+                구역 밖이어도 '제한 없음'을 절대 표시하지 않고 안내만 보여준다. */}
+            {data.staticAirspaceZones && data.staticAirspaceZones.restricted ? (
+              <div className="mt-3 flex flex-col gap-3 border-t border-border pt-3">
+                {data.staticAirspaceZones.matches.map((m) => (
+                  <div key={`${m.categoryId}-${m.name}`} className="flex flex-col gap-0.5">
+                    <div
+                      className="flex items-center gap-1.5 text-base font-bold"
+                      style={{ color: m.color }}
+                    >
+                      <span
+                        className="inline-block size-2.5 shrink-0 rounded-full"
+                        style={{ backgroundColor: m.color }}
+                      />
+                      {t(`staticAirspaceCategories.${m.categoryId}`)}
+                    </div>
+                    <p className="pl-4 text-xs text-muted-foreground">{m.name}</p>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+            {data.staticAirspaceZones && !data.staticAirspaceZones.restricted ? (
+              <div className="mt-3 border-t border-border pt-3 text-sm text-muted-foreground">
+                {t("staticAirspacePartialNotice")}
+              </div>
+            ) : null}
             <p className="mt-3 text-xs text-muted-foreground">
               {priorityRegulationId && prioritySummary
                 ? `${prioritySummary} ${t("airspaceDisclaimerPrioritySuffix")}`
@@ -1265,6 +1362,31 @@ export function DroneDashboard({
                 {t(`wmsAirspaceNotes.${selectedWmsCountry.id}`)}
               </p>
             ) : null}
+            {selectedStaticCountry ? (
+              <>
+                <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+                  {t(`staticAirspaceNotes.${selectedStaticCountry.id}`)}
+                </p>
+                {selectedStaticCountry.id === "sg" ? (
+                  <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+                    Contains information from &quot;Prohibited Drone flying
+                    areas at NParks Nature Reserves, Nature Parks and
+                    Gardens&quot; and &quot;Protected Area under Section 7 Air
+                    Navigation Act&quot; accessed on 3 December 2026 from
+                    data.gov.sg, which is made available under the terms of the{" "}
+                    <a
+                      href="https://data.gov.sg/open-data-licence"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2"
+                    >
+                      Singapore Open Data Licence version 1.0
+                    </a>
+                    .
+                  </p>
+                ) : null}
+              </>
+            ) : null}
             <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
               {t("airspaceSourcesNote")}
             </p>
@@ -1276,6 +1398,36 @@ export function DroneDashboard({
                   rel="noopener noreferrer"
                 >
                   {t("airspaceRegulationCheckButton", {
+                    country: countryDisplayName ?? "",
+                  })}
+                </a>
+              </Button>
+            ) : null}
+
+            {selectedStaticCountry ? (
+              <Button variant="outline" size="sm" className="mt-3" asChild>
+                <a
+                  href={selectedStaticCountry.officialMapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("airspaceOfficialMapButton", {
+                    country: countryDisplayName ?? "",
+                  })}
+                </a>
+              </Button>
+            ) : null}
+
+            {!selectedWmsCountry &&
+            !selectedStaticCountry &&
+            regulationAirspaceMapUrl ? (
+              <Button variant="outline" size="sm" className="mt-3" asChild>
+                <a
+                  href={regulationAirspaceMapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("airspaceOfficialMapButton", {
                     country: countryDisplayName ?? "",
                   })}
                 </a>

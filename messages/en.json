@@ -23,6 +23,7 @@
     "searchPlaceholder": "Search a city or airport...",
     "useMyLocationButton": "Use my location",
     "countryJumpPlaceholder": "Select a country",
+    "countryJumpPartialLabel": "{country} (partial)",
     "myLocation": "My location",
     "loadingText": "Loading flight conditions...",
     "airspaceCheckingText": "Checking airspace restrictions…",
@@ -300,7 +301,7 @@
     "weatherModelNote": "model-based current conditions",
     "kpFeedNote": "estimated planetary K-index",
     "kpStaleWarning": "The latest Kp reading is more than 3 hours old and may not reflect current conditions. Check again later.",
-    "airspaceSourcesNote": "Airspace layer sources: FAA UAS Facility Map (US), ENAIRE (ES), DIPUL (DE), FOCA/swisstopo (CH), DGAC/IGN (FR), VWorld (KR). For reference only — confirm in the official app or map before flying.",
+    "airspaceSourcesNote": "Airspace layer sources: FAA UAS Facility Map (US), ENAIRE (ES), DIPUL (DE), FOCA/swisstopo (CH), DGAC/IGN (FR), data.gov.sg (SG), CAA (TW), VWorld (KR). For reference only — confirm in the official app or map before flying.",
     "wmsAirspaceCategories": {
       "chZone": "Drone restriction zone",
       "frProhibited": "Flight prohibited *",
@@ -326,6 +327,18 @@
       "ch": "Zone names and rules are shown exactly as published by the Swiss Federal Office of Civil Aviation (FOCA/BAZL) — in German on the German site, otherwise in English. Temporary or local restrictions may not be included, so check the official map before flying.",
       "fr": "* Exceptions may apply under the French “espaces” order of 3 December 2020. Temporary restrictions are not included and some prohibitions are only partially reflected, so check the official map before flying."
     },
+    "staticAirspaceCategories": {
+      "np": "NParks nature reserve/park (drones prohibited)",
+      "pa": "Protected area under the Air Navigation Act",
+      "ai": "Airport no-drone zone (CAA announcement)",
+      "ao": "Wider airport zone (KML label: prohibited above 200 ft)",
+      "rc": "CAA prohibited/restricted area (RCR)"
+    },
+    "staticAirspaceNotes": {
+      "sg": "This map only reflects two Singapore government open datasets: NParks drone-prohibited areas (data from Oct 2025) and protected areas under Section 7 of the Air Navigation Act (data from Apr 2024). The 5 km zones around airports, areas that need a permit and temporary restricted areas are not included, so always check the OneMap drone query that CAAS points to. This site is not an official Singapore government service and is not endorsed by any agency.",
+      "tw": "This map is based on the April 2024 file (KML) of prohibited and restricted areas published by Taiwan's Civil Aeronautics Administration (CAA). Zones set by county or city governments and later changes may not be included, and the exact distances and height rules for each zone must be checked in the CAA announcements. For current information use the airspace query on the CAA drone portal."
+    },
+    "staticAirspacePartialNotice": "This location is not inside the zone data included here. The data covers only some zones, so this does not mean there are no restrictions. Always check the official map.",
     "wmsAirspaceLegendTitle": "Official map legend",
     "airspaceDisclaimerWmsCountry": "Based on official open data, for reference only — not legal advice. Always check {country}'s aviation authority and the official drone map before flying.",
     "airspaceOfficialMapButton": "Open the official {country} drone map",
@@ -1011,6 +1024,151 @@
         },
         "metaTitle": "Australia Drone Rules: CASA Safety Rules Explained",
         "metaDescription": "Australia drone rules from CASA: recreational vs commercial flying, 120 m height limit, 30 m from people, 5.5 km airport distance, safety apps."
+      },
+      "th": {
+        "name": "Thailand",
+        "capital": "Bangkok",
+        "authority": "Civil Aviation Authority of Thailand (CAAT) · National Broadcasting and Telecommunications Commission (NBTC)",
+        "summary": [
+          "In Thailand, drones are overseen by the Civil Aviation Authority of Thailand (CAAT), and the National Broadcasting and Telecommunications Commission (NBTC) handles ownership and radio-frequency registration. According to the Thai government's guide for tourists, every drone must be registered with NBTC regardless of weight, and CAAT registration is also required for drones with a camera or recording device and for drones over 2 kg. A drone cannot be operated until it is registered with both.",
+          "CAAT registration, the online knowledge test and flight approvals are handled on the CAAT UAS Portal. Visitors need a Thai SIM card to create an account, and the guidance lists compulsory third-party liability insurance of at least 1,000,000 baht. The rules have been revised several times since 2025 (CAAT notices in February and June 2026), and flights are now described as generally allowed nationwide after registration, insurance and flight approval, except in controlled districts of seven provinces.",
+          "Because the notices change, confirm the current rules with CAAT before you travel. Flying within 9 km of an airport, over government buildings, hospitals or military zones, and over urban areas or gatherings is not allowed without authorization."
+        ],
+        "highlights": [
+          "Register every drone with NBTC. Register with CAAT as well if the drone has a camera or recording device or weighs more than 2 kg. Drones over 25 kg also need written approval from the Minister of Transport. Show the registration number on the drone (letters at least 3 mm high for drones under 25 kg).",
+          "Visitors create an account on the CAAT UAS Portal, which needs a Thai SIM card for the one-time-password identity check. Flight approval through the portal is requested before each flight.",
+          "Take out third-party liability insurance of at least 1,000,000 baht; it can be arranged locally or abroad. CAAT's online knowledge test gives a drone pilot certificate that is valid for 2 years, and if you fail you can retake it after 24 hours.",
+          "Fly no higher than 90 m (300 ft) above the ground, in daylight and within visual line of sight, and stay out of clouds. Flights above 90 m or at night need prior written approval from CAAT.",
+          "Keep at least 30 m from people, vehicles and structures for drones under 2 kg, and at least 50 m for drones of 2–25 kg. Stay at least 9 km from airports unless you have approval. Violations can lead to up to one year in prison, a fine of up to 40,000 baht, or both."
+        ],
+        "checklist": [
+          "Register the drone with NBTC and, where it applies, with CAAT before you fly, and carry proof of registration.",
+          "Set up your CAAT UAS Portal account (a Thai SIM card is needed) and request flight approval before each flight.",
+          "Buy third-party liability insurance of at least 1,000,000 baht and keep the policy with you.",
+          "Check CAAT's current notice for restricted districts and airport zones, and fly below 90 m, in daylight and in sight."
+        ],
+        "links": {
+          "official": "CAAT (Civil Aviation Authority of Thailand)",
+          "registration": "CAAT UAS Portal",
+          "flightApproval": "NBTC drone registration"
+        },
+        "metaTitle": "Thailand drone rules: registration, insurance and flight approval",
+        "metaDescription": "Thailand drone rules for visitors: NBTC and CAAT registration, 1,000,000 baht insurance, the 90 m altitude limit, airport and restricted-area distances, and the CAAT UAS Portal."
+      },
+      "tw": {
+        "name": "Taiwan",
+        "capital": "Taipei",
+        "authority": "Civil Aeronautics Administration (CAA)",
+        "summary": [
+          "In Taiwan, drones are overseen by the Civil Aeronautics Administration (CAA). Registration and related procedures are handled through the CAA's drone portal, and the requirements depend on the drone's weight and how it is used, so check the portal for the rules that apply to your aircraft before you fly.",
+          "The CAA sets the rules for pilot certificates, and a certificate issued in another country is not automatically valid in Taiwan: foreign certificates need to be recognised by the CAA. Visitors who plan to fly should look into this well before the trip.",
+          "The CAA's guidance describes a maximum height of 400 ft (about 122 m) and flying in daylight only. Notices and zone information are updated on the CAA site, so confirm the current rules there before each trip."
+        ],
+        "highlights": [
+          "Handle registration and related procedures through the CAA drone portal, and check there which weight and use categories apply to your drone.",
+          "Fly no higher than 400 ft (about 122 m) above the ground, and only in daylight.",
+          "Pilot certificate rules are set by the CAA. A certificate from another country needs CAA recognition before you can rely on it in Taiwan.",
+          "Check the CAA's current notices on restricted areas, such as the surroundings of airports, before you choose a flying spot."
+        ],
+        "checklist": [
+          "Open the CAA drone portal and confirm the registration rules for your drone's weight and use.",
+          "If you hold a pilot certificate from another country, check whether the CAA recognises it.",
+          "Plan daytime flights only and keep the drone below 400 ft (about 122 m).",
+          "Read the CAA's latest notices on restricted areas before flying."
+        ],
+        "links": {
+          "official": "CAA (Civil Aeronautics Administration)",
+          "registration": "CAA drone portal"
+        },
+        "metaTitle": "Taiwan drone rules: CAA registration, certificates and the 122 m limit",
+        "metaDescription": "Taiwan drone rules for visitors: CAA drone portal registration, pilot certificate recognition, the 400 ft (about 122 m) daytime-only limit and where to check current notices."
+      },
+      "sg": {
+        "name": "Singapore",
+        "capital": "Singapore",
+        "authority": "Civil Aviation Authority of Singapore (CAAS)",
+        "summary": [
+          "In Singapore, unmanned aircraft are regulated by the Civil Aviation Authority of Singapore (CAAS). A drone heavier than 250 g must be registered and carry a registration label, which costs S$25. Lighter drones are not subject to the registration requirement, but the airspace rules still apply to them.",
+          "Training requirements rise with weight and purpose. According to CAAS, a Basic Training Certificate is needed for drones above 1.5 kg, and a Pilot Licence for drones above 7 kg or for business use. Flights above 200 ft AMSL, near airports or in restricted areas need a Class 2 permit from CAAS.",
+          "Singapore is a small, busy airspace with many no-fly zones, so check the CAAS no-fly zone and flying-area pages before you plan any flight."
+        ],
+        "highlights": [
+          "Register a drone heavier than 250 g with CAAS and attach the registration label (S$25).",
+          "A drone above 1.5 kg needs a Basic Training Certificate. Above 7 kg, or for business use, a Pilot Licence is needed.",
+          "A Class 2 permit from CAAS is required for flights above 200 ft AMSL, near airports and in restricted areas.",
+          "Use the CAAS pages on no-fly zones and unmanned-aircraft flying areas to check your location before every flight."
+        ],
+        "checklist": [
+          "Check the weight of your drone and register it with CAAS if it is heavier than 250 g.",
+          "Confirm whether your drone's weight or your purpose requires a Basic Training Certificate or a Pilot Licence.",
+          "Look up the CAAS no-fly zones and flying areas for your planned location.",
+          "Apply for a Class 2 permit if you plan to fly above 200 ft AMSL, near an airport or in a restricted area."
+        ],
+        "links": {
+          "official": "CAAS (Civil Aviation Authority of Singapore)",
+          "registration": "CAAS drone registration",
+          "airspaceMap": "CAAS no-fly zones and flying areas"
+        },
+        "metaTitle": "Singapore drone rules: registration over 250 g, permits and no-fly zones",
+        "metaDescription": "Singapore drone rules for visitors: CAAS registration above 250 g, the S$25 label, training certificates by weight, Class 2 permits and the no-fly zones to check before you fly."
+      },
+      "ph": {
+        "name": "Philippines",
+        "capital": "Manila",
+        "authority": "Civil Aviation Authority of the Philippines (CAAP)",
+        "summary": [
+          "In the Philippines, remotely piloted aircraft are regulated by the Civil Aviation Authority of the Philippines (CAAP). A drone used commercially must be registered with CAAP whatever its weight, while a drone used non-commercially needs registration only from 7 kg.",
+          "A Remote Pilot (Controller) Certificate is required for commercial operations and for drones of 7 kg or more, and the minimum age is 18. Flights beyond the standard limits need a Special Flight Permit: above 400 ft AGL, at night, within 10 km of an airport and over populated areas.",
+          "Check CAAP's pages on RPAS regulations, registration and types of operations for the current procedure before you plan a flight."
+        ],
+        "highlights": [
+          "Register a commercially used drone of any weight with CAAP. A non-commercial drone needs registration from 7 kg.",
+          "Commercial operators and operators of drones of 7 kg or more need a Remote Pilot (Controller) Certificate, and must be at least 18.",
+          "The standard height limit is 400 ft AGL. Flying above it needs a Special Flight Permit.",
+          "A Special Flight Permit is also needed for night flights, flights within 10 km of an airport and flights over populated areas."
+        ],
+        "checklist": [
+          "Decide whether your flight is commercial, and check the drone's weight against the 7 kg threshold.",
+          "Register with CAAP if the rules require it, and confirm the pilot certificate you need.",
+          "Apply for a Special Flight Permit if you plan to fly above 400 ft AGL, at night, near an airport or over populated areas.",
+          "Read the CAAP pages on types of operations before you fly."
+        ],
+        "links": {
+          "official": "CAAP RPAS regulations",
+          "registration": "CAAP RPA registration",
+          "flightApproval": "CAAP types of operations"
+        },
+        "metaTitle": "Philippines drone rules: CAAP registration, pilot certificate and permits",
+        "metaDescription": "Philippines drone rules for visitors: CAAP registration for commercial drones and drones from 7 kg, the Remote Pilot Certificate, the 400 ft limit and Special Flight Permits."
+      },
+      "hk": {
+        "name": "Hong Kong",
+        "capital": "Hong Kong",
+        "authority": "Civil Aviation Department (CAD)",
+        "summary": [
+          "In Hong Kong, small unmanned aircraft are regulated by the Civil Aviation Department (CAD). A drone heavier than 250 g must be registered through the CAD's eSUA online system.",
+          "The minimum age to fly is 14, and operations classed as advanced need an advanced rating. The maximum height is 300 ft (about 90 m) above the ground.",
+          "The eSUA site also has a drone map for checking where you can fly. Check the CAD's regulatory requirements page for the current rules before you plan a flight."
+        ],
+        "highlights": [
+          "Register a drone heavier than 250 g through the CAD's eSUA system before you fly.",
+          "Pilots must be at least 14 years old.",
+          "Operations classed as advanced need an advanced rating.",
+          "Keep the drone below 300 ft (about 90 m) above the ground, and use the eSUA drone map to check your location."
+        ],
+        "checklist": [
+          "Check your drone's weight and register it in eSUA if it is heavier than 250 g.",
+          "Make sure the pilot is at least 14 years old.",
+          "Check whether your planned operation counts as advanced and needs an advanced rating.",
+          "Look at the eSUA drone map for your location before every flight."
+        ],
+        "links": {
+          "official": "CAD regulatory requirements",
+          "registration": "CAD eSUA registration",
+          "airspaceMap": "eSUA drone map"
+        },
+        "metaTitle": "Hong Kong drone rules: eSUA registration over 250 g and the 300 ft limit",
+        "metaDescription": "Hong Kong drone rules for visitors: eSUA registration above 250 g, the minimum pilot age of 14, advanced ratings, the 300 ft (about 90 m) limit and the eSUA drone map."
       }
     },
     "relatedGuidesTitle": "Related guides",
@@ -1075,6 +1233,31 @@
           "registration": "Not required for recreational flying; required for work",
           "pilot": "Recreational: none. Work: operator accreditation or remote pilot licence",
           "altitude": "120 m above ground level"
+        },
+        "th": {
+          "registration": "NBTC registration for every drone; CAAT registration too for drones with a camera or over 2 kg",
+          "pilot": "CAAT online knowledge test; certificate valid for 2 years",
+          "altitude": "90 m (300 ft), in daylight and within sight"
+        },
+        "tw": {
+          "registration": "Through the CAA drone portal; check the weight and use rules there",
+          "pilot": "Certificate rules set by the CAA; foreign certificates need CAA recognition",
+          "altitude": "400 ft (about 122 m), daylight only"
+        },
+        "sg": {
+          "registration": "Drones over 250 g; registration label S$25",
+          "pilot": "Basic Training Certificate above 1.5 kg; Pilot Licence above 7 kg or for business use",
+          "altitude": "Class 2 permit above 200 ft AMSL, near airports and in restricted areas"
+        },
+        "ph": {
+          "registration": "Commercial drones of any weight; non-commercial from 7 kg",
+          "pilot": "Controller Certificate for commercial use or 7 kg and above; minimum age 18",
+          "altitude": "400 ft AGL; Special Flight Permit above it, at night, within 10 km of an airport and over populated areas"
+        },
+        "hk": {
+          "registration": "Drones over 250 g, through eSUA",
+          "pilot": "Minimum age 14; advanced operations need an advanced rating",
+          "altitude": "300 ft (about 90 m) above the ground"
         }
       }
     }
