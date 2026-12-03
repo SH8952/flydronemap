@@ -456,17 +456,28 @@ export function DroneDashboard({
    * 그 국가의 수도로 지도를 이동시키고, 검색/지도클릭/내 위치 사용과 동일하게
    * 날씨·Kp지수·공역 정보까지 함께 조회한다.
    */
-  function selectCountryCapital(id: RegulationCountryId) {
+  function selectCountryCapital(id: string) {
     userActedRef.current = true;
-    const country = getRegulationCountry(id);
-    if (!country) return;
-    const capitalName = tReg(`countries.${id}.capital`);
-    const countryName = tReg(`countries.${id}.name`);
+    // 규정 페이지에 없는 나라(인도 등 static-airspace 전용)는 자체 수도 좌표와 Home 번역을 쓴다.
+    const staticOnly = STATIC_AIRSPACE_COUNTRIES.find(
+      (c) => c.id === id && c.capital,
+    );
+    const country = staticOnly
+      ? undefined
+      : getRegulationCountry(id as RegulationCountryId);
+    const capital = staticOnly?.capital ?? country?.capital;
+    if (!capital) return;
+    const capitalName = staticOnly
+      ? t(`staticCountryNames.${id}.capital`)
+      : tReg(`countries.${id}.capital`);
+    const countryName = staticOnly
+      ? t(`staticCountryNames.${id}.name`)
+      : tReg(`countries.${id}.name`);
     const loc: GeocodeResult = {
       name: capitalName,
       country: countryName,
-      latitude: country.capital.latitude,
-      longitude: country.capital.longitude,
+      latitude: capital.latitude,
+      longitude: capital.longitude,
     };
     setSelected(loc);
     setSuggestions([]);
@@ -660,7 +671,7 @@ export function DroneDashboard({
         <Select
           value={countryPickerValue}
           onValueChange={(id) => {
-            selectCountryCapital(id as RegulationCountryId);
+            selectCountryCapital(id);
             setCountryPickerValue("");
           }}
         >
@@ -681,7 +692,9 @@ export function DroneDashboard({
             {STATIC_AIRSPACE_COUNTRIES.map((c) => (
               <SelectItem key={c.id} value={c.id}>
                 {t("countryJumpPartialLabel", {
-                  country: tReg(`countries.${c.id}.name`),
+                  country: c.capital
+                    ? t(`staticCountryNames.${c.id}.name`)
+                    : tReg(`countries.${c.id}.name`),
                 })}
               </SelectItem>
             ))}
@@ -1351,6 +1364,10 @@ export function DroneDashboard({
                   ? t("airspaceDisclaimerWmsCountry", {
                       country: countryDisplayName,
                     })
+                  : selectedStaticCountry && countryDisplayName
+                  ? t("airspaceDisclaimerStaticGeneric", {
+                      country: countryDisplayName,
+                    })
                   : countryDisplayName
                     ? t("airspaceDisclaimerGeneric", {
                         country: countryDisplayName,
@@ -1364,6 +1381,11 @@ export function DroneDashboard({
             ) : null}
             {selectedStaticCountry ? (
               <>
+                {selectedStaticCountry.approximate ? (
+                  <p className="mt-2 text-xs font-medium leading-snug text-amber-600 dark:text-amber-400">
+                    {t("staticAirspaceApproxNotice")}
+                  </p>
+                ) : null}
                 <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
                   {t(`staticAirspaceNotes.${selectedStaticCountry.id}`)}
                 </p>
@@ -1404,7 +1426,7 @@ export function DroneDashboard({
               </Button>
             ) : null}
 
-            {selectedStaticCountry ? (
+            {selectedStaticCountry?.officialMapUrl ? (
               <Button variant="outline" size="sm" className="mt-3" asChild>
                 <a
                   href={selectedStaticCountry.officialMapUrl}

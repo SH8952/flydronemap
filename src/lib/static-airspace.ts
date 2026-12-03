@@ -20,10 +20,18 @@
  *     표기된 구역 — 공항별 이름이 붙은 5곳 기준으로 같은 구조로 판단), rc: RCR 번호가 붙은
  *     금지·제한 구역. 현·시 정부 지정 구역과 2024-04 이후 변경은 포함되지 않는다.
  *   구역별 정확한 거리·고도 규칙은 CAA 공고(PDF)에 있어 이 파일 기준으로 단정하지 않는다.
+ *
+ * [필리핀 PH·인도 IN — 근사 데이터(approximate: true), 2026-12-03 추가]
+ *   두 나라는 공개된 공식 구역도 파일이 없어 '공항 좌표 + 공식 규칙 거리'로 계산한 근사 구역이다
+ *   (공항 좌표: OurAirports 퍼블릭 도메인 스냅샷 2026-12-03, 중·대형 공항과 정기편이 있는 소형 공항).
+ *   - ph: 공항 기준점 반경 10km (CAAP 공지 '드론 공항 반경 10km 이내'). 적용 공항·거리 기준점은 공지에 없다.
+ *   - in: 2021 인도 공역 지도 발표문의 황색 구역(공항 외곽 5~8km·8~12km)을 활주로에서 잰 거리로 근사.
+ *     5km 이내는 발표문에 반경이 없어 '적색 구역 추정'(inRed5)으로 구분. 국경·군 시설 등은 미반영.
+ *   화면에는 항상 '공식 구역도가 아닌 근사 표시'임을 함께 보여준다(staticAirspaceApproxNotice).
  */
 import { getCountryCode } from "@/lib/country-info";
 
-export type StaticAirspaceCountryId = "sg" | "tw";
+export type StaticAirspaceCountryId = "sg" | "tw" | "ph" | "in";
 
 export type StaticAirspaceCategoryDef = {
   /** messages Home.staticAirspaceCategories.<id> 번역 키이자 데이터 파일의 `c` 값. */
@@ -41,8 +49,12 @@ export type StaticAirspaceCountryDef = {
   categories: StaticAirspaceCategoryDef[];
   /** 지도 우하단 출처 표기(HTML, Leaflet attribution 형식). */
   mapAttribution: string;
-  /** '공식 드론 지도 열기' 버튼 링크. */
-  officialMapUrl: string;
+  /** '공식 드론 지도 열기' 버튼 링크(공식 지도가 없는 나라는 생략). */
+  officialMapUrl?: string;
+  /** true면 공식 구역도가 아니라 공항 좌표+공식 규칙 거리로 계산한 근사 데이터. */
+  approximate?: boolean;
+  /** 규정 페이지(REGULATION_COUNTRIES)에 없는 나라의 '국가 선택 → 수도 이동'용 좌표. */
+  capital?: { latitude: number; longitude: number };
 };
 
 const DATA_VERSION = "20261203";
@@ -72,6 +84,30 @@ export const STATIC_AIRSPACE_COUNTRIES: StaticAirspaceCountryDef[] = [
     mapAttribution:
       '&copy; <a href="https://www.caa.gov.tw/" target="_blank" rel="noopener noreferrer">交通部民用航空局 (CAA)</a>',
     officialMapUrl: "https://drone.caa.gov.tw/en-US",
+  },
+  {
+    id: "ph",
+    countryCodes: ["PH"],
+    dataUrl: `/airspace/ph-zones.json?v=${DATA_VERSION}`,
+    approximate: true,
+    categories: [{ id: "phAirport10", color: "#dc2626" }],
+    mapAttribution:
+      'Approximate zones computed from airport locations (<a href="https://ourairports.com/" target="_blank" rel="noopener noreferrer">OurAirports</a>, public domain) and published rules &mdash; not an official map',
+  },
+  {
+    id: "in",
+    countryCodes: ["IN"],
+    dataUrl: `/airspace/in-zones.json?v=${DATA_VERSION}`,
+    approximate: true,
+    capital: { latitude: 28.6139, longitude: 77.209 },
+    categories: [
+      { id: "inRed5", color: "#dc2626" },
+      { id: "inYellow58", color: "#f59e0b" },
+      { id: "inYellow812", color: "#eab308" },
+    ],
+    mapAttribution:
+      'Approximate zones computed from airport locations (<a href="https://ourairports.com/" target="_blank" rel="noopener noreferrer">OurAirports</a>, public domain) and published rules &mdash; not an official map',
+    officialMapUrl: "https://digitalsky.dgca.gov.in/airspace-map/#/app",
   },
 ];
 
