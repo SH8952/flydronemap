@@ -627,7 +627,8 @@
         "heading": "De dónde salen los datos",
         "body": [
           "El tiempo (viento, ráfagas, visibilidad y temperatura) procede de Open-Meteo. El índice Kp planetario procede del Centro de Predicción del Clima Espacial de la NOAA (SWPC).",
-          "Las capas de espacio aéreo proceden de servicios públicos oficiales: el FAA UAS Facility Map y los datos de espacio aéreo de EE. UU., VWorld para Corea del Sur, las zonas geográficas UAS de ENAIRE para España DIPUL para Alemania, el mapa de drones de la FOCA para Suiza y el mapa de restricciones de la DGAC para Francia. Para Japón, de momento solo enlazamos las páginas oficiales del MLIT."
+          "Las capas de espacio aéreo proceden de servicios públicos oficiales: el FAA UAS Facility Map y los datos de espacio aéreo de EE. UU., VWorld para Corea del Sur, las zonas geográficas UAS de ENAIRE para España DIPUL para Alemania, el mapa de drones de la FOCA para Suiza y el mapa de restricciones de la DGAC para Francia. Para Japón, de momento solo enlazamos las páginas oficiales del MLIT.",
+          "El tiempo y el índice Kp se actualizan desde los servidores como máximo cada 5 minutos, y las cifras meteorológicas son valores de modelo que pueden diferir de las condiciones reales sobre el terreno. El veredicto (bueno, precaución, no volar) usa los umbrales de 5,6 y 9,7 m/s para las ráfagas, Kp 4 y 5, y límites fijos de precipitación y visibilidad. No los fija ninguna autoridad: son reglas prácticas propias de este sitio, más conservadoras que la resistencia máxima al viento que indican los fabricantes. Los criterios completos están en la nota «Cómo se fijan los umbrales» de la página de inicio."
         ]
       },
       {
@@ -1014,7 +1015,69 @@
     },
     "relatedGuidesTitle": "Guías relacionadas",
     "sourcesTitle": "Fuentes",
-    "sourcesNote": "Resumen contrastado con las páginas oficiales siguientes el {date}. La normativa cambia: confirma con la autoridad antes de volar."
+    "sourcesNote": "Resumen contrastado con las páginas oficiales siguientes el {date}. La normativa cambia: confirma con la autoridad antes de volar.",
+    "compare": {
+      "title": "Comparación de países de un vistazo",
+      "intro": "Un resumen lado a lado de tres puntos clave por país. Es un resumen de referencia, no asesoramiento legal; la fecha de comprobación y las fuentes oficiales están al final de cada página de país, y las normas pueden cambiar, así que consulta a la autoridad oficial antes de volar.",
+      "columns": {
+        "country": "País",
+        "registration": "Registro",
+        "pilot": "Cualificación del piloto",
+        "altitude": "Límite de altura"
+      },
+      "rows": {
+        "us": {
+          "registration": "Drones de 250 g (0,55 lb) o más",
+          "pilot": "Recreativo: prueba gratuita TRUST. Trabajo: certificado de piloto remoto FAA Part 107",
+          "altitude": "400 ft en espacio aéreo no controlado (clase G); el espacio controlado requiere autorización de la FAA"
+        },
+        "kr": {
+          "registration": "Multicópteros de más de 2 kg, o drones usados en una actividad comercial",
+          "pilot": "Depende del tipo y peso del dron; consulta la página de KOTSA",
+          "altitude": "Las alturas de 150 m o más requieren permiso"
+        },
+        "jp": {
+          "registration": "Drones de 100 g o más volados al aire libre",
+          "pilot": "Un certificado de competencia puede sustituir al permiso en algunos vuelos especiales (de noche, sobre zonas densamente pobladas, fuera de la vista)",
+          "altitude": "150 m o más sobre el suelo o el agua requiere aprobación"
+        },
+        "es": {
+          "registration": "250 g o más, o con cámara o sensor que pueda captar datos personales (salvo juguetes)",
+          "pilot": "Certificado A1/A3 online gratuito; el A2 requiere un examen adicional",
+          "altitude": "120 m (categoría abierta)"
+        },
+        "de": {
+          "registration": "250 g o más, o con cámara o sensor que pueda captar datos personales (salvo juguetes)",
+          "pilot": "Certificado A1/A3 desde 250 g; el A2 requiere un examen adicional. El seguro de responsabilidad civil es obligatorio",
+          "altitude": "120 m (categoría abierta)"
+        },
+        "fr": {
+          "registration": "Más de 250 g, o con cámara, micrófono u otro sensor que pueda recoger datos personales (salvo juguetes)",
+          "pilot": "A1/A3: formación y examen de 40 preguntas; el A2 añade formación práctica. Edad mínima 14 años",
+          "altitude": "120 m (categoría abierta)"
+        },
+        "ch": {
+          "registration": "Obligatorio salvo que el dron pese menos de 250 g y no tenga cámara ni sensor para datos personales",
+          "pilot": "Certificado A1/A3 o A2 (no hace falta para la clase C0)",
+          "altitude": "120 m sobre el suelo"
+        },
+        "gb": {
+          "registration": "ID de operador: 250 g o más, o 100 g o más con cámara",
+          "pilot": "Flyer ID (examen teórico online) desde 100 g",
+          "altitude": "120 m (400 ft)"
+        },
+        "ca": {
+          "registration": "De 250 g hasta 25 kg; no hace falta por debajo de 250 g",
+          "pilot": "Certificado básico (14 años); certificado avanzado (16 años) para espacio controlado o volar más cerca de personas",
+          "altitude": "Consulta las páginas de Transport Canada para el límite"
+        },
+        "au": {
+          "registration": "No obligatorio para vuelo recreativo; obligatorio para trabajo",
+          "pilot": "Recreativo: ninguna. Trabajo: acreditación de operador o licencia de piloto remoto",
+          "altitude": "120 m sobre el nivel del suelo"
+        }
+      }
+    }
   },
   "Contact": {
     "title": "Contacta con FlyDroneMap",

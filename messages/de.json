@@ -627,7 +627,8 @@
         "heading": "Woher die Daten stammen",
         "body": [
           "Wetterdaten (Wind, Böen, Sichtweite, Temperatur) stammen von Open-Meteo, der planetare Kp-Index vom Space Weather Prediction Center (SWPC) der NOAA.",
-          "Die Luftraumebenen stammen aus öffentlichen amtlichen Diensten: FAA UAS Facility Map und Luftraumdaten für die USA, VWorld für Südkorea, die UAS-Geozonen von ENAIRE für Spanien DIPUL für Deutschland, die BAZL-Drohnenkarte für die Schweiz und die DGAC-Beschränkungskarte für Frankreich. Für Japan verlinken wir derzeit nur die offiziellen Seiten des MLIT."
+          "Die Luftraumebenen stammen aus öffentlichen amtlichen Diensten: FAA UAS Facility Map und Luftraumdaten für die USA, VWorld für Südkorea, die UAS-Geozonen von ENAIRE für Spanien DIPUL für Deutschland, die BAZL-Drohnenkarte für die Schweiz und die DGAC-Beschränkungskarte für Frankreich. Für Japan verlinken wir derzeit nur die offiziellen Seiten des MLIT.",
+          "Wetter- und Kp-Daten werden von den Servern höchstens alle 5 Minuten neu abgerufen; die Wetterwerte sind modellbasierte Werte und können von den Bedingungen vor Ort abweichen. Die Bewertung (gut, Vorsicht, nicht fliegen) nutzt Grenzen von 5,6 und 9,7 m/s für Böen, Kp 4 und 5 sowie feste Grenzen für Niederschlag und Sicht. Diese legt keine Behörde fest: Es sind eigene Faustregeln dieser Website, vorsichtiger als die vom Hersteller angegebene maximale Windbeständigkeit. Die vollständigen Kriterien stehen im Hinweis „So werden die Schwellenwerte festgelegt“ auf der Startseite."
         ]
       },
       {
@@ -1014,7 +1015,69 @@
     },
     "relatedGuidesTitle": "Ähnliche Ratgeber",
     "sourcesTitle": "Quellen",
-    "sourcesNote": "Zusammenfassung am {date} mit den folgenden offiziellen Seiten abgeglichen. Regeln ändern sich – bestätigen Sie sie vor dem Flug bei der Behörde."
+    "sourcesNote": "Zusammenfassung am {date} mit den folgenden offiziellen Seiten abgeglichen. Regeln ändern sich – bestätigen Sie sie vor dem Flug bei der Behörde.",
+    "compare": {
+      "title": "Länder im Überblick",
+      "intro": "Eine kurze Gegenüberstellung von drei wichtigen Punkten pro Land. Sie dient nur zur Orientierung und ist keine Rechtsberatung; Prüfdatum und offizielle Quellen stehen am Ende jeder Länderseite. Regeln können sich ändern – prüfe sie vor dem Flug bei der zuständigen Behörde.",
+      "columns": {
+        "country": "Land",
+        "registration": "Registrierung",
+        "pilot": "Pilotenqualifikation",
+        "altitude": "Höhenbegrenzung"
+      },
+      "rows": {
+        "us": {
+          "registration": "Drohnen ab 250 g (0,55 lb)",
+          "pilot": "Freizeit: kostenloser TRUST-Test. Beruflich: FAA-Part-107-Fernpilotenzeugnis",
+          "altitude": "400 ft im unkontrollierten Luftraum (Klasse G); im kontrollierten Luftraum ist eine FAA-Genehmigung nötig"
+        },
+        "kr": {
+          "registration": "Multicopter über 2 kg oder gewerblich genutzte Drohnen",
+          "pilot": "Hängt von Art und Gewicht der Drohne ab; siehe KOTSA-Seite",
+          "altitude": "Ab 150 m Höhe ist eine Genehmigung nötig"
+        },
+        "jp": {
+          "registration": "Im Freien geflogene Drohnen ab 100 g",
+          "pilot": "Ein Kompetenznachweis kann bei manchen Sonderflügen (nachts, über dicht besiedelten Gebieten, außerhalb der Sichtweite) die Genehmigung ersetzen",
+          "altitude": "Ab 150 m über Boden oder Wasser ist eine Genehmigung nötig"
+        },
+        "es": {
+          "registration": "Ab 250 g oder mit Kamera bzw. Sensor, der personenbezogene Daten erfassen kann (Spielzeug ausgenommen)",
+          "pilot": "Kostenloses Online-Zertifikat A1/A3; A2 erfordert eine zusätzliche Prüfung",
+          "altitude": "120 m (Kategorie „Offen“)"
+        },
+        "de": {
+          "registration": "Ab 250 g oder mit Kamera bzw. Sensor, der personenbezogene Daten erfassen kann (Spielzeug ausgenommen)",
+          "pilot": "A1/A3-Zertifikat ab 250 g; A2 erfordert eine zusätzliche Prüfung. Haftpflichtversicherung ist Pflicht",
+          "altitude": "120 m (Kategorie „Offen“)"
+        },
+        "fr": {
+          "registration": "Über 250 g oder mit Kamera, Mikrofon oder anderem Sensor, der personenbezogene Daten erfassen kann (Spielzeug ausgenommen)",
+          "pilot": "A1/A3: Schulung und Prüfung mit 40 Fragen; A2 verlangt zusätzlich praktische Schulung. Mindestalter 14 Jahre",
+          "altitude": "120 m (Kategorie „Offen“)"
+        },
+        "ch": {
+          "registration": "Pflicht, außer die Drohne wiegt unter 250 g und hat keine Kamera oder keinen Sensor für personenbezogene Daten",
+          "pilot": "A1/A3- oder A2-Zertifikat (bei Klasse C0 nicht nötig)",
+          "altitude": "120 m über Grund"
+        },
+        "gb": {
+          "registration": "Operator ID: ab 250 g oder ab 100 g mit Kamera",
+          "pilot": "Flyer ID (Online-Theorietest) ab 100 g",
+          "altitude": "120 m (400 ft)"
+        },
+        "ca": {
+          "registration": "Von 250 g bis 25 kg; unter 250 g nicht nötig",
+          "pilot": "Basis-Zertifikat (14 Jahre); Advanced-Zertifikat (16 Jahre) für kontrollierten Luftraum oder Flüge näher an Personen",
+          "altitude": "Grenze auf den Seiten von Transport Canada prüfen"
+        },
+        "au": {
+          "registration": "Für Freizeitflüge nicht nötig; für berufliche Flüge nötig",
+          "pilot": "Freizeit: keine. Beruflich: Betreiberakkreditierung oder Fernpilotenlizenz",
+          "altitude": "120 m über Grund"
+        }
+      }
+    }
   },
   "Contact": {
     "title": "Kontakt zu FlyDroneMap",

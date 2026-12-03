@@ -627,7 +627,8 @@
         "heading": "Where the data comes from",
         "body": [
           "Weather data — wind, gusts, visibility and temperature — comes from Open-Meteo. The planetary Kp index comes from NOAA's Space Weather Prediction Center (SWPC).",
-          "Airspace layers come from official public services: the FAA UAS Facility Map and airspace data for the United States, VWorld for South Korea, ENAIRE's UAS geographical zones for Spain, DIPUL for Germany, FOCA's drone map for Switzerland, and the DGAC restriction map for France. For Japan we currently link to the official MLIT pages only."
+          "Airspace layers come from official public services: the FAA UAS Facility Map and airspace data for the United States, VWorld for South Korea, ENAIRE's UAS geographical zones for Spain, DIPUL for Germany, FOCA's drone map for Switzerland, and the DGAC restriction map for France. For Japan we currently link to the official MLIT pages only.",
+          "Weather and Kp data are refreshed from the servers at most every 5 minutes, and the weather figures are model-based values that can differ from conditions on the ground. The verdict (good, caution, no-fly) uses cut-offs of 5.6 and 9.7 m/s for gusts, Kp 4 and 5, and set limits for precipitation and visibility. These are not set by any authority: they are this site's own rules of thumb, kept more conservative than the maximum wind resistance manufacturers list. The full criteria are in the \"How the thresholds are set\" note on the home page."
         ]
       },
       {
@@ -1014,7 +1015,69 @@
     },
     "relatedGuidesTitle": "Related guides",
     "sourcesTitle": "Sources",
-    "sourcesNote": "Summary checked against the official pages below on {date}. Rules change — confirm with the authority before flying."
+    "sourcesNote": "Summary checked against the official pages below on {date}. Rules change — confirm with the authority before flying.",
+    "compare": {
+      "title": "Compare the countries at a glance",
+      "intro": "A short side-by-side summary of three key points for each country. It is a reference summary, not legal advice; the confirmation date and official sources are at the bottom of each country page, and rules can change, so check the official authority before you fly.",
+      "columns": {
+        "country": "Country",
+        "registration": "Registration",
+        "pilot": "Pilot qualification",
+        "altitude": "Altitude limit"
+      },
+      "rows": {
+        "us": {
+          "registration": "Drones of 250 g (0.55 lb) or more",
+          "pilot": "Recreational: free TRUST test. Work: FAA Part 107 Remote Pilot Certificate",
+          "altitude": "400 ft in uncontrolled (Class G) airspace; controlled airspace needs FAA authorization"
+        },
+        "kr": {
+          "registration": "Multicopters over 2 kg, or drones used in a business",
+          "pilot": "Depends on the drone's type and weight; check the KOTSA page",
+          "altitude": "Altitudes of 150 m or higher need permission"
+        },
+        "jp": {
+          "registration": "Drones of 100 g or more flown outdoors",
+          "pilot": "A skill certificate can replace the permit for some special flights (night, over densely inhabited districts, beyond visual line of sight)",
+          "altitude": "150 m or higher above the ground or water needs approval"
+        },
+        "es": {
+          "registration": "250 g or more, or a camera or sensor that can capture personal data (toys excepted)",
+          "pilot": "Free online A1/A3 certificate; A2 needs an extra exam",
+          "altitude": "120 m (Open category)"
+        },
+        "de": {
+          "registration": "250 g or more, or a camera or sensor that can capture personal data (toys excepted)",
+          "pilot": "A1/A3 certificate from 250 g; A2 needs an additional exam. Liability insurance is mandatory",
+          "altitude": "120 m (Open category)"
+        },
+        "fr": {
+          "registration": "More than 250 g, or a camera, microphone or other sensor that can collect personal data (toys excepted)",
+          "pilot": "A1/A3: training and a 40-question exam; A2 adds practical training. Minimum age 14",
+          "altitude": "120 m (Open category)"
+        },
+        "ch": {
+          "registration": "Required unless the drone is under 250 g and has no camera or sensor for personal data",
+          "pilot": "A1/A3 or A2 certificate (not needed for class C0 drones)",
+          "altitude": "120 m above ground"
+        },
+        "gb": {
+          "registration": "Operator ID: 250 g or more, or 100 g or more with a camera",
+          "pilot": "Flyer ID (online theory test) for 100 g or more",
+          "altitude": "120 m (400 ft)"
+        },
+        "ca": {
+          "registration": "From 250 g up to 25 kg; not needed under 250 g",
+          "pilot": "Basic certificate (age 14); Advanced certificate (age 16) for controlled airspace or flying closer to people",
+          "altitude": "Check Transport Canada's pages for the limit"
+        },
+        "au": {
+          "registration": "Not required for recreational flying; required for work",
+          "pilot": "Recreational: none. Work: operator accreditation or remote pilot licence",
+          "altitude": "120 m above ground level"
+        }
+      }
+    }
   },
   "Contact": {
     "title": "Contact FlyDroneMap",
