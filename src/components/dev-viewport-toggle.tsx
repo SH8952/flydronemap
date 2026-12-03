@@ -16,7 +16,7 @@ import { Monitor, Smartphone } from "lucide-react";
  */
 const PHONE = { label: "Galaxy S24 Ultra", width: 412, height: 915 };
 
-function DevViewportToggleInner() {
+function DevViewportToggleInner({ className = "" }: { className?: string }) {
   // 서버·첫 렌더에서는 숨김(true) → 브라우저에서 iframe 안인지 판정(iframe 안이면 계속 숨김).
   const inFrame = useSyncExternalStore(
     () => () => {},
@@ -51,11 +51,11 @@ function DevViewportToggleInner() {
           setSrc(window.location.pathname + window.location.search + window.location.hash);
           setOpen(true);
         }}
-        className="inline-flex items-center gap-1.5 rounded-md border border-dashed border-border px-2 py-1 text-xs text-muted-foreground hover:text-foreground"
+        className={`flex size-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-muted hover:text-foreground ${className}`}
         title="개발자 전용: 모바일 화면(Galaxy S24 Ultra) 미리보기"
+        aria-label="개발자 전용: 모바일 화면 미리보기"
       >
-        <Smartphone className="size-3.5" aria-hidden="true" />
-        모바일 (DEV)
+        <Smartphone className="size-5" aria-hidden="true" />
       </button>
 
       {open ? (
@@ -67,10 +67,11 @@ function DevViewportToggleInner() {
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="inline-flex items-center gap-1.5 rounded-md border border-white/30 px-2 py-1 text-white hover:bg-white/10"
+              className="inline-flex items-center rounded-md border border-white/30 p-1.5 text-white hover:bg-white/10"
+              title="PC 화면으로 돌아가기 (Esc)"
+              aria-label="PC 화면으로 돌아가기"
             >
-              <Monitor className="size-3.5" aria-hidden="true" />
-              PC (Esc)
+              <Monitor className="size-4" aria-hidden="true" />
             </button>
           </div>
           <iframe
@@ -88,7 +89,7 @@ function DevViewportToggleInner() {
   );
 }
 
-export function DevViewportToggle() {
+export function DevViewportToggle({ className }: { className?: string }) {
   if (process.env.NODE_ENV !== "development") return null;
-  return <DevViewportToggleInner />;
+  return <DevViewportToggleInner className={className} />;
 }

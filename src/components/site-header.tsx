@@ -6,6 +6,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { DevViewportToggle } from "@/components/dev-viewport-toggle";
 import type { Locale } from "@/i18n/routing";
 
 const navLinkClass =
@@ -54,6 +55,8 @@ export function SiteHeader({
           </Link>
           <LanguageSwitcher guideLocales={guideLocales} />
           <ThemeToggle />
+          {/* 개발자 전용(npm run dev 에서만 표시): PC/모바일 화면 전환 */}
+          <DevViewportToggle className="-ml-3" />
         </nav>
 
         {/* Mobile: not enough width for 3 text links + language select without
@@ -61,6 +64,8 @@ export function SiteHeader({
         <div className="flex items-center gap-2 sm:hidden">
           <LanguageSwitcher guideLocales={guideLocales} />
           <ThemeToggle />
+          {/* 개발자 전용(npm run dev 에서만 표시): PC/모바일 화면 전환 */}
+          <DevViewportToggle className="-ml-2" />
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}

@@ -5,11 +5,10 @@ import { useLocale, useTranslations } from "next-intl";
 import { Globe, Rss } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { VisitorCounter } from "@/components/visitor-counter";
-import { DevViewportToggle } from "@/components/dev-viewport-toggle";
 import { ShareButton } from "@/components/share-button";
 import { SITE_URL } from "@/lib/seo";
 
-// 2026-12-01 푸터를 ExifLens(exifnd.com)와 같은 2단 형식으로 맞춤: 1열 = 저작권 · 방문자 카운터(+개발자 전용 전환 버튼),
+// 2026-12-01 푸터를 ExifLens(exifnd.com)와 같은 2단 형식으로 맞춤: 1열 = 저작권 · 방문자 카운터(개발자 전용 전환 버튼은 12-03 헤더로 이동),
 // 2열 = 언어 링크(지구본 + 점 구분) · 메뉴 링크. 언어 전환 드롭다운은 JS 클릭이라 검색엔진이 따라갈 수 없어
 // 각 언어 홈으로 가는 일반 <a> 링크를 둔다(모든 언어 홈은 항상 존재, 현재 언어는 제외).
 const FOOTER_LANGUAGES = [
@@ -37,8 +36,6 @@ export function SiteFooter() {
           <p>© {year} FlyDroneMap. {t("rights")}</p>
           <div className="flex items-center gap-3">
             <VisitorCounter />
-            {/* 개발자 전용(npm run dev 에서만 표시): PC/모바일 화면 전환 */}
-            <DevViewportToggle />
           </div>
         </div>
         <div className="flex flex-col items-center justify-between gap-3 border-t border-border/60 pt-4 sm:flex-row">
