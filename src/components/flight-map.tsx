@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import {
   MapContainer,
   TileLayer,
@@ -89,6 +89,20 @@ type FlightMapProps = {
   staticZoneLayers?: StaticZoneMapLayer[];
   /** staticZoneLayers 의 데이터 출처 표기(HTML, Leaflet attribution 형식). */
   staticZoneAttribution?: string;
+  /**
+   * 지도를 움직이거나 확대·축소해 멈춘 뒤(약 0.3초 지나 한 번) 현재 화면 범위를 알려 준다.
+   * 조각 파일로 나뉜 정적 구역(일본)을 화면에 맞춰 불러오는 데 쓰며, 넘기지 않으면 아무 일도 하지 않는다.
+   */
+  onViewChange?: (view: MapViewInfo) => void;
+};
+
+/** 지도 화면 범위(경도는 -180~180으로 정규화하지 않은 Leaflet 값 — 받는 쪽에서 필요하면 wrap). */
+export type MapViewInfo = {
+  south: number;
+  west: number;
+  north: number;
+  east: number;
+  zoom: number;
 };
 
 function AddAttribution({ text }: { text: string }) {
@@ -99,6 +113,41 @@ function AddAttribution({ text }: { text: string }) {
       map.attributionControl.removeAttribution(text);
     };
   }, [map, text]);
+  return null;
+}
+
+function ViewChangeWatcher({
+  onViewChange,
+}: {
+  onViewChange?: (view: MapViewInfo) => void;
+}) {
+  const map = useMap();
+  // 렌더마다 새 함수가 넘어와도 이벤트를 다시 걸지 않도록 최신 콜백만 ref 로 보관한다.
+  const callbackRef = useRef(onViewChange);
+  useEffect(() => {
+    callbackRef.current = onViewChange;
+  });
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const handle = () => {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => {
+        const b = map.getBounds();
+        callbackRef.current?.({
+          south: b.getSouth(),
+          west: b.getWest(),
+          north: b.getNorth(),
+          east: b.getEast(),
+          zoom: map.getZoom(),
+        });
+      }, 300);
+    };
+    map.on("moveend", handle);
+    return () => {
+      map.off("moveend", handle);
+      if (timer) clearTimeout(timer);
+    };
+  }, [map]);
   return null;
 }
 
@@ -142,6 +191,7 @@ export function FlightMap({
   mapOverlay,
   staticZoneLayers,
   staticZoneAttribution,
+  onViewChange,
 }: FlightMapProps) {
   const zoneColor = restricted ? "#ef4444" : "#3b82f6";
 
@@ -159,6 +209,7 @@ export function FlightMap({
         />
         <RecenterOnChange lat={latitude} lon={longitude} />
         <ClickHandler onMapClick={onMapClick} />
+        {onViewChange ? <ViewChangeWatcher onViewChange={onViewChange} /> : null}
         <Marker position={[latitude, longitude]} icon={markerIcon} />
 
         {faaBoundary ? (

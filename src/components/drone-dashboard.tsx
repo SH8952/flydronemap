@@ -81,6 +81,8 @@ import {
   buildStaticZoneLayers,
   getStaticAirspaceCountry,
   loadStaticZones,
+  loadStaticZonesInBounds,
+  STATIC_SHARD_MIN_ZOOM,
   lookupStaticZones,
   type StaticAirspaceZones,
   type StaticZone,
@@ -327,6 +329,8 @@ export function DroneDashboard({
   // 사용자가 검색/버튼/지도클릭 등 직접 조작을 시작했는지 추적. true가 되면
   // IP 기반 자동 위치 감지 결과가 늦게 도착해도 사용자의 선택을 덮어쓰지 않음.
   const userActedRef = useRef(false);
+  // 지도 이동에 따른 정적 구역(일본) 로드 — 오래된 응답이 최신 화면을 덮어쓰지 않도록 요청 번호를 둔다.
+  const staticViewReqRef = useRef(0);
 
   function handleSearchInput(value: string) {
     userActedRef.current = true;
@@ -377,6 +381,7 @@ export function DroneDashboard({
       const wmsCountry = getWmsAirspaceCountry(lat, lon);
       // 싱가포르·대만 — 정적 구역 파일을 브라우저가 받아 직접 판정한다(서버 호출 없음).
       const staticCountry = getStaticAirspaceCountry(lat, lon);
+      staticViewReqRef.current += 1;
       const [res, krZone, usZones, esZones, deZones, wmsZones, staticZones] =
         await Promise.all([
           fetch(`/api/dashboard?lat=${lat}&lon=${lon}`),
@@ -398,7 +403,9 @@ export function DroneDashboard({
           wmsCountry
             ? fetchWmsAirspaceZones(wmsCountry, lat, lon, locale)
             : Promise.resolve(null),
-          staticCountry ? loadStaticZones(staticCountry) : Promise.resolve(null),
+          staticCountry
+            ? loadStaticZones(staticCountry, lat, lon)
+            : Promise.resolve(null),
         ]);
       if (!res.ok) throw new Error("failed");
       const json = (await res.json()) as DashboardData;
@@ -623,6 +630,27 @@ export function DroneDashboard({
     selectedStaticCountry && staticZoneSet?.id === selectedStaticCountry.id
       ? buildStaticZoneLayers(selectedStaticCountry, staticZoneSet.zones)
       : undefined;
+  // 조각 파일 나라(일본)는 지도를 움직이면 화면에 걸친 조각을 불러와 구역이 따라 나오게 한다.
+  // 핀이 찍힌 나라일 때만 동작하고(다른 나라 지도로 밀어도 그 나라 구역은 그리지 않음),
+  // 줌이 너무 멀면 구역을 숨긴다. 날씨·Kp·공역 카드 판정은 다시 조회하지 않는다.
+  async function handleMapViewChange(view: {
+    south: number;
+    west: number;
+    north: number;
+    east: number;
+    zoom: number;
+  }) {
+    const country = selectedStaticCountry;
+    if (!country?.shards) return;
+    const req = ++staticViewReqRef.current;
+    if (view.zoom < STATIC_SHARD_MIN_ZOOM) {
+      setStaticZoneSet({ id: country.id, zones: [] });
+      return;
+    }
+    const zones = await loadStaticZonesInBounds(country, view);
+    if (!zones || req !== staticViewReqRef.current) return;
+    setStaticZoneSet({ id: country.id, zones });
+  }
   const prioritySummary = priorityRegulationId
     ? (
         tReg.raw(`countries.${priorityRegulationId}.summary`) as
@@ -783,6 +811,7 @@ export function DroneDashboard({
                     : undefined
           }
           onMapClick={selectCoordinates}
+          onViewChange={selectedStaticCountry?.shards ? handleMapViewChange : undefined}
           clickHintText={t("clickMapHint")}
           airspaceOverlayLayers={
             isInSouthKorea(selected.latitude, selected.longitude)
@@ -1405,6 +1434,20 @@ export function DroneDashboard({
                       Singapore Open Data Licence version 1.0
                     </a>
                     .
+                  </p>
+                ) : null}
+                {selectedStaticCountry.id === "jp" ? (
+                  <p className="mt-2 text-[11px] leading-snug text-muted-foreground">
+                    出典：
+                    <a
+                      href="https://www.e-stat.go.jp/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2"
+                    >
+                      政府統計の総合窓口(e-Stat)
+                    </a>
+                    （総務省統計局）「令和2年国勢調査 人口集中地区境界データ」を加工して作成。
                   </p>
                 ) : null}
               </>

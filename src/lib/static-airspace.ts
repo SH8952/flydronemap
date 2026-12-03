@@ -28,10 +28,18 @@
  *   - in: 2021 인도 공역 지도 발표문의 황색 구역(공항 외곽 5~8km·8~12km)을 활주로에서 잰 거리로 근사.
  *     5km 이내는 발표문에 반경이 없어 '적색 구역 추정'(inRed5)으로 구분. 국경·군 시설 등은 미반영.
  *   화면에는 항상 '공식 구역도가 아닌 근사 표시'임을 함께 보여준다(staticAirspaceApproxNotice).
+ *
+ * [일본 JP — 인구집중지구(DID), 2026-12-03 추가]
+ *   총무성 통계국 e-Stat 「令和2年国勢調査 人口集中地区境界データ」(JGD2011 경위도 Shapefile)를
+ *   약 20m로 단순화해 도도부현별 47개 파일(`public/airspace/jp-did/<코드>.json`)로 나눈 사본.
+ *   (법적으로는 DID에서의 무인기 비행에 허가가 필요하지만, 경계는 국토지리원 지도와 어긋날 수 있고
+ *   법적 판단용이 아니므로 화면에는 '참고용'으로만 보여준다.) 공항 주변 공역은 포함되지 않는다.
+ *   출처는 e-Stat이며 '가공해서 작성'했음과 정부 보증이 아님을 화면에 함께 표기한다.
+ *   파일이 커서(전국 약 5MB) 선택 위치 주변 도도부현 파일만 받는다 — `shards` 참고.
  */
 import { getCountryCode } from "@/lib/country-info";
 
-export type StaticAirspaceCountryId = "sg" | "tw" | "ph" | "in";
+export type StaticAirspaceCountryId = "sg" | "tw" | "ph" | "in" | "jp";
 
 export type StaticAirspaceCategoryDef = {
   /** messages Home.staticAirspaceCategories.<id> 번역 키이자 데이터 파일의 `c` 값. */
@@ -43,8 +51,13 @@ export type StaticAirspaceCountryDef = {
   id: StaticAirspaceCountryId;
   /** country-coder(src/lib/country-info.ts)가 돌려주는 ISO 3166-1 alpha-2 코드. */
   countryCodes: string[];
-  /** 단순화한 구역 데이터 파일 주소. */
+  /** 단순화한 구역 데이터 파일 주소. `shards`가 있으면 `{shard}` 자리에 조각 코드가 들어간다. */
   dataUrl: string;
+  /**
+   * 파일이 커서 조각(도도부현 등)으로 나눈 나라. bboxes는 조각 코드 → [최소경도, 최소위도, 최대경도, 최대위도],
+   * margin(도)만큼 넓힌 상자가 선택 위치를 포함하는 조각만 내려받는다.
+   */
+  shards?: { margin: number; bboxes: Record<string, [number, number, number, number]> };
   /** 같은 이름의 구역이 여러 분류에 걸리면 앞쪽(우선순위 높은) 분류만 보여준다. */
   categories: StaticAirspaceCategoryDef[];
   /** 지도 우하단 출처 표기(HTML, Leaflet attribution 형식). */
@@ -109,6 +122,45 @@ export const STATIC_AIRSPACE_COUNTRIES: StaticAirspaceCountryDef[] = [
       'Approximate zones computed from airport locations (<a href="https://ourairports.com/" target="_blank" rel="noopener noreferrer">OurAirports</a>, public domain) and published rules &mdash; not an official map',
     officialMapUrl: "https://digitalsky.dgca.gov.in/airspace-map/#/app",
   },
+  {
+    id: "jp",
+    countryCodes: ["JP"],
+    dataUrl: `/airspace/jp-did/{shard}.json?v=${DATA_VERSION}`,
+    categories: [{ id: "jpDid", color: "#6366f1" }],
+    mapAttribution:
+      '「<a href="https://www.e-stat.go.jp/" target="_blank" rel="noopener noreferrer">政府統計の総合窓口(e-Stat)</a>」(総務省統計局)の令和2年国勢調査 人口集中地区境界データを加工して作成',
+    officialMapUrl:
+      "https://maps.gsi.go.jp/#8/35.556250/139.731674/&base=std&ls=std%7Cdid2020%7Ckokuarea&blend=0&disp=111&lcd=kokuarea",
+    shards: {
+      margin: 0.1,
+      bboxes: {
+        "01": [140.257, 41.748, 145.609, 45.443], "02": [140.434, 40.472, 141.57, 41.308],
+        "03": [141.081, 38.912, 141.963, 40.2], "04": [140.609, 37.963, 141.578, 38.901],
+        "05": [139.983, 39.142, 140.584, 40.296], "06": [139.795, 37.887, 140.414, 38.942],
+        "07": [139.855, 36.884, 140.998, 37.839], "08": [139.695, 35.781, 140.787, 36.723],
+        "09": [139.38, 36.22, 140.068, 36.987], "10": [138.87, 36.222, 139.569, 36.659],
+        "11": [139.063, 35.754, 139.893, 36.254], "12": [139.825, 34.976, 140.87, 35.989],
+        "13": [139.208, 35.501, 139.921, 35.818], "14": [139.076, 35.138, 139.797, 35.643],
+        "15": [137.839, 37.013, 139.496, 38.237], "16": [136.855, 36.63, 137.417, 36.873],
+        "17": [136.3, 36.274, 136.991, 37.407], "18": [135.73, 35.488, 136.514, 36.231],
+        "19": [138.503, 35.472, 139.125, 35.701], "20": [137.793, 35.489, 138.495, 36.759],
+        "21": [136.513, 35.303, 137.513, 36.243], "22": [137.48, 34.659, 139.132, 35.323],
+        "23": [136.701, 34.659, 137.519, 35.392], "24": [136.082, 34.06, 136.75, 35.107],
+        "25": [135.847, 34.932, 136.298, 35.403], "26": [135.105, 34.709, 135.876, 35.544],
+        "27": [135.198, 34.333, 135.726, 34.907], "28": [134.365, 34.331, 135.46, 35.558],
+        "29": [135.674, 34.342, 135.866, 34.742], "30": [135.095, 33.708, 136.011, 34.279],
+        "31": [133.198, 35.418, 134.27, 35.552], "32": [131.826, 34.669, 133.268, 35.498],
+        "33": [133.44, 34.438, 134.06, 35.091], "34": [132.204, 34.196, 133.456, 34.814],
+        "35": [130.873, 33.911, 132.258, 34.425], "36": [134.342, 33.915, 134.672, 34.194],
+        "37": [133.632, 34.113, 134.192, 34.363], "38": [132.414, 33.197, 133.593, 34.091],
+        "39": [132.909, 32.978, 133.703, 33.612], "40": [130.158, 33.0, 131.02, 33.97],
+        "41": [129.869, 33.092, 130.538, 33.489], "42": [128.825, 32.679, 130.382, 33.221],
+        "43": [130.176, 32.194, 130.883, 33.028], "44": [130.912, 32.945, 131.927, 33.614],
+        "45": [130.959, 31.577, 131.697, 32.617], "46": [129.486, 28.353, 130.885, 31.839],
+        "47": [124.137, 24.331, 127.999, 26.608],
+      },
+    },
+  },
 ];
 
 const BY_COUNTRY_CODE = new Map<string, StaticAirspaceCountryDef>(
@@ -146,13 +198,10 @@ export type StaticAirspaceZones =
 
 const zoneCache = new Map<string, Promise<StaticZone[] | null>>();
 
-/** 구역 데이터 파일을 한 번만 받아 메모리에 보관한다. 실패하면 null(다음 호출에서 재시도). */
-export function loadStaticZones(
-  country: StaticAirspaceCountryDef,
-): Promise<StaticZone[] | null> {
-  const cached = zoneCache.get(country.id);
+function fetchZoneFile(cacheKey: string, url: string): Promise<StaticZone[] | null> {
+  const cached = zoneCache.get(cacheKey);
   if (cached) return cached;
-  const p = fetch(country.dataUrl)
+  const p = fetch(url)
     .then(async (res) => {
       if (!res.ok) return null;
       const json = (await res.json()) as { zones?: StaticZone[] };
@@ -160,11 +209,90 @@ export function loadStaticZones(
     })
     .catch(() => null)
     .then((zones) => {
-      if (!zones) zoneCache.delete(country.id);
+      if (!zones) zoneCache.delete(cacheKey);
       return zones;
     });
-  zoneCache.set(country.id, p);
+  zoneCache.set(cacheKey, p);
   return p;
+}
+
+/** 조각 파일 나라에서 지도 화면 범위를 보고 구역을 불러오는 최소 줌 — 이보다 멀리서는 구역을 숨긴다. */
+export const STATIC_SHARD_MIN_ZOOM = 9;
+
+/** 선택 위치(±margin)에 걸리는 조각 코드 목록. */
+function shardCodesFor(
+  country: StaticAirspaceCountryDef,
+  latitude: number,
+  longitude: number,
+): string[] {
+  const shards = country.shards;
+  if (!shards) return [];
+  const m = shards.margin;
+  return Object.entries(shards.bboxes)
+    .filter(
+      ([, [minX, minY, maxX, maxY]]) =>
+        longitude >= minX - m &&
+        longitude <= maxX + m &&
+        latitude >= minY - m &&
+        latitude <= maxY + m,
+    )
+    .map(([code]) => code);
+}
+
+async function loadShardCodes(
+  country: StaticAirspaceCountryDef,
+  codes: string[],
+): Promise<StaticZone[] | null> {
+  const parts = await Promise.all(
+    codes.map((code) =>
+      fetchZoneFile(
+        `${country.id}:${code}`,
+        country.dataUrl.replace("{shard}", code),
+      ),
+    ),
+  );
+  if (parts.some((z) => z === null)) return null;
+  return parts.flatMap((z) => z ?? []);
+}
+
+/**
+ * 구역 데이터 파일을 한 번만 받아 메모리에 보관한다. 실패하면 null(다음 호출에서 재시도).
+ * 조각 파일 나라(일본)는 선택 위치 주변 조각만 받아 합친다 — 해당 조각이 없으면 빈 목록
+ * (이때도 화면은 '제한 없음'이 아니라 '일부 데이터만 반영' 안내를 보여준다).
+ */
+export async function loadStaticZones(
+  country: StaticAirspaceCountryDef,
+  latitude: number,
+  longitude: number,
+): Promise<StaticZone[] | null> {
+  if (!country.shards) return fetchZoneFile(country.id, country.dataUrl);
+  return loadShardCodes(country, shardCodesFor(country, latitude, longitude));
+}
+
+/**
+ * 지도 화면 범위(도 단위, 사방으로 padRatio 만큼 여유)와 겹치는 조각만 받아 합친다 — 조각 파일 나라 전용.
+ * 조각이 없는 나라는 전체 파일을 그대로 돌려준다. 이미 받은 조각은 캐시를 쓴다.
+ */
+export async function loadStaticZonesInBounds(
+  country: StaticAirspaceCountryDef,
+  view: { south: number; west: number; north: number; east: number },
+  padRatio = 0.25,
+): Promise<StaticZone[] | null> {
+  const shards = country.shards;
+  if (!shards) return fetchZoneFile(country.id, country.dataUrl);
+  const padY = (view.north - view.south) * padRatio;
+  const padX = (view.east - view.west) * padRatio;
+  const s = view.south - padY;
+  const n = view.north + padY;
+  const w = view.west - padX;
+  const e = view.east + padX;
+  const codes = Object.entries(shards.bboxes)
+    .filter(
+      ([, [minX, minY, maxX, maxY]]) =>
+        maxX >= w && minX <= e && maxY >= s && minY <= n,
+    )
+    .map(([code]) => code);
+  return loadShardCodes(country, codes);
 }
 
 function inRing(lat: number, lon: number, ring: [number, number][]): boolean {
