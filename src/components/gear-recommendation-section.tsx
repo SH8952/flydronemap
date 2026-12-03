@@ -11,7 +11,7 @@ export async function GearRecommendationSection({
   const initialData = await fetchInitialGearProducts(locale);
 
   return (
-    <section className="rounded-xl border border-border bg-card p-5">
+    <section className="rounded-xl border border-border bg-card p-3 sm:p-5">
       <h2 className="mb-2 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
         {t("gearSectionTitle")}
       </h2>

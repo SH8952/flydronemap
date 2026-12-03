@@ -6,6 +6,7 @@ import { resolveAffiliateProvider } from "@/lib/affiliate";
 import { CoupangGearCards } from "@/components/coupang-gear-cards";
 import { AliexpressGearCards } from "@/components/aliexpress-gear-cards";
 import type { InitialGearData } from "@/lib/gear-recommendation-ssr";
+import { GEAR_GRID_CLASS, GEAR_SKELETON_COUNT, gearExtraClass } from "@/lib/gear-grid";
 
 function readGeoCountryCookie(): string | null {
   if (typeof document === "undefined") return null;
@@ -56,11 +57,11 @@ export function GearRecommendation({
 
   if (provider === "pending") {
     return (
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
-        {Array.from({ length: 10 }).map((_, i) => (
+      <div className={GEAR_GRID_CLASS}>
+        {Array.from({ length: GEAR_SKELETON_COUNT }).map((_, i) => (
           <div
             key={i}
-            className="aspect-[3/4] animate-pulse rounded-lg bg-muted"
+            className={`aspect-[3/4] animate-pulse rounded-lg bg-muted${gearExtraClass(i)}`}
           />
         ))}
       </div>

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { CoupangProduct } from "@/lib/coupang";
 import { AliexpressGearCards } from "@/components/aliexpress-gear-cards";
+import { GEAR_GRID_CLASS, GEAR_SKELETON_COUNT, GEAR_CARD_CLASS, GEAR_NAME_CLASS, GEAR_PRICE_CLASS, GEAR_IMAGE_SIZES, gearExtraClass } from "@/lib/gear-grid";
 
 // ExifLens 원본은 ND 필터 계산기의 filterId 값을 검색어 대신 사용했지만
 // FlyDroneMap에는 대응되는 상태가 없어 그 로직을 제거하고 단순히 마운트
@@ -64,11 +65,11 @@ export function CoupangGearCards({
 
   if (state === null) {
     return (
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
-        {Array.from({ length: 10 }).map((_, i) => (
+      <div className={GEAR_GRID_CLASS}>
+        {Array.from({ length: GEAR_SKELETON_COUNT }).map((_, i) => (
           <div
             key={i}
-            className="aspect-[3/4] animate-pulse rounded-lg bg-muted"
+            className={`aspect-[3/4] animate-pulse rounded-lg bg-muted${gearExtraClass(i)}`}
           />
         ))}
       </div>
@@ -88,29 +89,29 @@ export function CoupangGearCards({
 
   return (
     <div className="flex flex-col gap-3">
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
-        {state.products.map((product) => (
+      <div className={GEAR_GRID_CLASS}>
+        {state.products.map((product, index) => (
           <a
             key={product.productId}
             href={product.productUrl}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
-            className="group flex flex-col gap-2 rounded-lg border border-border bg-background p-2 transition-colors hover:border-primary/50"
+            className={`${GEAR_CARD_CLASS} border-border hover:border-primary/50${gearExtraClass(index)}`}
           >
             <div className="relative aspect-square overflow-hidden rounded-md bg-muted">
               <Image
                 src={product.productImage}
                 alt={product.productName}
                 fill
-                sizes="(min-width: 640px) 20vw, 45vw"
+                sizes={GEAR_IMAGE_SIZES}
                 className="object-cover transition-transform group-hover:scale-105"
                 unoptimized
               />
             </div>
-            <p className="line-clamp-2 text-xs text-foreground">
+            <p className={GEAR_NAME_CLASS}>
               {product.productName}
             </p>
-            <p className="text-sm font-semibold text-primary">
+            <p className={GEAR_PRICE_CLASS}>
               {product.productPrice.toLocaleString()}원
             </p>
           </a>
