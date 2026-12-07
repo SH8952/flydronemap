@@ -90,6 +90,7 @@ import {
   type StaticZone,
 } from "@/lib/static-airspace";
 import { getWmsAirspaceCountry } from "@/lib/wms-airspace-countries";
+import { trackEvent } from "@/lib/analytics";
 import {
   fetchWmsAirspaceZones,
   type WmsAirspaceZones,
@@ -716,6 +717,7 @@ export function DroneDashboard({
         <Select
           value={countryPickerValue}
           onValueChange={(id) => {
+            trackEvent("airspace_country_select", { country_id: id });
             selectCountryCapital(id);
             setCountryPickerValue("");
           }}
@@ -1439,7 +1441,12 @@ export function DroneDashboard({
                 {/* 긴 국가별 안내·출처 문구는 카드 높이가 커지지 않도록 모달로 보여준다. */}
                 <button
                   type="button"
-                  onClick={() => setStaticDetailOpen(true)}
+                  onClick={() => {
+                    trackEvent("airspace_detail_open", {
+                      country_id: selectedStaticCountry.id,
+                    });
+                    setStaticDetailOpen(true);
+                  }}
                   className="mt-3 block text-xs font-medium text-primary underline underline-offset-2"
                 >
                   {t("staticAirspaceMoreButton")}

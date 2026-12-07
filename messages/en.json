@@ -834,6 +834,13 @@
           "If your flight is a specific flight, apply through DIPS 2.0 at least 10 business days ahead, and allow 3 to 4 weeks in total.",
           "Keep 30 m away from people and objects unless you have approval."
         ],
+        "summaryTitle": "Japan drone rules in brief",
+        "topics": [
+            { "title": "Registration and Remote ID", "from": [0, 1] },
+            { "title": "No-fly airspace and airports", "from": [2] },
+            { "title": "Flights that need permission or approval (DIPS 2.0)", "from": [3] },
+            { "title": "Insurance (25 kg or more)", "from": [4] }
+        ],
         "links": {
           "official": "MLIT drone guidance",
           "registration": "Registration & flight application (DIPS2.0)"

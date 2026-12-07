@@ -4,6 +4,7 @@ import * as React from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { CoupangProduct } from "@/lib/coupang";
+import { trackEvent } from "@/lib/analytics";
 import { AliexpressGearCards } from "@/components/aliexpress-gear-cards";
 import { GEAR_GRID_CLASS, GEAR_SKELETON_COUNT, GEAR_CARD_CLASS, GEAR_NAME_CLASS, GEAR_PRICE_CLASS, GEAR_IMAGE_SIZES, gearExtraClass } from "@/lib/gear-grid";
 
@@ -96,6 +97,12 @@ export function CoupangGearCards({
             href={product.productUrl}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
+            onClick={() =>
+              trackEvent("affiliate_click", {
+                merchant: "coupang",
+                item_id: String(product.productId),
+              })
+            }
             className={`${GEAR_CARD_CLASS} border-border hover:border-primary/50${gearExtraClass(index)}`}
           >
             <div className="relative aspect-square overflow-hidden rounded-md bg-muted">

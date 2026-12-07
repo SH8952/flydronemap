@@ -834,6 +834,13 @@
           "Handelt es sich um einen besonderen Flug, beantrage ihn über DIPS 2.0 mindestens 10 Werktage vorher und plane insgesamt 3 bis 4 Wochen ein.",
           "Halte 30 m Abstand zu Personen und Objekten, sofern du keine Genehmigung hast."
         ],
+        "summaryTitle": "Japans Drohnenregeln im Überblick",
+        "topics": [
+            { "title": "Registrierung und Remote ID", "from": [0, 1] },
+            { "title": "Flugverbotszonen und Flughäfen", "from": [2] },
+            { "title": "Flüge mit Genehmigungspflicht (DIPS 2.0)", "from": [3] },
+            { "title": "Versicherung (ab 25 kg)", "from": [4] }
+        ],
         "links": {
           "official": "MLIT-Drohnenleitfaden",
           "registration": "Registrierung & Flugantrag (DIPS2.0)"

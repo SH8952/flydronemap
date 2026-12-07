@@ -834,6 +834,13 @@
           "Si tu vuelo es un vuelo específico, solicita el permiso en DIPS 2.0 con al menos 10 días hábiles de antelación y cuenta con 3 a 4 semanas en total.",
           "Mantén 30 m de distancia de personas y objetos salvo que tengas aprobación."
         ],
+        "summaryTitle": "Resumen de la normativa de Japón",
+        "topics": [
+            { "title": "Registro y Remote ID", "from": [0, 1] },
+            { "title": "Espacio aéreo prohibido y aeropuertos", "from": [2] },
+            { "title": "Vuelos que requieren permiso o aprobación (DIPS 2.0)", "from": [3] },
+            { "title": "Seguro (25 kg o más)", "from": [4] }
+        ],
         "links": {
           "official": "Información oficial de drones del MLIT",
           "registration": "Registro y solicitud de vuelo (DIPS2.0)"

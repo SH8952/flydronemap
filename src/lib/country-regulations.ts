@@ -95,7 +95,7 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "jp",
-    relatedGuideSlugs: ["japan-mlit-drone-regulations-overview"],
+    relatedGuideSlugs: ["japan-mlit-drone-regulations-overview", "wind-gust-checklist-before-drone-flight"],
     hasMapData: false,
     capital: { latitude: 35.6762, longitude: 139.6503 },
     links: [

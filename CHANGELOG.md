@@ -1,3 +1,13 @@
+## 2026-12-07 — 주간 보고서 제안 4건 적용 (제목·설명 / 측정 이벤트 / 일본 규정·점검표 보강 / 네이버 색인 점검)
+- 배경: 12/7 주간 보고서의 '다음 주 제안'(수동 색인 요청 제외)을 가벼운 순서대로 진행하라는 요청. 작업 전 백업 후 진행.
+- 제안 5 — 네이버 색인 감소(72→65) 점검: 서치어드바이저는 안전 제한으로 접속이 막혀 코드 기준으로만 점검. 변경 없음. 확인된 사실 — (1) `robots.ts` 가 `/api/`·`/airspace/` 를 막고 있어(12/3 추가) '수집제한 1'의 후보로 보임(서치어드바이저에서 해당 주소 확인 필요), (2) `sitemap.ts` 는 독일어 상세 페이지를 `DE_INDEXED_DETAIL_PATHS` 외에는 제외하고 신규 아시아 5개국 규정은 ko·en만 포함, (3) RSS 는 전체 언어 가이드 최신 50건. 즉 ja·es·de 문서는 의도적으로 사이트맵에 거의 없다.
+- 제안 3 — 제목·설명 손보기(frontmatter 의 title·description 만 변경, `updatedAt`·본문 불변): `content/guides/ko/night-flying-rules-for-drone-pilots.mdx`, `ko/vlos-bvlos-explained.mdx`, `en/vlos-bvlos-explained.mdx`, `en/drone-wind-resistance-by-model.mdx`. 한국어 설명 61~62자, 영어 117·131자. 네이버 `wha…` 가이드는 후보가 4개(kp-index·gps-signal·weather-data·laanc)라 구분되지 않아 이번에 제외.
+- 제안 4 — 측정 이벤트: 새 파일 `src/lib/analytics.ts`(`trackEvent`, share-button 의 trackShare 와 같은 gtag 보호 방식). `drone-dashboard.tsx` — 국가 선택 `airspace_country_select{country_id}`, 안내 모달 열기 `airspace_detail_open{country_id}`. `coupang-gear-cards.tsx`·`aliexpress-gear-cards.tsx` — `affiliate_click{merchant,item_id}`(알리 카드는 개발 모드의 Ads Block 선택 동작에서는 보내지 않음). 동의 모드·개발자 제외(dev_exclude 쿠키의 ga-disable)는 레이아웃의 기존 설정을 그대로 따르며 검색어·좌표·상품명은 보내지 않음.
+- 제안 2 — 일본 규정·점검표 보강: (1) `regulations/[country]/page.tsx` — 선택 키 `summaryTitle`·`topics`(highlights 인덱스를 가리켜 문구 중복 없음)를 지원. 키가 없는 국가는 기존 목록 그대로. (2) `messages/*.json` 5개 언어 `Regulations.countries.jp` 에 `summaryTitle`·`topics` 4묶음(등록·Remote ID / 비행 금지 공역·공항 / 허가·승인과 DIPS 2.0 / 보험) 추가 — 새 규정 사실은 추가하지 않고 기존 확인 문구만 재배열. (3) `country-regulations.ts` 일본 관련 가이드에 풍속·돌풍 점검표 추가. (4) 일본어·한국어 `wind-gust-checklist-before-drone-flight.mdx` 에 '일본에서 비행한다면' 문단과 일본 규정 페이지·MLIT 총정리 가이드 링크 추가, `updatedAt` 2026-12-07.
+- 검증: `tsc --noEmit` 0 오류, eslint 오류 0(기존 경고 3), 5개 언어 JSON 파싱·`topics` 인덱스 5개 모두 커버 확인. 이 환경은 Next 실행 바이너리가 없어 로컬 서버 확인은 하지 못함 → 사용자 로컬(localhost) 확인 대기.
+- 롤백: `git revert <이번 커밋>`(새 파일 1개 포함). 백업: `.backups/backup_20261207_131059_weekly-proposals_사전`.
+- 상태: 로컬 확인 대기(확인 전에는 push 하지 않음). GA4 에서 매개변수(country_id·merchant) 별 분석은 맞춤 측정기준 등록 후 가능.
+
 ## 2026-12-03 — 공역 카드 버튼 배치 정리 (정적 구역 5개국)
 - 배경: 사용자 화면 확인 — '자세한 안내·출처 보기' 링크가 바로 옆 '규정 확인' 버튼에 붙어 보이고, 규정 확인/공식 드론 지도 버튼이 두 줄로 나뉨.
 - 변경 — `src/components/drone-dashboard.tsx`: (1) '자세한 안내·출처 보기' 링크를 별도 줄(`block`)로 분리하고 위 간격을 12px 로 확대. (2) 정적 구역 나라에서만 '규정 확인'·'공식 드론 지도 열기' 버튼을 한 줄에 2칸 균등(`flex flex-wrap gap-2`, 각 `flex-1`, 글자 크기는 기존(14px) 유지, 좌우 여백 8px, 줄바꿈 금지)으로 배치. 카드 폭이 부족한 언어(독일어 등)는 잘림 없이 자연스럽게 두 줄로 내려감. 정적 구역이 아닌 나라는 `contents` 래퍼로 기존 배치 그대로.

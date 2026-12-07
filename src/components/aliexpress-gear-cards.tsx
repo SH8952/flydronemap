@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import type { AliexpressProduct } from "@/lib/aliexpress";
+import { trackEvent } from "@/lib/analytics";
 import { GEAR_GRID_CLASS, GEAR_SKELETON_COUNT, GEAR_CARD_CLASS, GEAR_NAME_CLASS, GEAR_PRICE_CLASS, GEAR_IMAGE_SIZES, gearExtraClass } from "@/lib/gear-grid";
 
 type FetchState =
@@ -142,7 +143,13 @@ export function AliexpressGearCards({
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
               onClick={(e) => {
-                if (!IS_DEV) return;
+                if (!IS_DEV) {
+                  trackEvent("affiliate_click", {
+                    merchant: "aliexpress",
+                    item_id: String(product.productId),
+                  });
+                  return;
+                }
                 e.preventDefault();
                 toggleSelected(product.productId);
               }}

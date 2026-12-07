@@ -80,6 +80,23 @@ export default async function RegulationCountryPage({
   const rawChecklist = t.raw(`countries.${country.id}.checklist`);
   const highlights = Array.isArray(rawHighlights) ? (rawHighlights as string[]) : [];
   const checklist = Array.isArray(rawChecklist) ? (rawChecklist as string[]) : [];
+  // 일부 국가(2026-12-07: 일본)는 핵심 규정을 소제목별로 묶어 보여준다. topics는 highlights의
+  // 인덱스를 가리키기만 하므로 문구가 두 곳에 중복되지 않고, topics가 없는 국가는 기존 목록 그대로다.
+  const topicsKey = `countries.${country.id}.topics`;
+  const rawTopics = t.has(topicsKey) ? t.raw(topicsKey) : null;
+  const topics = (Array.isArray(rawTopics)
+    ? (rawTopics as { title: string; from: number[] }[])
+    : []
+  )
+    .map((topic) => ({
+      title: topic.title,
+      items: topic.from
+        .map((index) => highlights[index])
+        .filter((item): item is string => typeof item === "string"),
+    }))
+    .filter((topic) => topic.items.length > 0);
+  const summaryTitleKey = `countries.${country.id}.summaryTitle`;
+  const summaryTitle = t.has(summaryTitleKey) ? t(summaryTitleKey) : null;
 
   // 탐색경로(BreadcrumbList) 구조화 데이터: Home › 국가별 규정 › 국가
   const breadcrumbs = breadcrumbJsonLd([
@@ -124,6 +141,9 @@ export default async function RegulationCountryPage({
       </p>
 
       <div className="flex flex-col gap-3">
+        {summaryTitle ? (
+          <h2 className="text-lg font-semibold tracking-tight">{summaryTitle}</h2>
+        ) : null}
         {summary.map((paragraph, i) => (
           <p key={i} className="text-sm leading-relaxed text-foreground">
             {paragraph}
@@ -136,13 +156,33 @@ export default async function RegulationCountryPage({
           <h2 className="text-lg font-semibold tracking-tight">
             {t("highlightsTitle")}
           </h2>
-          <ul className="flex list-disc flex-col gap-2 pl-5">
-            {highlights.map((item, i) => (
-              <li key={i} className="text-sm leading-relaxed text-foreground">
-                {item}
-              </li>
-            ))}
-          </ul>
+          {topics.length > 0 ? (
+            topics.map((topic) => (
+              <div key={topic.title} className="mt-2 flex flex-col gap-2">
+                <h3 className="text-base font-semibold tracking-tight">
+                  {topic.title}
+                </h3>
+                <ul className="flex list-disc flex-col gap-2 pl-5">
+                  {topic.items.map((item, i) => (
+                    <li
+                      key={i}
+                      className="text-sm leading-relaxed text-foreground"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          ) : (
+            <ul className="flex list-disc flex-col gap-2 pl-5">
+              {highlights.map((item, i) => (
+                <li key={i} className="text-sm leading-relaxed text-foreground">
+                  {item}
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       ) : null}
 
