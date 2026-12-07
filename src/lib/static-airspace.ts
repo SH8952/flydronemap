@@ -48,10 +48,20 @@
  *     닿는 곳까지만 그린다(연장진입 7,500m, 원추 수평표면 반경+5,250m, 최대 16,500m).
  *   - 허가가 필요한 것은 표면의 '상공'(施行規則 제236조의71)이고 허가 가능한 높이는 장소마다 달라 화면에 문의 안내를 함께 쓴다.
  *   - 8개 주요 공항의 소형무인기등비행금지법 구역(약 1km)과 자위대·미군 기지·헬리포트는 포함하지 않는다.
+ *
+ * [노르웨이 NO·룩셈부르크 LU·핀란드 FI — 공식 ED-269 구역 파일, 2026-12-07 추가]
+ *   세 나라 항공당국이 공개한 UAS 지리적 구역 파일(ED-269 JSON)을 `scripts/build-ed269-zones.py` 로 변환한 사본이다
+ *   (`public/airspace/{no,lu,fi}-zones.json`, 좌표 단순화 약 20m·소수 4자리). 변환 시 NO_RESTRICTION(비행 허용) 구역과
+ *   유효 기간이 지난 구역은 제외했고, 구역 분류는 ED-269 의 restriction(+reason)로 정했다(ED269_CATEGORIES).
+ *   - 노르웨이: 항공청(Luftfartstilsynet) dronesoner.no 의 NOR_ED269 파일(2026-12-06판). 라이선스 NLOD 2.0 — 상업 이용·재배포 허용,
+ *     출처는 "Kilde: Luftfartstilsynet / dronesoner.no" 로 표기한다. 자연보호구역은 연중 일부 기간만 금지(구역 문구에 기간 명시).
+ *   - 룩셈부르크: 민간항공국(DAC) 파일(drones.geoportail.lu/zones, CC0 퍼블릭 도메인). 임시 구역은 수시로 바뀌므로 공식 지도 확인 안내.
+ *   - 핀란드: Traficom 파일(2026-12-7판). 이용 조건이 공개 페이지에 명시되어 있지 않아 출처만 밝히고 참고용으로 표시한다.
+ *   고도 범위(대부분 지상 0~120/150/300m)는 구역마다 달라 화면에 담지 않고 공식 지도에서 확인하도록 안내한다.
  */
 import { getCountryCode } from "@/lib/country-info";
 
-export type StaticAirspaceCountryId = "sg" | "tw" | "ph" | "in" | "jp";
+export type StaticAirspaceCountryId = "sg" | "tw" | "ph" | "in" | "jp" | "no" | "lu" | "fi";
 
 export type StaticAirspaceCategoryDef = {
   /** messages Home.staticAirspaceCategories.<id> 번역 키이자 데이터 파일의 `c` 값. */
@@ -85,6 +95,27 @@ export type StaticAirspaceCountryDef = {
 };
 
 const DATA_VERSION = "20261203";
+const ED269_DATA_VERSION = "20261207";
+
+/**
+ * ED-269 구역의 분류(restriction+reason). id 는 변환 스크립트(scripts/build-ed269-zones.py)의 category()와 같아야 하며
+ * messages Home.staticAirspaceCategories.<id> 번역 키이기도 하다. 우선순위는 위험도 순(금지 > 허가 필요 > 조건부).
+ */
+const ED269_CATEGORY_DEFS: Record<string, string> = {
+  zProhibited: "#dc2626",
+  zAuthAir: "#f97316",
+  zAuthSens: "#a855f7",
+  zAuthOther: "#6366f1",
+  zAuthNature: "#16a34a",
+  zCondAir: "#f59e0b",
+  zCondSens: "#eab308",
+  zCondOther: "#64748b",
+  zCondNature: "#86efac",
+};
+
+function ed269Categories(ids: string[]): StaticAirspaceCategoryDef[] {
+  return ids.map((id) => ({ id, color: ED269_CATEGORY_DEFS[id] }));
+}
 
 export const STATIC_AIRSPACE_COUNTRIES: StaticAirspaceCountryDef[] = [
   {
@@ -182,6 +213,36 @@ export const STATIC_AIRSPACE_COUNTRIES: StaticAirspaceCountryDef[] = [
         "47": [124.137, 24.331, 127.999, 26.608],
       },
     },
+  },
+  {
+    id: "no",
+    countryCodes: ["NO"],
+    dataUrl: `/airspace/no-zones.json?v=${ED269_DATA_VERSION}`,
+    capital: { latitude: 59.9139, longitude: 10.7522 },
+    categories: ed269Categories(["zAuthAir", "zAuthSens", "zAuthNature", "zCondAir", "zCondOther"]),
+    mapAttribution:
+      'Kilde: <a href="https://dronesoner.no/" target="_blank" rel="noopener noreferrer">Luftfartstilsynet / dronesoner.no</a> (<a href="https://data.norge.no/nlod/no/2.0" target="_blank" rel="noopener noreferrer">NLOD 2.0</a>)',
+    officialMapUrl: "https://dronesoner.no/",
+  },
+  {
+    id: "lu",
+    countryCodes: ["LU"],
+    dataUrl: `/airspace/lu-zones.json?v=${ED269_DATA_VERSION}`,
+    capital: { latitude: 49.6116, longitude: 6.1319 },
+    categories: ed269Categories(["zAuthAir", "zAuthSens", "zCondAir"]),
+    mapAttribution:
+      'Source: Direction de l&#039;Aviation Civile Luxembourg (<a href="https://data.public.lu/en/datasets/6241d06243c4a33e2d86b5c3/" target="_blank" rel="noopener noreferrer">data.public.lu</a>, CC0)',
+    officialMapUrl: "https://g-o.lu/uas",
+  },
+  {
+    id: "fi",
+    countryCodes: ["FI"],
+    dataUrl: `/airspace/fi-zones.json?v=${ED269_DATA_VERSION}`,
+    capital: { latitude: 60.1699, longitude: 24.9384 },
+    categories: ed269Categories(["zProhibited", "zAuthAir", "zAuthSens"]),
+    mapAttribution:
+      'Source: <a href="https://www.traficom.fi/en/unmanned-aviation/how-apply-uas-geographical-zones" target="_blank" rel="noopener noreferrer">Traficom</a> (UAS geographical zones)',
+    officialMapUrl: "https://droneinfo.fi/en",
   },
 ];
 
