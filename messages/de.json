@@ -725,6 +725,13 @@
         ]
       },
       {
+        "heading": "Wer hinter FlyDroneMap steht",
+        "body": [
+          "FlyDroneMap wird von SH gebaut und betrieben, einem unabhängigen Entwickler und Stockfotografen. Die Tools, Ratgeber und Länderseiten entstehen und werden gepflegt von einer einzelnen Person, nicht von einer Redaktion.",
+          "Ratgeber und Regelzusammenfassungen werden anhand offizieller Behördenseiten geschrieben, und die verwendeten Seiten sind dort verlinkt, wo sie passen. Ist etwas falsch oder veraltet, schreib uns bitte an die Adresse unter Kontakt weiter unten."
+        ]
+      },
+      {
         "heading": "Kontakt",
         "body": [
           "Fragen oder Feedback? Erreichen Sie uns unter skysmoga@gmail.com."
@@ -770,6 +777,9 @@
     "readingTime": "{minutes} Min. Lesezeit",
     "updatedOn": "Aktualisiert am {date}",
     "byline": "Von {name}",
+    "authorRole": "Betreiber von FlyDroneMap",
+    "authorBio": "SH ist unabhängiger Entwickler und Stockfotograf und baut und betreibt FlyDroneMap. Die Ratgeber und Länderseiten entstehen auf Grundlage offizieller Behördenseiten, die dort verlinkt sind, wo sie passen; Hinweise auf Fehler sind jederzeit willkommen.",
+    "authorMore": "Über FlyDroneMap",
     "toc": { "title": "Inhaltsverzeichnis" },
     "showMore": "Mehr anzeigen",
     "showLess": "Weniger anzeigen",

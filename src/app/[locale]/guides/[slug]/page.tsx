@@ -26,7 +26,8 @@ import { guideDiagrams } from "@/components/guides/diagrams";
 import { GuideFloatingToc } from "@/components/guides/guide-floating-toc";
 
 // 가이드 작성자 필명(화면 표시 + Article JSON-LD author).
-const GUIDE_AUTHOR = "admin_SH";
+// 2026-12-08: "admin_SH" → "SH"(사이트 운영자 필명) + 글 끝 소개 상자·About '운영자 소개'.
+const GUIDE_AUTHOR = "SH";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
@@ -101,14 +102,23 @@ export default async function GuidePage({
     description: meta.description,
     datePublished: meta.publishedAt,
     dateModified: meta.updatedAt ?? meta.publishedAt,
-    // 작성자 표시 — 2026-10-04: 사이트 운영자 필명 "admin_SH"(사람 이름 아님, 소개문 없음).
+    // 작성자 표시 — 2026-12-08: 운영자 필명 "SH" + 직함·소개 페이지(About) 주소.
     author: {
       "@type": "Person",
       name: GUIDE_AUTHOR,
+      jobTitle: t("authorRole"),
+      url: `${SITE_URL}/${locale}/about`,
     },
     publisher: {
       "@type": "Organization",
       name: "FlyDroneMap",
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/icon.png`,
+        width: 512,
+        height: 512,
+      },
     },
     mainEntityOfPage: `${SITE_URL}/${locale}/guides/${slug}`,
     inLanguage: locale,
@@ -215,6 +225,21 @@ export default async function GuidePage({
       <article className="prose prose-neutral dark:prose-invert max-w-none prose-headings:tracking-tight prose-h2:scroll-mt-24 prose-h3:scroll-mt-24 prose-a:text-primary prose-th:hyphens-auto prose-td:hyphens-auto max-sm:prose-table:block max-sm:prose-table:overflow-x-auto">
         <GuideContent components={guideDiagrams} />
       </article>
+
+      <aside
+        aria-label={t("authorRole")}
+        className="flex flex-col gap-1 rounded-lg border border-border bg-muted/30 p-4"
+      >
+        <p className="text-sm font-semibold">
+          {GUIDE_AUTHOR} · {t("authorRole")}
+        </p>
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          {t("authorBio")}
+        </p>
+        <Link href="/about" className="text-sm text-primary hover:underline">
+          {t("authorMore")}
+        </Link>
+      </aside>
 
       <GuideToolCta />
 

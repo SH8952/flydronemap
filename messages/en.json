@@ -725,6 +725,13 @@
         ]
       },
       {
+        "heading": "Who runs FlyDroneMap",
+        "body": [
+          "FlyDroneMap is built and run by SH, an independent developer and stock photographer. The tools, guides and country pages are made and maintained by one person rather than a newsroom.",
+          "Guides and regulation summaries are written from official agency pages, and the pages used are linked where they apply. If something is wrong or out of date, please tell us at the address under Contact below."
+        ]
+      },
+      {
         "heading": "Contact",
         "body": [
           "Questions or feedback? Reach us at skysmoga@gmail.com."
@@ -770,6 +777,9 @@
     "readingTime": "{minutes} min read",
     "updatedOn": "Updated {date}",
     "byline": "By {name}",
+    "authorRole": "FlyDroneMap operator",
+    "authorBio": "SH is an independent developer and stock photographer who builds and runs FlyDroneMap. The guides and country pages are written from official agency pages, which are linked where they apply, and reports of errors are welcome.",
+    "authorMore": "About FlyDroneMap",
     "toc": { "title": "Table of contents" },
     "showMore": "Show more",
     "showLess": "Show less",

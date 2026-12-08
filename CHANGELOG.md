@@ -1,3 +1,11 @@
+## 2026-12-08 — 애드센스 신청 전 점검 반영 4차: 가이드 이미지 21개 보강 + 작성자 필명·소개 정리
+- 배경: 점검에서 Article 구조화 데이터의 `image`가 비어 있던 가이드 21개(5개 언어 105개 파일, 일부 언어는 이미지 필드도 없었음)와, 작성자가 `admin_SH`(소개 없음)로만 표기되던 문제.
+- 가이드 이미지 — 기존 Unsplash 첨부 도구(`automation/.env` 키, `download_location` 호출·작성자 크레딧·UTM 유지)를 가이드별 검색어로 맞춰 사용: 21개 모두 서로 다른 사진(`public/guides/images/<slug>.webp` 1600px webp, 40~700KB), 5개 언어 frontmatter에 `image·imageCredit·imageCreditUrl` 추가. 모델별 풍속 가이드는 DJI 공식 이미지 없이 일반 드론·풍경 사진으로. 완료 후 5개 언어 모두 이미지 없는 가이드 0개. 미리보기로 주제 적합성 눈으로 확인(모델 가이드의 드론 기종이 실제 모델과 다를 수 있는 일반 사진임).
+- 작성자 — `guides/[slug]/page.tsx`: 필명 `SH`(Byline), JSON-LD author에 `jobTitle`·`url`(About), publisher Organization에 `url`·`logo`(icon.png 512×512) 추가, 본문 아래 작성자 소개 상자(필명·직함·소개·About 링크) 추가. `messages/*.json` `Guides.authorRole/authorBio/authorMore` 5개 언어 신규.
+- About — `About.sections`에 '운영자 소개'(독립 개발자·스톡 사진가, 공식 출처 기준 작성, 정정 문의) 섹션을 문의 바로 앞에 추가(5개 언어). 사실은 사용자가 밝힌 직업 사실과 작성 원칙만 사용(비행 경력 등은 미기재).
+- 검증: JSON 구조 보존(추가분 제외 동일), `tsc --noEmit` 0 오류, eslint 0, 이미지 누락 0.
+- 롤백: `git revert <이번 커밋>`. 백업: `.backups/backup_20261208_024308_adsense-precheck-3_guide-images_사전`.
+
 ## 2026-12-07 — 애드센스 신청 전 점검 반영 3차: 가이드 5개에 신규 규정 페이지 문맥 링크 (5개 언어)
 - 배경: 점검 우선순위 5번 — 신규 5개국 규정 페이지(홍콩·대만·싱가포르·필리핀·태국)로 들어오는 내부 링크가 없어 사이트 안에서 고립. 대량 삽입이 아니라 글의 맥락에 맞는 곳에만 짧은 문단 1개씩.
 - 변경 — `content/guides/{ko,en,ja,es,de}/` 5개 가이드(25개 파일)에 문단 1개 추가 + `updatedAt` 2026-12-07:

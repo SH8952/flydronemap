@@ -731,6 +731,13 @@
         ]
       },
       {
+        "heading": "운영자 소개",
+        "body": [
+          "FlyDroneMap은 독립 개발자이자 스톡 사진가인 SH가 만들고 운영합니다. 도구, 가이드, 국가별 페이지는 편집팀이 아니라 한 사람이 만들고 관리합니다.",
+          "가이드와 규정 요약은 공식 기관 페이지를 기준으로 작성하고, 사용한 페이지는 해당하는 곳에 링크로 밝힙니다. 틀렸거나 오래된 내용이 있으면 아래 문의 항목의 주소로 알려 주세요."
+        ]
+      },
+      {
         "heading": "문의",
         "body": [
           "문의나 피드백은 skysmoga@gmail.com 으로 보내주세요."
@@ -776,6 +783,9 @@
     "readingTime": "{minutes}분 읽기",
     "updatedOn": "{date} 업데이트",
     "byline": "작성자 {name}",
+    "authorRole": "FlyDroneMap 운영자",
+    "authorBio": "SH는 독립 개발자이자 스톡 사진가이며 FlyDroneMap을 만들고 운영합니다. 가이드와 국가별 페이지는 공식 기관 페이지를 기준으로 작성하고 해당하는 곳에 출처 링크를 달며, 오류 제보는 언제든 환영합니다.",
+    "authorMore": "FlyDroneMap 소개",
     "toc": { "title": "목차" },
     "showMore": "더보기",
     "showLess": "접기",

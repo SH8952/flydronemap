@@ -725,6 +725,13 @@
         ]
       },
       {
+        "heading": "Quién está detrás de FlyDroneMap",
+        "body": [
+          "FlyDroneMap lo crea y lo gestiona SH, desarrollador independiente y fotógrafo de stock. Las herramientas, las guías y las páginas por país las hace y las mantiene una sola persona, no una redacción.",
+          "Las guías y los resúmenes normativos se redactan a partir de páginas de organismos oficiales, y las páginas usadas se enlazan donde corresponde. Si algo es incorrecto o está desactualizado, avísanos en la dirección que aparece en Contacto, más abajo."
+        ]
+      },
+      {
         "heading": "Contacto",
         "body": [
           "¿Preguntas o comentarios? Escríbenos a skysmoga@gmail.com."
@@ -770,6 +777,9 @@
     "readingTime": "{minutes} min de lectura",
     "updatedOn": "Actualizado el {date}",
     "byline": "Por {name}",
+    "authorRole": "Responsable de FlyDroneMap",
+    "authorBio": "SH es desarrollador independiente y fotógrafo de stock, y crea y gestiona FlyDroneMap. Las guías y las páginas por país se redactan a partir de páginas de organismos oficiales, con enlaces a ellas donde corresponde, y se agradece cualquier aviso de errores.",
+    "authorMore": "Acerca de FlyDroneMap",
     "toc": { "title": "Índice" },
     "showMore": "Ver más",
     "showLess": "Ver menos",
