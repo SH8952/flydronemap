@@ -71,6 +71,56 @@ export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
   };
 }
 
+/**
+ * 사이트 이름 구조화 데이터(WebSite). 구글이 검색결과에 보여 줄 사이트 이름을 정하는 데 쓰며, 홈 페이지에만 둔다.
+ * 이름은 화면·메타 정보에서 이미 쓰는 "FlyDroneMap" 한 가지만 적는다(실제로 쓰지 않는 별칭은 넣지 않음).
+ */
+export function websiteJsonLd(locale: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "FlyDroneMap",
+    url: `${SITE_URL}/${locale}`,
+    inLanguage: locale,
+  };
+}
+
+/**
+ * 국가 규정 페이지의 Article 구조화 데이터. dateModified는 화면 하단에 "확인일"로 보이는 날짜와 같은 값
+ * (공식 자료를 직접 열어 확인한 날, country-regulations.ts의 getRegulationVerifiedOn)만 쓴다.
+ * 화면에 보이지 않는 작성자를 넣지 않기 위해 author는 조직(FlyDroneMap)으로 둔다.
+ */
+export function regulationArticleJsonLd(args: {
+  locale: string;
+  countryId: string;
+  headline: string;
+  description: string;
+  dateModified: string;
+}) {
+  const url = `${SITE_URL}/${args.locale}/regulations/${args.countryId}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: args.headline,
+    description: args.description,
+    dateModified: args.dateModified,
+    author: { "@type": "Organization", name: "FlyDroneMap", url: SITE_URL },
+    publisher: {
+      "@type": "Organization",
+      name: "FlyDroneMap",
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/icon.png`,
+        width: 512,
+        height: 512,
+      },
+    },
+    mainEntityOfPage: url,
+    inLanguage: args.locale,
+  };
+}
+
 export function webApplicationJsonLd(locale: string) {
   return {
     "@context": "https://schema.org",

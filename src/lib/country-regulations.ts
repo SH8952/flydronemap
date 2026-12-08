@@ -78,7 +78,10 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "kr",
-    relatedGuideSlugs: ["korea-drone-license-and-registration-guide"],
+    relatedGuideSlugs: [
+      "korea-drone-license-and-registration-guide",
+      "night-flying-rules-for-drone-pilots",
+    ],
     hasMapData: true,
     capital: { latitude: 37.5665, longitude: 126.978 },
     links: [
@@ -127,7 +130,10 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "de",
-    relatedGuideSlugs: ["eu-easa-drone-regulations-basics"],
+    relatedGuideSlugs: [
+      "eu-easa-drone-regulations-basics",
+      "do-you-need-drone-insurance-checklist",
+    ],
     hasMapData: true,
     capital: { latitude: 52.52, longitude: 13.405 },
     links: [
@@ -150,6 +156,7 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
     relatedGuideSlugs: [
       "france-drone-regulations-and-dgac-restriction-map-explained",
       "eu-easa-drone-regulations-basics",
+      "night-flying-rules-for-drone-pilots",
     ],
     hasMapData: true,
     capital: { latitude: 48.8566, longitude: 2.3522 },
@@ -174,6 +181,7 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
     relatedGuideSlugs: [
       "switzerland-drone-regulations-and-foca-drone-map-explained",
       "eu-easa-drone-regulations-basics",
+      "do-you-need-drone-insurance-checklist",
     ],
     hasMapData: true,
     capital: { latitude: 46.948, longitude: 7.4474 },
@@ -192,7 +200,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "gb",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "remote-id-requirements-explained",
+      "packing-a-drone-travel-bag-checklist",
+      "do-you-need-drone-insurance-checklist",
+    ],
     hasMapData: false,
     capital: { latitude: 51.5074, longitude: -0.1278 },
     links: [
@@ -209,7 +221,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "ca",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "flying-near-wildfires-drone-restrictions",
+      "flying-drones-in-national-parks-rules",
+      "checks-before-flying-near-an-airport",
+    ],
     hasMapData: false,
     capital: { latitude: 45.4215, longitude: -75.6972 },
     links: [
@@ -226,7 +242,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "au",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "night-flying-rules-for-drone-pilots",
+      "flying-drones-in-national-parks-rules",
+      "checks-before-flying-near-an-airport",
+    ],
     hasMapData: false,
     capital: { latitude: -35.2809, longitude: 149.13 },
     links: [
@@ -241,7 +261,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   // 사이트맵에는 ko·en만 포함(sitemap.ts의 NEW_REGULATION_IDS).
   {
     id: "th",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "do-you-need-drone-insurance-checklist",
+      "packing-a-drone-travel-bag-checklist",
+      "night-flying-rules-for-drone-pilots",
+    ],
     hasMapData: false,
     capital: { latitude: 13.7563, longitude: 100.5018 },
     links: [
@@ -252,7 +276,10 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "tw",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "packing-a-drone-travel-bag-checklist",
+      "night-flying-rules-for-drone-pilots",
+    ],
     hasMapData: false,
     capital: { latitude: 25.033, longitude: 121.5654 },
     links: [
@@ -262,7 +289,12 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "sg",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "remote-id-requirements-explained",
+      "vlos-bvlos-explained",
+      "packing-a-drone-travel-bag-checklist",
+      "checks-before-flying-near-an-airport",
+    ],
     hasMapData: false,
     capital: { latitude: 1.3521, longitude: 103.8198 },
     links: [
@@ -273,7 +305,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "ph",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "night-flying-rules-for-drone-pilots",
+      "vlos-bvlos-explained",
+      "packing-a-drone-travel-bag-checklist",
+    ],
     hasMapData: false,
     capital: { latitude: 14.5995, longitude: 120.9842 },
     links: [
@@ -284,7 +320,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
   },
   {
     id: "hk",
-    relatedGuideSlugs: ["beginner-drone-preflight-checklist", "do-you-need-drone-insurance-checklist"],
+    relatedGuideSlugs: [
+      "do-you-need-drone-insurance-checklist",
+      "packing-a-drone-travel-bag-checklist",
+      "why-rain-is-dangerous-for-drone-flights",
+    ],
     hasMapData: false,
     capital: { latitude: 22.3193, longitude: 114.1694 },
     links: [
@@ -293,6 +333,40 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
       { key: "airspaceMap", url: "https://esua.cad.gov.hk/web/droneMap?lang=en_US" },
     ],
   },
+];
+
+/**
+ * 국가 페이지 하단 "함께 볼 나라" — 나라마다 직접 고른 비교 대상(2~4곳). 화면 문구는 messages의
+ * Regulations.countries.<id>.alsoSeeLead / alsoSee.<대상 id> 에 나라 쌍마다 따로 쓰여 있다.
+ * 고르는 기준: 같은 틀을 쓰는 이웃(예: EU 회원국), 같은 쟁점을 다르게 푸는 나라(예: 보험·등록 기준),
+ * 여행 경로가 겹치는 나라. 대상을 바꾸면 해당 messages 키도 같이 바꿔야 한다(없는 키는 화면에서 건너뜀).
+ */
+export const ALSO_SEE_COUNTRIES: Record<RegulationCountryId, RegulationCountryId[]> = {
+  us: ["kr", "ca", "gb"],
+  kr: ["jp", "tw", "us"],
+  jp: ["kr", "tw", "hk"],
+  es: ["fr", "de", "ch"],
+  de: ["es", "fr", "ch"],
+  fr: ["es", "de", "gb"],
+  ch: ["fr", "de", "es"],
+  gb: ["fr", "ca", "au"],
+  ca: ["us", "gb", "au"],
+  au: ["ca", "sg", "gb"],
+  th: ["sg", "ph", "hk"],
+  tw: ["jp", "kr", "hk"],
+  sg: ["hk", "th", "ph", "au"],
+  ph: ["th", "sg"],
+  hk: ["sg", "tw", "jp", "th"],
+};
+
+/**
+ * 국가 목록 허브(/regulations)의 지역 묶음. 지역 제목·소개는 messages의 Regulations.regions.<키>.
+ * 모든 국가가 정확히 한 지역에 속해야 한다(아래 검증 스크립트가 확인).
+ */
+export const REGULATION_REGIONS: { key: "americas" | "europe" | "asiaPacific"; countries: RegulationCountryId[] }[] = [
+  { key: "americas", countries: ["us", "ca"] },
+  { key: "europe", countries: ["gb", "fr", "de", "es", "ch"] },
+  { key: "asiaPacific", countries: ["kr", "jp", "tw", "hk", "sg", "th", "ph", "au"] },
 ];
 
 export function getRegulationCountry(
@@ -319,6 +393,8 @@ export const REGULATIONS_VERIFIED_ON_BY_COUNTRY: Partial<
 > = {
   fr: "2026-11-02",
   ch: "2026-11-02",
+  // 2026-12-08: 일본은 MLIT 등록 포털(영문)·DIPS 2.0 안내·비행 허가 안내 페이지를 직접 열어 DIPS 2.0 항목을 보강.
+  jp: "2026-12-08",
   // 2026-12-03: 1차 확대 5개국(각 공식 페이지를 이 날짜에 직접 열어 확인하고 작성)
   // 2026-12-07: 신청 전 점검 2차 — 태국·싱가포르·필리핀·홍콩은 공식 페이지를 다시 열어 보강.
   // 대만은 드론 포털만 열람 가능했고(민항국 본 사이트는 robots 제한) 기존 확인일을 유지.
@@ -350,6 +426,7 @@ export const REGULATION_SOURCES: Record<
     { name: "国土交通省 — 無人航空機の飛行ルール", url: "https://www.mlit.go.jp/koku/koku_fr10_000042.html" },
     { name: "国土交通省 — 無人航空機登録制度", url: "https://www.mlit.go.jp/koku/info/index.html" },
     { name: "国土交通省 — DIPS 2.0", url: "https://www.mlit.go.jp/koku/koku_ua_dips.html" },
+    { name: "MLIT — Unmanned Aircraft Registration Web Portal (English)", url: "https://www.mlit.go.jp/koku/drone/en/" },
   ],
   es: [
     { name: "AESA — Registro de operador de drones/UAS", url: "https://www.seguridadaerea.gob.es/en/ambitos/drones/registro-de-operador-de-drones-uas" },

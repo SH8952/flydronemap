@@ -10,9 +10,11 @@ import {
   ogLocale,
   DEFAULT_OG_IMAGE,
   breadcrumbJsonLd,
+  regulationArticleJsonLd,
 } from "@/lib/seo";
 import { ShareButton } from "@/components/share-button";
 import { RegulationRelatedGuides } from "@/components/regulation-related-guides";
+import { RegulationAlsoSee } from "@/components/regulation-also-see";
 import {
   REGULATION_COUNTRIES,
   REGULATION_SOURCES,
@@ -108,11 +110,30 @@ export default async function RegulationCountryPage({
     },
   ]);
 
+  // Article 구조화 데이터: dateModified = 화면 하단 "확인일"과 같은 날짜(2026-12-08 추가)
+  const articleHeadline = t.has(`countries.${country.id}.metaTitle`)
+    ? t(`countries.${country.id}.metaTitle`)
+    : `${t(`countries.${country.id}.name`)} — ${t("title")}`;
+  const articleDescription = t.has(`countries.${country.id}.metaDescription`)
+    ? t(`countries.${country.id}.metaDescription`)
+    : t(`countries.${country.id}.summary.0`);
+  const articleJsonLd = regulationArticleJsonLd({
+    locale,
+    countryId: country.id,
+    headline: articleHeadline,
+    description: articleDescription,
+    dateModified: getRegulationVerifiedOn(country.id),
+  });
+
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-8 px-4 py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
       <div className="flex flex-col gap-2">
         <div className="flex items-center justify-between gap-3">
@@ -273,6 +294,8 @@ export default async function RegulationCountryPage({
         locale={locale}
         slugs={country.relatedGuideSlugs}
       />
+
+      <RegulationAlsoSee countryId={country.id} />
     </div>
   );
 }

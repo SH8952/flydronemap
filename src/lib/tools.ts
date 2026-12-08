@@ -113,3 +113,20 @@ export function getTool(key: ToolKey): ToolDef {
   if (!tool) throw new Error(`Unknown tool: ${key}`);
   return tool;
 }
+
+/**
+ * 도구 페이지의 실제 마지막 변경일(사이트맵 lastmod용). git 이력(도구 화면 컴포넌트·라우트 파일의 마지막 커밋일)에서
+ * 확인한 값이다. 도구 화면·계산 로직·본문을 의미 있게 바꿀 때만 이 날짜를 올릴 것(빌드할 때마다 "오늘"로
+ * 바꾸면 구글이 lastmod를 믿지 않게 된다). 없는 slug는 사이트맵에서 lastmod를 생략한다.
+ */
+export const TOOL_UPDATED_AT: Record<string, string> = {
+  "nd-filter-calculator": "2026-11-13",
+  "flight-time-calculator": "2026-11-13",
+  "battery-airline-check": "2026-12-08",
+  "golden-hour-planner": "2026-11-13",
+  "gsd-calculator": "2026-11-13",
+  "density-altitude-calculator": "2026-11-13",
+  "line-of-sight-calculator": "2026-11-13",
+  "preflight-checklist": "2026-11-13",
+  "eu-drone-category-check": "2026-11-13",
+};

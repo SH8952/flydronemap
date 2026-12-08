@@ -9,7 +9,11 @@ import {
   breadcrumbJsonLd,
 } from "@/lib/seo";
 import { ShareButton } from "@/components/share-button";
-import { REGULATION_COUNTRIES } from "@/lib/country-regulations";
+import {
+  REGULATION_COUNTRIES,
+  REGULATION_REGIONS,
+  getRegulationCountry,
+} from "@/lib/country-regulations";
 import { BackLink } from "@/components/back-link";
 
 export async function generateMetadata({
@@ -84,27 +88,43 @@ export default async function RegulationsIndexPage({
         {t("disclaimer")}
       </p>
 
-      <div className="grid grid-cols-2 gap-2.5 break-keep sm:gap-4">
-        {REGULATION_COUNTRIES.map((country) => (
-          <Link
-            key={country.id}
-            href={`/regulations/${country.id}`}
-            className="flex flex-col gap-1 rounded-lg border border-border p-3 transition-colors hover:border-primary hover:bg-muted/30 sm:p-5"
-          >
-            <span className="text-base font-semibold tracking-tight sm:text-lg">
-              {t(`countries.${country.id}.name`)}
-            </span>
-            <span className="text-xs text-muted-foreground sm:text-sm">
-              {t(`countries.${country.id}.authority`)}
-            </span>
-            <span className="mt-1 text-[11px] font-medium text-primary sm:mt-2 sm:text-xs">
-              {country.hasMapData
-                ? t("mapAvailableBadge")
-                : t("mapUnavailableBadge")}
-            </span>
-          </Link>
-        ))}
-      </div>
+      {/* 2026-12-08 지역별 묶음: 국가 카드를 북미·유럽·아시아·태평양으로 나눠 각 지역의 공통점·차이를 짧게 소개한다.
+          지역 구성은 country-regulations.ts의 REGULATION_REGIONS, 문구는 messages의 Regulations.regions. */}
+      {REGULATION_REGIONS.map((region) => (
+        <section key={region.key} className="flex flex-col gap-3">
+          <h2 className="text-xl font-semibold tracking-tight">
+            {t(`regions.${region.key}.title`)}
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            {t(`regions.${region.key}.intro`)}
+          </p>
+          <div className="grid grid-cols-2 gap-2.5 break-keep sm:gap-4">
+            {region.countries.map((id) => {
+              const country = getRegulationCountry(id);
+              if (!country) return null;
+              return (
+                <Link
+                  key={country.id}
+                  href={`/regulations/${country.id}`}
+                  className="flex flex-col gap-1 rounded-lg border border-border p-3 transition-colors hover:border-primary hover:bg-muted/30 sm:p-5"
+                >
+                  <span className="text-base font-semibold tracking-tight sm:text-lg">
+                    {t(`countries.${country.id}.name`)}
+                  </span>
+                  <span className="text-xs text-muted-foreground sm:text-sm">
+                    {t(`countries.${country.id}.authority`)}
+                  </span>
+                  <span className="mt-1 text-[11px] font-medium text-primary sm:mt-2 sm:text-xs">
+                    {country.hasMapData
+                      ? t("mapAvailableBadge")
+                      : t("mapUnavailableBadge")}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      ))}
 
       {/* 2026-12-03 국가 비교표: 등록된 모든 국가의 등록·조종 자격·고도 제한 핵심 3가지를 나란히 요약(새 URL 없이 기존 목록 페이지 안에 배치).
           값은 messages의 Regulations.compare(각 국가 페이지에 이미 공식 자료로 확인해 둔 내용 기준). 되돌리려면 이 섹션과 compare 키를 제거. */}

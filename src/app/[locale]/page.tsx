@@ -3,10 +3,12 @@ import { ClientMessages } from "@/i18n/client-messages";
 import { AdZone } from "@/components/ad-zone";
 import { GearRecommendationSection } from "@/components/gear-recommendation-section";
 import { HomeDashboardSection } from "@/components/home-dashboard-section";
-import { webApplicationJsonLd } from "@/lib/seo";
+import { webApplicationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { HomeGuideHighlights } from "@/components/home-guide-highlights";
 import { HomeUsageSection } from "@/components/home-usage-section";
 import { HomeToolsHighlights } from "@/components/home-tools-highlights";
+import { HomeRegulationsHighlights } from "@/components/home-regulations-highlights";
+import { REGULATION_COUNTRIES } from "@/lib/country-regulations";
 import { HomeFaqHighlights } from "@/components/home-faq-highlights";
 import { CrossLinkExifLens } from "@/components/cross-link/cross-link-exiflens";
 
@@ -16,6 +18,15 @@ import { CrossLinkExifLens } from "@/components/cross-link/cross-link-exiflens";
 // 2026-11-25 CPU 다이어트(Vercel 경로별 분석에서 홈 재생성이 이 프로젝트 함수 CPU의 약 40%): 재생성 주기 5분(300) → 1시간(3600).
 // 콘텐츠 변경은 배포 때 새로 만들어지므로 주기를 늘려도 낡은 내용이 남지 않는다. 되돌리려면 300으로.
 export const revalidate = 3600;
+
+// 2026-12-08: 홈의 클라이언트 컴포넌트(대시보드)가 쓰는 규정 번역은 국가별 name·capital·summary 뿐이다. 네임스페이스 "Regulations"
+// 전체를 넘기면 국가별 상세·비교·"함께 볼 나라" 문구까지 홈 HTML에 실려 용량이 늘어나므로, 쓰는 키만 골라 전달한다.
+// (대시보드가 새 규정 키를 쓰게 되면 여기에도 추가할 것.)
+const HOME_REGULATION_NAMESPACES = REGULATION_COUNTRIES.flatMap((c) => [
+  `Regulations.countries.${c.id}.name`,
+  `Regulations.countries.${c.id}.capital`,
+  `Regulations.countries.${c.id}.summary`,
+]);
 
 export default async function HomePage({
   params,
@@ -28,12 +39,19 @@ export default async function HomePage({
 
   // 2026-11-13 사용량 최적화: 홈의 클라이언트 컴포넌트가 쓰는 번역만 브라우저로 전달(Regulations 포함).
   return (
-    <ClientMessages locale={locale} namespaces={["Home", "Regulations"]}>
+    <ClientMessages locale={locale} namespaces={["Home", ...HOME_REGULATION_NAMESPACES]}>
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(webApplicationJsonLd(locale)),
+        }}
+      />
+      {/* 사이트 이름(WebSite) 구조화 데이터 — 2026-12-08 */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(websiteJsonLd(locale)),
         }}
       />
       <div className="flex flex-col gap-2 text-center">
@@ -67,6 +85,9 @@ export default async function HomePage({
 
       {/* 드론 도구 하이라이트 — 형제 사이트 ExifLens 홈의 도구 섹션과 같은 형태. 가이드 바로 위에 모든 도구를 소개 (2026-11-10) */}
       <HomeToolsHighlights />
+
+      {/* 나라별 드론 규정 — 홈에서 모든 국가 규정 페이지로 이어지는 링크 (2026-12-08) */}
+      <HomeRegulationsHighlights />
 
       {/* 가이드 아티클 하이라이트 — 홈페이지 텍스트/링크 풍부화 (AdSense 재심사 대응) */}
       <HomeGuideHighlights locale={locale} />

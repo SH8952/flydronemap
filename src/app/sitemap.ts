@@ -2,8 +2,11 @@ import type { MetadataRoute } from "next";
 import { routing, type Locale } from "@/i18n/routing";
 import { SITE_URL, languageAlternates } from "@/lib/seo";
 import { getAllGuidesMeta, getGuideLocales } from "@/lib/guides";
-import { REGULATION_COUNTRIES } from "@/lib/country-regulations";
-import { TOOLS } from "@/lib/tools";
+import {
+  REGULATION_COUNTRIES,
+  getRegulationVerifiedOn,
+} from "@/lib/country-regulations";
+import { TOOLS, TOOL_UPDATED_AT } from "@/lib/tools";
 
 /**
  * Every static route currently in the app, per Google AdSense/SEO checklist
@@ -86,11 +89,28 @@ function isListedInSitemap(locale: string, path: string): boolean {
   return !isDetail || DE_INDEXED_DETAIL_PATHS.has(path);
 }
 
+/**
+ * lastmod는 "실제로 확인된 날짜"만 쓴다(2026-12-08 확대). 예전에는 빌드할 때마다 "지금"을 넣었는데, 실제 수정과
+ * 무관하게 항상 바뀌는 lastmod는 구글이 신뢰하지 않게 되는 원인이 된다(2026-10-03에 전부 제거).
+ * - 가이드: 프런트매터의 updatedAt/publishedAt
+ * - 국가 규정: 공식 자료를 직접 열어 확인한 날(getRegulationVerifiedOn, 화면 하단 "확인일"과 같은 값)
+ * - 도구: git 이력 기준 마지막 변경일(TOOL_UPDATED_AT)
+ * - 목록(/guides): 그 언어에서 가장 최근에 수정·발행된 가이드 날짜
+ * 홈·정책·소개 등 날짜를 추적하지 않는 페이지는 계속 생략한다.
+ */
+function staticLastModified(locale: string, path: string): Date | undefined {
+  const tool = path.match(/^\/tools\/([^/]+)$/);
+  if (tool && TOOL_UPDATED_AT[tool[1]]) return new Date(TOOL_UPDATED_AT[tool[1]]);
+  if (path === "/guides") {
+    const times = getAllGuidesMeta(locale as Locale).map((g) =>
+      new Date(g.updatedAt ?? g.publishedAt).getTime(),
+    );
+    return times.length ? new Date(Math.max(...times)) : undefined;
+  }
+  return undefined;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  // 정적 페이지·국가 규정 페이지에는 lastModified를 넣지 않는다. 예전에는 빌드할
-  // 때마다 "지금"을 넣었는데, 실제 수정과 무관하게 항상 바뀌는 lastmod는 구글이
-  // 신뢰하지 않게 되는 원인이 된다(2026-10-03). 가이드는 아래에서 실제
-  // updatedAt/publishedAt을 그대로 쓴다.
   const staticEntries = STATIC_PATHS.flatMap((path) => {
     const changeFrequency: "weekly" | "monthly" =
       path === "" || path === "/guides" ? "weekly" : "monthly";
@@ -102,6 +122,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((locale) => isListedInSitemap(locale, path))
       .map((locale) => ({
         url: `${SITE_URL}/${locale}${path}`,
+        ...(staticLastModified(locale, path)
+          ? { lastModified: staticLastModified(locale, path) }
+          : {}),
         changeFrequency,
         priority,
         alternates: {
@@ -132,6 +155,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       isListedInSitemap(locale, `/regulations/${country.id}`),
     ).map((country) => ({
       url: `${SITE_URL}/${locale}/regulations/${country.id}`,
+      lastModified: new Date(getRegulationVerifiedOn(country.id)),
       changeFrequency: "monthly" as const,
       priority: 0.5,
       alternates: {

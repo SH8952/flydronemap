@@ -2,14 +2,14 @@
 title: "KP지수란 무엇인가: 지자기 폭풍 초보자 가이드"
 description: "KP지수가 어디서 나오는지, 0부터 9까지의 척도가 무엇을 뜻하는지, 왜 실시간으로 발표되는지 쉬운 말로 설명합니다."
 publishedAt: "2026-08-26"
-updatedAt: "2026-11-24"
+updatedAt: "2026-12-08"
 tags: ["kp-index", "space-weather", "basics"]
 category: "space-weather-gps"
 image: "/guides/images/what-is-the-kp-index.webp"
 imageCredit: "Michael Mwangi"
 imageCreditUrl: "https://unsplash.com/@mwas_0254?utm_source=FlyDroneMap&utm_medium=referral"
 ---
-KP지수는 특정 시점에 지구 자기장이 얼마나 교란되었는지를 나타내는 0부터 9까지의 수치로, 미국 NOAA 우주기상센터를 비롯한 우주기상 기관들이 발표합니다.
+KP지수는 특정 시점에 지구 자기장이 얼마나 교란되었는지를 나타내는 0부터 9까지의 수치로, 미국 NOAA 우주기상센터를 비롯한 우주기상 기관들이 발표합니다. "자기장 지수"나 "지자기 지수"라고 부르는 사람도 있지만 같은 값을 가리킵니다.
 
 **요점만 먼저 정리하면 다음과 같습니다.**
 
@@ -45,6 +45,10 @@ NOAA 척도는 각 단계가 기술에 어떤 의미를 가질 수 있는지도 
 | 9 | G5 (극단) | 위성 항법이 며칠간 저하될 수 있음 |
 
 <DiagramScale title={"KP 5~9가 기술에 미치는 영향 (NOAA 기재)"} bands={[{"label": "G1 경미", "range": "KP 5", "note": "고위도에서 오로라가 흔히 관측됨"}, {"label": "G2 보통", "range": "KP 6", "note": "고위도에서 HF 무선 전파가 약해질 수 있음"}, {"label": "G3 강함", "range": "KP 7", "note": "위성 항법에 간헐적 문제가 생길 수 있음"}, {"label": "G4 심각", "range": "KP 8", "note": "위성 항법이 수 시간 동안 저하됨"}, {"label": "G5 극단", "range": "KP 9", "note": "위성 항법이 며칠간 저하될 수 있음"}]} />
+
+## KP지수 보는 법
+
+대시보드나 NOAA 그래프에서 KP지수를 볼 때는 세 가지만 확인하면 됩니다. 첫째, 숫자가 5 이상인지 봅니다. NOAA는 KP 5부터 지자기 폭풍(G1)으로 구분합니다. 둘째, 지금 값 하나가 아니라 그래프의 추세를 봅니다. 값은 3시간 단위로 정리되고 몇 시간 안에 급등할 수 있으므로, 오르는 중인지 내려오는 중인지가 더 중요합니다. 셋째, 4-나 5+처럼 붙은 부호는 3분의 1 단위 표기라서 5-는 5보다 약간 낮은 값입니다. 이 값은 지구 전체를 대표하는 행성 값이어서 내가 서 있는 지점의 GPS 상태를 직접 알려 주지는 않습니다. 비행 전에는 [FlyDroneMap 대시보드](/ko)에서 최신 KP를 확인하고, 실제 영향은 [KP지수가 GPS와 나침반 신뢰도에 미치는 영향](/ko/guides/kp-index-effect-on-gps-compass-reliability)에서 이어서 읽어 보세요.
 
 ## 왜 실시간으로 발표되는가
 

@@ -380,7 +380,10 @@
     "airspaceOfficialMapButton": "Offizielle Drohnenkarte {country} öffnen",
     "modelSpecSource": "Verwendete maximale Windbeständigkeit: {max} m/s laut Herstellerangabe.",
     "modelSpecLink": "Offizielle {brand}-Spezifikationsseite ↗",
-    "thresholdBasis": "So werden die Schwellenwerte festgelegt: Böen unter 5,6 m/s gelten als gut, 5,6–9,7 m/s als Vorsicht und ab 9,7 m/s als nicht fliegen. Diese Grenzen sind eine eigene Faustregel dieser Website; sie liegen bewusst unter der vom Hersteller angegebenen maximalen Windbeständigkeit gängiger Modelle (8–12,8 m/s) und werden von keiner Behörde veröffentlicht. Bei einem gewählten Modell gelten 50 % der Herstellerangabe als Vorsicht und 70 % als nicht empfohlen – eine bewusst vorsichtige Festlegung dieser Website. Kp 4 wird als unruhig und Kp 5 oder mehr als Sturm angezeigt: NOAA gibt Kp-Warnungen aus, wenn der Kp-Wert 4 erreicht, und stuft Kp 5 als geomagnetischen G1-Sturm ein. Auch die Grenzen für Niederschlag (0,1 / 0,5 mm) und Sicht (5 / 1 km) sind eigene Faustregeln dieser Website."
+    "thresholdBasis": "So werden die Schwellenwerte festgelegt: Böen unter 5,6 m/s gelten als gut, 5,6–9,7 m/s als Vorsicht und ab 9,7 m/s als nicht fliegen. Diese Grenzen sind eine eigene Faustregel dieser Website; sie liegen bewusst unter der vom Hersteller angegebenen maximalen Windbeständigkeit gängiger Modelle (8–12,8 m/s) und werden von keiner Behörde veröffentlicht. Bei einem gewählten Modell gelten 50 % der Herstellerangabe als Vorsicht und 70 % als nicht empfohlen – eine bewusst vorsichtige Festlegung dieser Website. Kp 4 wird als unruhig und Kp 5 oder mehr als Sturm angezeigt: NOAA gibt Kp-Warnungen aus, wenn der Kp-Wert 4 erreicht, und stuft Kp 5 als geomagnetischen G1-Sturm ein. Auch die Grenzen für Niederschlag (0,1 / 0,5 mm) und Sicht (5 / 1 km) sind eigene Faustregeln dieser Website.",
+    "regulationsHighlightsTitle": "Drohnenregeln nach Ländern",
+    "regulationsHighlightsSubtitle": "Je eine Zeile zur Registrierungsregel von {count} Ländern. Wählen Sie eines, um zur Seite mit Pilotenanforderungen, Höhengrenzen und offiziellen Links zu gelangen.",
+    "regulationsHighlightsCta": "Zum vollständigen Ländervergleich"
   },
   "Faq": {
     "title": "Häufig gestellte Fragen",
@@ -841,7 +844,13 @@
           "flightApproval": "Luftraumfreigabe (LAANC)"
         },
         "metaTitle": "USA: Drohnengesetze, FAA, LAANC & Part 107",
-        "metaDescription": "Drohnengesetze der USA im Überblick: TRUST-Test für Hobbypiloten, Part 107 für kommerzielle Flüge, FAA-Registrierung und LAANC-Freigabe im kontrollierten Luftraum."
+        "metaDescription": "Drohnengesetze der USA im Überblick: TRUST-Test für Hobbypiloten, Part 107 für kommerzielle Flüge, FAA-Registrierung und LAANC-Freigabe im kontrollierten Luftraum.",
+        "alsoSeeLead": "Die USA stützen sich auf zwei Säulen: die Registrierung ab 250 g und die vorherige Genehmigung in Flughafennähe. Diese drei Länder lösen dasselbe anders.",
+        "alsoSee": {
+          "kr": "Südkorea legt die Registrierungsgrenze höher, bei Multikoptern über 2 kg, und bündelt Flugfreigabe und Filmgenehmigung in einem Portal, Drone OneStop. Das ist das Gegenstück zur Aufteilung in LAANC und DroneZone.",
+          "ca": "Auch Kanada zieht die Grenze bei 250 g, doch darunter sind weder Registrierung noch Zertifikat nötig, und im Basisbetrieb gilt ein horizontaler Abstand von 30 m zu jeder Person.",
+          "gb": "Das Vereinigte Königreich trennt Flyer ID und Operator ID und verlangt seit dem 1. Januar 2026 Remote ID für Fluggeräte der Klassen UK1 bis UK3. Eine gute Ergänzung zur Remote-ID-Regel der FAA."
+        }
       },
       "kr": {
         "name": "Südkorea",
@@ -871,7 +880,13 @@
           "flightApproval": "Antrag auf Flugfreigabe"
         },
         "metaTitle": "Südkorea: Drohnenregeln & Flugverbotszonen",
-        "metaDescription": "Drohnenregeln in Südkorea: Anmeldung und Flugfreigabe über Drone OneStop, Flugverbots- und Kontrollzonen, Nachtflug und Verhaltensregeln für Piloten."
+        "metaDescription": "Drohnenregeln in Südkorea: Anmeldung und Flugfreigabe über Drone OneStop, Flugverbots- und Kontrollzonen, Nachtflug und Verhaltensregeln für Piloten.",
+        "alsoSeeLead": "Wer in Südkorea fliegt oder danach weiterreist, erkennt beim Vergleich mit den Nachbarn schneller, was in welcher Reihenfolge vorzubereiten ist.",
+        "alsoSee": {
+          "jp": "Japan registriert ab 100 g, verlangt Remote ID und nimmt Genehmigungsanträge online über DIPS 2.0 entgegen. Gleiche Region, ganz andere Schwelle.",
+          "tw": "Das CAA-Portal Taiwans veröffentlicht eine Karte der aktiven Gebiete und bietet Ausländern einen eigenen Weg, ausländische Registrierungen und Lizenzen anerkennen zu lassen. Lesenswert, wenn die Reise dorthin weitergeht.",
+          "us": "Wer auch in den USA fliegen will, legt die 250-g-Registrierung, den TRUST-Test und die LAANC-Freigabe neben das Drone-OneStop-Verfahren."
+        }
       },
       "jp": {
         "name": "Japan",
@@ -887,27 +902,71 @@
           "Du musst die Registrierungskennung am Fluggerät anzeigen und es mit Remote ID ausstatten.",
           "Flüge in der Nähe von Flughäfen und ab 150 m über Boden oder Wasser sind grundsätzlich verboten, es sei denn, du stimmst dich mit der Behörde ab und erhältst eine Genehmigung. Um acht große Flughäfen sind auch Flüge unter den Anflug- und Übergangsflächen sowie über dem Flughafengelände grundsätzlich verboten.",
           "Eine Erlaubnis oder Genehmigung brauchst du außerdem für Flüge über dicht besiedelten Gebieten (DID), bei Nacht, außerhalb der Sichtweite, näher als 30 m an Personen oder Objekten, über Veranstaltungsorten, beim Transport gefährlicher Güter oder beim Abwerfen von Gegenständen. Wer ohne die erforderliche Erlaubnis oder Genehmigung fliegt, riskiert Freiheitsstrafe (拘禁刑) oder Geldstrafe.",
-          "Fluggeräte mit einem Gesamtgewicht ab 25 kg brauchen bei einem neuen Antrag auf Erlaubnis oder Genehmigung ab dem 1. Oktober 2025 eine Haftpflichtversicherung für Dritte."
+          "Fluggeräte mit einem Gesamtgewicht ab 25 kg brauchen bei einem neuen Antrag auf Erlaubnis oder Genehmigung ab dem 1. Oktober 2025 eine Haftpflichtversicherung für Dritte.",
+          "Über DIPS 2.0 laufen die Registrierung des Luftfahrzeugs, Anträge auf Fluggenehmigung und -zustimmung, die Flugplanmeldung und Unfallmeldungen. Das Konto wird mit Name, E-Mail und Telefonnummer angelegt, die Identität bestätigt man mit der My-Number-Karte (über Mynaportal) oder gBizID oder, laut englischer Anleitung des Registrierungsportals, mit dem Reisepass. Die Registrierungsgebühr lässt sich per Kreditkarte, Internetbanking, Geldautomat oder Pay-easy zahlen; die Höhe steht auf den offiziellen Seiten.",
+          "Bei Flügen mit Genehmigung oder Zustimmung muss in DIPS 2.0 ein Flugplan gemeldet und ein Flugtagebuch geführt werden. Nach jedem Unfall, auch bei nicht spezifizierten Flügen, ist Hilfe zu leisten und das regionale Luftfahrtamt zu informieren.",
+          "Die FAQ des Registrierungsportals nennt für den Flug mit einem nicht registrierten Gerät eine Geldstrafe von bis zu 500.000 Yen oder eine Freiheitsstrafe von bis zu einem Jahr."
         ],
         "checklist": [
           "Registriere die Drohne, bringe die Registrierungskennung an und richte Remote ID vor dem ersten Flug ein.",
           "Prüfe vor der Wahl des Flugorts auf einer Karte die Umgebung von Flughäfen und dicht besiedelte Gebiete (DID).",
           "Handelt es sich um einen besonderen Flug, beantrage ihn über DIPS 2.0 mindestens 10 Werktage vorher und plane insgesamt 3 bis 4 Wochen ein.",
-          "Halte 30 m Abstand zu Personen und Objekten, sofern du keine Genehmigung hast."
+          "Halte 30 m Abstand zu Personen und Objekten, sofern du keine Genehmigung hast.",
+          "Legen Sie das DIPS-2.0-Konto vor der Flugplanung an, mit Name, E-Mail, Telefonnummer und einem Identitätsnachweis (My-Number-Karte, gBizID oder Reisepass) zur Hand."
         ],
         "summaryTitle": "Japans Drohnenregeln im Überblick",
         "topics": [
-            { "title": "Registrierung und Remote ID", "from": [0, 1] },
-            { "title": "Flugverbotszonen und Flughäfen", "from": [2] },
-            { "title": "Flüge mit Genehmigungspflicht (DIPS 2.0)", "from": [3] },
-            { "title": "Versicherung (ab 25 kg)", "from": [4] }
+          {
+            "title": "Registrierung und Remote ID",
+            "from": [
+              0,
+              1,
+              7
+            ]
+          },
+          {
+            "title": "Flugverbotszonen und Flughäfen",
+            "from": [
+              2
+            ]
+          },
+          {
+            "title": "Flüge mit Genehmigungspflicht (DIPS 2.0)",
+            "from": [
+              3
+            ]
+          },
+          {
+            "title": "Versicherung (ab 25 kg)",
+            "from": [
+              4
+            ]
+          },
+          {
+            "title": "DIPS-2.0-Konto, Identitätsprüfung und Zahlung",
+            "from": [
+              5
+            ]
+          },
+          {
+            "title": "Flugplan, Flugtagebuch und Unfallmeldungen",
+            "from": [
+              6
+            ]
+          }
         ],
         "links": {
           "official": "MLIT-Drohnenleitfaden",
           "registration": "Registrierung & Flugantrag (DIPS2.0)"
         },
         "metaTitle": "Japan: Drohnenregeln & Remote-ID",
-        "metaDescription": "Drohnenregeln in Japan: Drohnen ab 100 g müssen beim MLIT registriert werden (inkl. Remote-ID). Wann Genehmigungen nahe Flughäfen und bei Nachtflügen nötig sind."
+        "metaDescription": "Drohnenregeln in Japan: Drohnen ab 100 g müssen beim MLIT registriert werden (inkl. Remote-ID). Wann Genehmigungen nahe Flughäfen und bei Nachtflügen nötig sind.",
+        "alsoSeeLead": "Japan fällt durch die niedrige Registrierungsgrenze von 100 g und die Anträge über DIPS 2.0 auf. Lesen Sie es zusammen mit den Nachbarn, die sich am häufigsten mit einer Japan-Reise verbinden.",
+        "alsoSee": {
+          "kr": "Auch Südkorea verlangt für Nacht- und Flüge außerhalb der Sichtweite eine Sondergenehmigung, doch die Registrierungsgrenze liegt bei Multikoptern über 2 kg, und Anträge laufen über Drone OneStop.",
+          "tw": "Taiwan zeigt gesperrten und beschränkten Luftraum, feste Abstände um Flughäfen und lokal gesperrte Gebiete auf einer Karte. Eine gute Gewohnheit, bevor man in DIPS etwas beantragt.",
+          "hk": "Hongkong teilt bei 250 g und 7 kg, und Besucher registrieren ein eSUA-Konto mit ihren Reisedokumenten. Das Etikett lässt sich nicht selbst ausdrucken und muss in Hongkong abgeholt werden, braucht also mehr Vorlauf als in Japan."
+        }
       },
       "es": {
         "name": "Spanien",
@@ -936,7 +995,13 @@
           "registration": "Betreiberregistrierung (AESA)"
         },
         "metaTitle": "Spanien: Drohnenregeln & AESA-Luftraumkarte",
-        "metaDescription": "Drohnenregeln in Spanien: EU-EASA-Rahmen mit Open-, Specific- und Certified-Kategorie, Registrierung bei der AESA und Prüfung der UAS-Geozonen vor dem Flug."
+        "metaDescription": "Drohnenregeln in Spanien: EU-EASA-Rahmen mit Open-, Specific- und Certified-Kategorie, Registrierung bei der AESA und Prüfung der UAS-Geozonen vor dem Flug.",
+        "alsoSeeLead": "Spanien wendet den gemeinsamen EU-Rahmen unverändert an. Welche Zusätze andere Länder darauf setzen, zeigen am besten diese drei Vergleiche.",
+        "alsoSee": {
+          "fr": "Frankreich baut auf denselben EU-Regeln auf, verbietet aber in der offenen Kategorie Nachtflüge und Flüge im bebauten öffentlichen Raum und verlangt bei Drohnen über 800 g ein elektronisches Signal.",
+          "de": "Deutschland schreibt nach § 43 des Luftverkehrsgesetzes eine Haftpflichtversicherung vor und verlangt die e-ID aus der Registrierung an jeder Drohne. Der klarste Vergleich, wenn es um die Versicherung geht.",
+          "ch": "Kein EU-Mitglied, aber Teil der gegenseitigen Anerkennung von Zertifikaten und Registrierungen unter den EASA-Staaten. Wer die Grenze quert, prüft die Schweizer Regeln und die dLIS-Registrierung gesondert."
+        }
       },
       "de": {
         "name": "Deutschland",
@@ -966,7 +1031,13 @@
           "airspaceMap": "DIPUL-Geografiezonenkarte"
         },
         "metaTitle": "Deutschland: Drohnenregeln & DIPUL-Karte",
-        "metaDescription": "Drohnenregeln in Deutschland: EU-EASA-Rahmen mit drei Kategorien, Registrierung beim LBA und Prüfung von Flugbeschränkungs- und Kontrollzonen über DIPUL."
+        "metaDescription": "Drohnenregeln in Deutschland: EU-EASA-Rahmen mit drei Kategorien, Registrierung beim LBA und Prüfung von Flugbeschränkungs- und Kontrollzonen über DIPUL.",
+        "alsoSeeLead": "Nach den deutschen Regeln lohnt der Blick zu den Nachbarn: Wie unterscheiden sich im selben EASA-Rahmen Versicherung, Registrierungsnummer und Anerkennung?",
+        "alsoSee": {
+          "es": "Die Spanien-Seite stellt klar: Die AESA-Registrierung gilt in allen EASA-Staaten, ist aber keine Flugerlaubnis. Vor einem Grenzübertritt sind die nationalen Luftraumbeschränkungen erneut zu prüfen.",
+          "fr": "Betreiber registrieren sich bei AlphaTango, das Mindestalter beträgt 14 Jahre, und auch Nicht-Spielzeug-Drohnen mit Kamera oder Mikrofon sind registrierungspflichtig. Die 800-g-Signalregel hat in Deutschland keine Entsprechung.",
+          "ch": "Außerhalb der EU, erkennt aber Zertifikate der EASA-Staaten an. Betreiber erhalten auf dLIS eine Nummer, bringen deren ersten Teil an der Drohne an und geben ab 250 g beim Registrieren ihre Versicherungsdaten an."
+        }
       },
       "fr": {
         "name": "Frankreich",
@@ -996,7 +1067,13 @@
           "airspaceMap": "DGAC-Beschränkungskarte (Géoportail)"
         },
         "metaTitle": "Drohnenregeln Frankreich: DGAC & Registrierung",
-        "metaDescription": "Drohnenregeln in Frankreich laut DGAC: Registrierung auf AlphaTango, A1/A3- und A2-Schulung, Nacht- und Ortschaftsverbote und Beschränkungskarte."
+        "metaDescription": "Drohnenregeln in Frankreich laut DGAC: Registrierung auf AlphaTango, A1/A3- und A2-Schulung, Nacht- und Ortschaftsverbote und Beschränkungskarte.",
+        "alsoSeeLead": "Frankreich legt nationale Regeln über den EU-Rahmen. Wer seine Nachbarn im selben Rahmen neben das Vereinigte Königreich stellt, das ihn verlassen hat, erkennt die Unterschiede sofort.",
+        "alsoSee": {
+          "es": "Die AESA-Registrierung gilt in allen EASA-Staaten und erfasst Drohnen ab 250 g oder mit Kamera oder Sensor. Es ist dieselbe EU-Regel wie bei AlphaTango, nur von einem anderen Schalter aus.",
+          "de": "Auffällig sind die Haftpflichtpflicht nach § 43 des Luftverkehrsgesetzes und die e-ID-Kennzeichnung der LBA. Die Frankreich-Seite hat keinen Versicherungspunkt, das hilft beim Ausfüllen der Reisecheckliste.",
+          "gb": "Die britische CAA erkennt ausländische Registrierungen und Qualifikationen nicht an, ein in Frankreich erworbenes EU-Zertifikat reicht also nicht. Besucher brauchen eine eigene Flyer ID und Operator ID."
+        }
       },
       "ch": {
         "name": "Schweiz",
@@ -1026,7 +1103,13 @@
           "airspaceMap": "Drohnenkarte des Bundes (map.geo.admin.ch)"
         },
         "metaTitle": "Drohnenregeln Schweiz: BAZL, dLIS & Drohnenkarte",
-        "metaDescription": "Drohnenregeln in der Schweiz laut BAZL: Betreiberregistrierung über dLIS, Abstände A1/A2/A3, 120-m-Grenze sowie Drohnenkarte und DABS vor jedem Flug."
+        "metaDescription": "Drohnenregeln in der Schweiz laut BAZL: Betreiberregistrierung über dLIS, Abstände A1/A2/A3, 120-m-Grenze sowie Drohnenkarte und DABS vor jedem Flug.",
+        "alsoSeeLead": "Die Schweiz steht außerhalb der EU, arbeitet aber im EASA-Rahmen. Sehen Sie, wo die Nachbarländer übereinstimmen und wo sich die Wege trennen.",
+        "alsoSee": {
+          "fr": "Frankreich verbietet Nachtflüge in der offenen Kategorie; der Präfekt kann Ausnahmen erteilen, der Antrag muss mindestens 30 Tage vorher gestellt werden. Ein Unterschied, den man nahe der Schweizer Grenze prüfen sollte.",
+          "de": "In Deutschland ist die Haftpflichtversicherung gesetzlich vorgeschrieben, Fliegen ohne sie ist eine Ordnungswidrigkeit. Die Schweiz verlangt von Betreibern ab 250 g die Versicherungsangaben bei der Registrierung, die Grundlage ist aber eine andere.",
+          "es": "Spaniens A1/A3-Prüfung hat 40 Fragen, 40 Minuten und 75 % zum Bestehen, das Zertifikat gilt fünf Jahre. Auch Schweizer Zertifikate gelten fünf Jahre in allen EASA-Staaten, ein Zertifikat genügt also beiderseits."
+        }
       },
       "gb": {
         "name": "Vereinigtes Königreich",
@@ -1056,7 +1139,13 @@
           "airspaceMap": "NATS-Karten der UAS-Luftraumbeschränkungen"
         },
         "metaTitle": "UK Drohnenregeln: Flyer ID, Operator ID & FRZ",
-        "metaDescription": "Drohnenregeln im Vereinigten Königreich (CAA): Flyer ID, Operator ID, 120-m-Höhengrenze, Abstand zu Personen und Prüfung der Flugbeschränkungszonen."
+        "metaDescription": "Drohnenregeln im Vereinigten Königreich (CAA): Flyer ID, Operator ID, 120-m-Höhengrenze, Abstand zu Personen und Prüfung der Flugbeschränkungszonen.",
+        "alsoSeeLead": "Das Vereinigte Königreich betreibt außerhalb des EU-Rahmens ein eigenes ID-System. Diese Länder haben ein ähnliches oder genau gegenteiliges Modell aus Zertifikat und Registrierung.",
+        "alsoSee": {
+          "fr": "Das Regelwerk, auf das viele Besucher beim Übersetzen aufs Festland zuerst treffen. Es beruht auf der EU-Durchführungsverordnung 2019/947 mit AlphaTango-Registrierung und einem in allen Mitgliedstaaten anerkannten EU-Zertifikat.",
+          "ca": "Auch Kanada zieht bei 250 g eine Linie, doch das Pilotenzertifikat beginnt dort, während das Vereinigte Königreich die Flyer ID schon ab 100 g verlangt. So sieht man, welche Pflicht jedes Land an welches Gewicht knüpft.",
+          "au": "Australien verlangt für Freizeitflüge weder Registrierung noch Lizenz oder Akkreditierung und fordert 30 m Abstand zu Personen. Das Vereinigte Königreich setzt standardmäßig 50 m horizontal an, ein deutlicher Kontrast."
+        }
       },
       "ca": {
         "name": "Kanada",
@@ -1086,7 +1175,13 @@
           "airspaceMap": "NRC Drone Site Selection Tool"
         },
         "metaTitle": "Kanada Drohnenregeln: Registrierung & Zeugnis",
-        "metaDescription": "Drohnenregeln in Kanada (Transport Canada): Registrierung ab 250 g, Basic- und Advanced-Zeugnis, Abstände zu Personen und Flughäfen."
+        "metaDescription": "Drohnenregeln in Kanada (Transport Canada): Registrierung ab 250 g, Basic- und Advanced-Zeugnis, Abstände zu Personen und Flughäfen.",
+        "alsoSeeLead": "Kanada staffelt seine Regeln nach Gewicht; Registrierung und Pilotenzertifikat beginnen bei 250 g. Sehen Sie ein Land mit ähnlichem Aufbau und eines, das es umgekehrt macht.",
+        "alsoSee": {
+          "us": "Die USA ergänzen die Registrierung ab 250 g um Remote ID und die Genehmigung im kontrollierten Luftraum über LAANC und DroneZone. Neben Kanadas 3 NM Abstand zu Flughäfen zeigt sich, wie verschieden die Flughafenregeln sind.",
+          "gb": "Das Vereinigte Königreich verlangt die Flyer ID ab 100 g und die Operator ID ab 250 g, mit Kamera schon ab 100 g. Neben Kanadas Ausnahme für Mikrodrohnen wird klar, was eine niedrigere Schwelle bedeutet.",
+          "au": "Australien teilt Drohnen in Mikro, sehr klein, klein und mittel und verlangt für Freizeitflüge weder Registrierung noch Lizenz. Gemeinsames Erbe, aber eine andere Grenze zwischen Hobby und Beruf."
+        }
       },
       "au": {
         "name": "Australien",
@@ -1115,7 +1210,13 @@
           "registration": "Drohnenregistrierung (CASA)"
         },
         "metaTitle": "Australien Drohnenregeln: CASA-Regeln erklärt",
-        "metaDescription": "Drohnenregeln in Australien (CASA): Freizeit- und gewerbliche Flüge, 120-m-Grenze, 30 m zu Personen, 5,5 km zu Flughäfen und Drohnen-Sicherheits-Apps."
+        "metaDescription": "Drohnenregeln in Australien (CASA): Freizeit- und gewerbliche Flüge, 120-m-Grenze, 30 m zu Personen, 5,5 km zu Flughäfen und Drohnen-Sicherheits-Apps.",
+        "alsoSeeLead": "Australien ist bei Freizeitflügen locker und bei beruflichen streng. Diese drei Länder zeigen, wie andere dieselbe Grenze handhaben.",
+        "alsoSee": {
+          "ca": "Kanada verlangt Registrierung und Zertifikat ab 250 g, das Gegenteil der australischen Freizeitausnahme. Im Basisbetrieb gelten 30 m zu Personen und 5,6 km zu Flughäfen.",
+          "sg": "Singapur staffelt Pflichten nach Gewicht: Registrierung über 250 g, Schulung über 1,5 kg und so weiter. Das wirkt wie eine feinere Anwendung der Gewichtsstufen, die auch Australien nutzt.",
+          "gb": "Das Vereinigte Königreich setzt 50 m horizontal zu Personen an, Geräte unter 250 g oder mit UK0 oder UK1 dürfen näher heran. Gegenüber Australiens pauschalen 30 m unterscheidet sich die Philosophie zum Personenabstand."
+        }
       },
       "th": {
         "name": "Thailand",
@@ -1174,7 +1275,13 @@
           "flightApproval": "NBTC-Drohnenregistrierung"
         },
         "metaTitle": "Drohnenregeln Thailand: Registrierung, Versicherung",
-        "metaDescription": "Drohnenregeln in Thailand für Besucher: NBTC- und CAAT-Registrierung, Versicherung ab 1.000.000 Baht, 90 m Höhenlimit, Flughafenabstände und CAAT-UAS-Portal."
+        "metaDescription": "Drohnenregeln in Thailand für Besucher: NBTC- und CAAT-Registrierung, Versicherung ab 1.000.000 Baht, 90 m Höhenlimit, Flughafenabstände und CAAT-UAS-Portal.",
+        "alsoSeeLead": "Thailands Regeln haben sich 2026 zweimal geändert, Besucher haben viel vorzubereiten. Vergleichen Sie vorab die Verfahren der Länder, die oft auf derselben Südostasienroute liegen.",
+        "alsoSee": {
+          "sg": "Singapur verlangt den Kauf eines Registrierungsetiketts (S$25) und die Anmeldung im UA-Portal; Besucher ohne Singpass brauchen eine UAPass, die rund fünf Werktage dauert. Nützlich, um neben Thailands SIM-Karten-Pflicht die Zeit für Kontoeinrichtung einzuplanen.",
+          "ph": "Auf den Philippinen entscheiden zwei Fragen: Ist der Flug kommerziell, und wiegt die Drohne 7 kg oder mehr? Freizeitflüge unter 7 kg brauchen weder Registrierung noch Zertifikat, anders als Thailands NBTC-Registrierung für jede Drohne.",
+          "hk": "In Hongkong registrieren Besucher ein eSUA-Konto mit Reisedokumenten, Registrierungen von Nichtansässigen gelten in der Regel sechs Monate. Das Etikett wird vor Ort abgeholt, wie in Thailand lohnt sich also Vorbereitung vor der Anreise."
+        }
       },
       "tw": {
         "name": "Taiwan",
@@ -1230,7 +1337,13 @@
           "registration": "CAA-Drohnenportal"
         },
         "metaTitle": "Drohnenregeln Taiwan: CAA-Registrierung & Limit",
-        "metaDescription": "Drohnenregeln in Taiwan für Besucher: Registrierung im CAA-Portal, Anerkennung von Pilotenzertifikaten, 400 ft (etwa 122 m) nur bei Tageslicht, aktuelle Hinweise."
+        "metaDescription": "Drohnenregeln in Taiwan für Besucher: Registrierung im CAA-Portal, Anerkennung von Pilotenzertifikaten, 400 ft (etwa 122 m) nur bei Tageslicht, aktuelle Hinweise.",
+        "alsoSeeLead": "Taiwan stellt die Karte voran und zeigt zuerst, wo geflogen werden darf. Vergleichen Sie es mit Nachbarn, deren Registrierungsgrenzen und Besucherverfahren abweichen.",
+        "alsoSee": {
+          "jp": "Japan registriert Drohnen ab 100 g und verlangt die Registrierungskennung am Gerät sowie Remote ID. Genehmigungen werden online über DIPS 2.0 beantragt, und wie in Taiwan ist der Kartenblick der erste Schritt.",
+          "kr": "Südkorea wickelt Flugfreigabe und Filmgenehmigung an einer Stelle ab, Drone OneStop, und prüft dort auch gesperrte Militär- und Sicherheitsanlagen. Wie in Taiwan führt die Karte, doch das Verfahren bündelt sich in einem Portal.",
+          "hk": "Hongkong lässt Restricted Flying Zones auf der eSUA-Drohnenkarte prüfen und rät vom Fliegen bei Regensturm- oder Taifunwarnung ab. Die Kartengewohnheit aus Taiwan lässt sich direkt übertragen."
+        }
       },
       "sg": {
         "name": "Singapur",
@@ -1288,7 +1401,14 @@
           "airspaceMap": "CAAS-Flugverbotszonen und Flugbereiche"
         },
         "metaTitle": "Drohnenregeln Singapur: Registrierung & Genehmigung",
-        "metaDescription": "Drohnenregeln in Singapur für Besucher: CAAS-Registrierung ab 250 g, 25-S$-Etikett, Schulung nach Gewicht, Class-2-Genehmigungen und Flugverbotszonen."
+        "metaDescription": "Drohnenregeln in Singapur für Besucher: CAAS-Registrierung ab 250 g, 25-S$-Etikett, Schulung nach Gewicht, Class-2-Genehmigungen und Flugverbotszonen.",
+        "alsoSeeLead": "Singapur ist klein mit dichtem Luftraum, daher ist jede Regel detailliert. Hier Länder, die ebenfalls nach Gewicht, Zweck und Ort unterscheiden, und solche mit vergleichbaren Besucherverfahren.",
+        "alsoSee": {
+          "hk": "Auch Hongkong teilt bei 250 g und 7 kg, und Drohnen über 250 g werden bei eSUA mit Etikett registriert. Neben dem Etikettenkauf in Singapur sieht man die Registrierungsabläufe beider Städte auf einen Blick.",
+          "th": "Thailand registriert jede Drohne bei der NBTC und verlangt zusätzlich die CAAT-Registrierung bei Kamera oder über 2 kg. Die Seite zeigt auch den aktuellen Stand der 2026 zweimal geänderten Regeln.",
+          "ph": "Die Philippinen verlangen eine Special Flight Permit für Nacht, außerhalb der Sichtweite, innerhalb von 10 km um einen Flughafen und über 400 ft. Vergleichen Sie die Distanz mit Singapurs Aktivitätsgenehmigung innerhalb von 5 km um ein Flugplatzgelände.",
+          "au": "Australien verbietet Drohnen über 250 g innerhalb von 5,5 km um Flughäfen mit Kontrollturm und verlangt für Freizeitflüge keine Registrierung. Ein ähnlicher Flughafenpuffer wie in Singapur, aber ohne aufgesetztes Genehmigungssystem."
+        }
       },
       "ph": {
         "name": "Philippinen",
@@ -1320,7 +1440,12 @@
           "flightApproval": "CAAP-Betriebsarten"
         },
         "metaTitle": "Drohnenregeln Philippinen: CAAP & Genehmigungen",
-        "metaDescription": "Drohnenregeln auf den Philippinen: CAAP-Registrierung für gewerbliche Drohnen und Drohnen ab 7 kg, Remote-Pilot-Zertifikat, 400-ft-Limit, Special Flight Permits."
+        "metaDescription": "Drohnenregeln auf den Philippinen: CAAP-Registrierung für gewerbliche Drohnen und Drohnen ab 7 kg, Remote-Pilot-Zertifikat, 400-ft-Limit, Special Flight Permits.",
+        "alsoSeeLead": "Die CAAP-Seiten sagen nichts zu Besuchern oder Bußgeldhöhen. Prüfen Sie anschließend Nachbarländer, die diese Lücken ausdrücklich füllen.",
+        "alsoSee": {
+          "th": "Thailands Touristenhinweise nennen die doppelte Registrierung bei NBTC und CAAT, eine Haftpflicht von mindestens 1.000.000 Baht und die kontrollierten Distrikte. Ein guter Maßstab dafür, was Besucher brauchen können.",
+          "sg": "Singapur nennt konkrete Strafen, bis zu 10.000 S$ und sechs Monate Haft, und erklärt den Besucherweg über UAPass. Das hilft, zu verstehen, was die Philippinen-Seite offenlässt."
+        }
       },
       "hk": {
         "name": "Hongkong",
@@ -1384,7 +1509,14 @@
           "airspaceMap": "eSUA-Drohnenkarte"
         },
         "metaTitle": "Drohnenregeln Hongkong: eSUA-Registrierung",
-        "metaDescription": "Drohnenregeln in Hongkong für Besucher: eSUA-Registrierung über 250 g, Mindestalter 14 Jahre, erweiterte Qualifikationen, 300-ft-Limit (etwa 90 m) und eSUA-Karte."
+        "metaDescription": "Drohnenregeln in Hongkong für Besucher: eSUA-Registrierung über 250 g, Mindestalter 14 Jahre, erweiterte Qualifikationen, 300-ft-Limit (etwa 90 m) und eSUA-Karte.",
+        "alsoSeeLead": "In Hongkong bilden die Gewichtsstufen und die Besucherregistrierung den Kern. Hier Orte, die im Stadtmaßstab ähnlich arbeiten, und solche, die auf gängigen Reiserouten nahe liegen.",
+        "alsoSee": {
+          "sg": "Singapur verkauft das Registrierungsetikett ab 250 g online, liefert aber nur innerhalb Singapurs, Besucher melden sich mit UAPass an. Vergleichen Sie, wie das Etikett in Hongkong abgeholt wird.",
+          "tw": "Das CAA-Portal Taiwans hat einen Foreigner Area, in dem sich ausländische Drohnenregistrierung, Prüfung und Pilotenlizenz anerkennen lassen, dazu eine veröffentlichte Karte der aktiven Gebiete.",
+          "jp": "Japan verlangt Registrierung ab 100 g plus Remote ID, Genehmigungen laufen über DIPS 2.0. Die Schwelle liegt unter Hongkongs 250 g, eine dort befreite Drohne kann in Japan also registrierungspflichtig sein.",
+          "th": "Thailand nennt eine Haftpflicht von mindestens 1.000.000 Baht, Hongkong für erweiterte Einsätze mindestens 10 Mio. HK$. Nebeneinander helfen sie einzuschätzen, wie weit eine Reiseversicherung trägt."
+        }
       }
     },
     "relatedGuidesTitle": "Ähnliche Ratgeber",
@@ -1475,6 +1607,22 @@
           "pilot": "Mindestalter 14; fortgeschrittene Einsätze brauchen eine erweiterte Qualifikation",
           "altitude": "300 ft (etwa 90 m) über Grund"
         }
+      }
+    },
+    "alsoSeeTitle": "Länder zum Weiterlesen",
+    "alsoSeeLinkLabel": "Drohnenregeln: {name}",
+    "regions": {
+      "americas": {
+        "title": "Nordamerika",
+        "intro": "Die USA und Kanada nutzen beide 250 g als Grenze, behandeln aber Flughäfen und Luftraumfreigaben unterschiedlich. Wer die Grenze quert, liest beide Seiten nebeneinander."
+      },
+      "europe": {
+        "title": "Europa",
+        "intro": "Spanien, Deutschland und Frankreich folgen den gemeinsamen EU-Regeln, die Schweiz arbeitet im EASA-Rahmen, und das Vereinigte Königreich betreibt ein eigenes ID-System. In Europa zählt vor allem, was über Grenzen hinweg gilt und was neu beschafft werden muss."
+      },
+      "asiaPacific": {
+        "title": "Asien-Pazifik",
+        "intro": "Die Registrierungsregeln gehen weit auseinander, von 100 g in Japan über Multikopter über 2 kg in Südkorea bis zu jeder Drohne in Thailand; Australien verlangt für Freizeitflüge keine. Die Besucherverfahren unterscheiden sich je Land, und mehrere müssen vor der Ankunft erledigt sein."
       }
     }
   },
