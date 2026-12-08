@@ -13,6 +13,8 @@ const GUIDES_DIR = path.join(process.cwd(), "content", "guides");
 
 export type GuideFrontmatter = {
   title: string;
+  /** 검색결과(<title>)·공유 카드용 짧은 제목. 없으면 title 을 그대로 쓴다. 본문 H1 은 항상 title. */
+  metaTitle?: string;
   description: string;
   publishedAt: string;
   updatedAt?: string;

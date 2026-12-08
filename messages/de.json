@@ -384,7 +384,8 @@
   },
   "Faq": {
     "title": "Häufig gestellte Fragen",
-    "subtitle": "Antworten auf häufige Fragen zur Nutzung von FlyDroneMap."
+    "subtitle": "Antworten auf häufige Fragen zur Nutzung von FlyDroneMap.",
+    "metaDescription": "Antworten zu FlyDroneMap: ob es die FAA-Freigabe ersetzt, woher Wetter- und Kp-Daten stammen, Nutzung außerhalb der USA, Konto und Kosten."
   },
   "Frame": {
     "title": "EXIF-Rahmengenerator",
@@ -994,7 +995,7 @@
           "registration": "Betreiberregistrierung auf AlphaTango",
           "airspaceMap": "DGAC-Beschränkungskarte (Géoportail)"
         },
-        "metaTitle": "Drohnenregeln Frankreich: DGAC, Registrierung, Karte",
+        "metaTitle": "Drohnenregeln Frankreich: DGAC & Registrierung",
         "metaDescription": "Drohnenregeln in Frankreich laut DGAC: Registrierung auf AlphaTango, A1/A3- und A2-Schulung, Nacht- und Ortschaftsverbote und Beschränkungskarte."
       },
       "ch": {
@@ -1084,7 +1085,7 @@
           "registration": "Drohne registrieren",
           "airspaceMap": "NRC Drone Site Selection Tool"
         },
-        "metaTitle": "Kanada Drohnenregeln: Registrierung & Pilotenzeugnis",
+        "metaTitle": "Kanada Drohnenregeln: Registrierung & Zeugnis",
         "metaDescription": "Drohnenregeln in Kanada (Transport Canada): Registrierung ab 250 g, Basic- und Advanced-Zeugnis, Abstände zu Personen und Flughäfen."
       },
       "au": {
@@ -1172,8 +1173,8 @@
           "registration": "CAAT-UAS-Portal",
           "flightApproval": "NBTC-Drohnenregistrierung"
         },
-        "metaTitle": "Drohnenregeln in Thailand: Registrierung, Versicherung und Flugfreigabe",
-        "metaDescription": "Drohnenregeln in Thailand für Besucher: NBTC- und CAAT-Registrierung, Versicherung über 1.000.000 Baht, Höhenlimit von 90 m, Abstände zu Flughäfen und Sperrzonen sowie das CAAT-UAS-Portal."
+        "metaTitle": "Drohnenregeln Thailand: Registrierung, Versicherung",
+        "metaDescription": "Drohnenregeln in Thailand für Besucher: NBTC- und CAAT-Registrierung, Versicherung ab 1.000.000 Baht, 90 m Höhenlimit, Flughafenabstände und CAAT-UAS-Portal."
       },
       "tw": {
         "name": "Taiwan",
@@ -1228,8 +1229,8 @@
           "official": "CAA (Zivilluftfahrtverwaltung)",
           "registration": "CAA-Drohnenportal"
         },
-        "metaTitle": "Drohnenregeln in Taiwan: CAA-Registrierung, Zertifikate und 122-m-Limit",
-        "metaDescription": "Drohnenregeln in Taiwan für Besucher: Registrierung im CAA-Drohnenportal, Anerkennung von Pilotenzertifikaten, das Limit von 400 ft (etwa 122 m) nur bei Tageslicht und wo du aktuelle Bekanntmachungen findest."
+        "metaTitle": "Drohnenregeln Taiwan: CAA-Registrierung & Limit",
+        "metaDescription": "Drohnenregeln in Taiwan für Besucher: Registrierung im CAA-Portal, Anerkennung von Pilotenzertifikaten, 400 ft (etwa 122 m) nur bei Tageslicht, aktuelle Hinweise."
       },
       "sg": {
         "name": "Singapur",
@@ -1286,8 +1287,8 @@
           "registration": "CAAS-Drohnenregistrierung",
           "airspaceMap": "CAAS-Flugverbotszonen und Flugbereiche"
         },
-        "metaTitle": "Drohnenregeln in Singapur: Registrierung ab 250 g, Genehmigungen und Flugverbotszonen",
-        "metaDescription": "Drohnenregeln in Singapur für Besucher: CAAS-Registrierung über 250 g, das 25-S$-Etikett, Schulungszertifikate nach Gewicht, Class-2-Genehmigungen und die Flugverbotszonen, die du vor dem Flug prüfen solltest."
+        "metaTitle": "Drohnenregeln Singapur: Registrierung & Genehmigung",
+        "metaDescription": "Drohnenregeln in Singapur für Besucher: CAAS-Registrierung ab 250 g, 25-S$-Etikett, Schulung nach Gewicht, Class-2-Genehmigungen und Flugverbotszonen."
       },
       "ph": {
         "name": "Philippinen",
@@ -1318,8 +1319,8 @@
           "registration": "CAAP-RPA-Registrierung",
           "flightApproval": "CAAP-Betriebsarten"
         },
-        "metaTitle": "Drohnenregeln auf den Philippinen: CAAP-Registrierung, Pilotenzertifikat und Genehmigungen",
-        "metaDescription": "Drohnenregeln auf den Philippinen für Besucher: CAAP-Registrierung für gewerbliche Drohnen und Drohnen ab 7 kg, das Remote-Pilot-Zertifikat, das 400-ft-Limit und Special Flight Permits."
+        "metaTitle": "Drohnenregeln Philippinen: CAAP & Genehmigungen",
+        "metaDescription": "Drohnenregeln auf den Philippinen: CAAP-Registrierung für gewerbliche Drohnen und Drohnen ab 7 kg, Remote-Pilot-Zertifikat, 400-ft-Limit, Special Flight Permits."
       },
       "hk": {
         "name": "Hongkong",
@@ -1382,8 +1383,8 @@
           "registration": "CAD-eSUA-Registrierung",
           "airspaceMap": "eSUA-Drohnenkarte"
         },
-        "metaTitle": "Drohnenregeln in Hongkong: eSUA-Registrierung ab 250 g und 300-ft-Limit",
-        "metaDescription": "Drohnenregeln in Hongkong für Besucher: eSUA-Registrierung über 250 g, Mindestalter 14 Jahre, erweiterte Qualifikationen, das Limit von 300 ft (etwa 90 m) und die eSUA-Drohnenkarte."
+        "metaTitle": "Drohnenregeln Hongkong: eSUA-Registrierung",
+        "metaDescription": "Drohnenregeln in Hongkong für Besucher: eSUA-Registrierung über 250 g, Mindestalter 14 Jahre, erweiterte Qualifikationen, 300-ft-Limit (etwa 90 m) und eSUA-Karte."
       }
     },
     "relatedGuidesTitle": "Ähnliche Ratgeber",
@@ -1484,19 +1485,38 @@
       {
         "heading": "E-Mail an uns",
         "body": [
-          "Am schnellsten erreichen Sie uns per E-Mail: skysmoga@gmail.com. Wir lesen jede Nachricht und versuchen, innerhalb weniger Werktage zu antworten."
+          "Am schnellsten erreichen Sie uns per E-Mail: skysmoga@gmail.com. FlyDroneMap wird von einer Einzelperson (Pseudonym SH) betrieben, und jede Nachricht wird persönlich gelesen. Wir versuchen, innerhalb weniger Werktage zu antworten; bei hohem Aufkommen oder wenn etwas geprüft werden muss, kann es länger dauern."
         ]
       },
       {
         "heading": "Fehlerberichte & Funktionswünsche",
         "body": [
-          "Haben Sie etwas Kaputtes gefunden oder eine Idee für eine neue Funktion? Senden Sie uns die Details (was passiert ist, Ihr Browser/Gerät und bei einem Fehler die Schritte zur Reproduktion) — wir schauen uns das an."
+          "Haben Sie etwas Kaputtes gefunden oder eine Idee für eine neue Funktion? Senden Sie uns die Adresse der Seite, Sprache und Browser bzw. Gerät sowie was Sie getan haben und was passiert ist (ein Screenshot hilft). Wir stellen das Problem nach, prüfen es und melden uns."
+        ]
+      },
+      {
+        "heading": "Veraltete oder falsche Regeln und Daten melden",
+        "body": [
+          "Jede Länderseite zu den Drohnenregeln nennt ihre offiziellen Quellen und das Datum der letzten Prüfung. Halten Sie etwas für veraltet oder falsch, teilen Sie uns die Adresse der Seite und den Link zum offiziellen Dokument mit, dem es widerspricht. Wir prüfen die offizielle Quelle erneut, korrigieren die Seite und aktualisieren das Prüfdatum.",
+          "Wetter-, Kp-Index- und Luftrauminformationen werden aus externen öffentlichen Datenquellen geladen; ein Fehler in den Originaldaten kann daher bestehen bleiben, bis die herausgebende Stelle ihn korrigiert."
+        ]
+      },
+      {
+        "heading": "Fragen zu Datenschutz und Cookies",
+        "body": [
+          "Wie Cookies, Analyse und Werbung eingesetzt werden, erklärt die Seite zur Datenschutzerklärung. Für alles, was dort nicht abgedeckt ist, oder für eine Anfrage zu Ihren personenbezogenen Daten schreiben Sie bitte an die oben genannte E-Mail-Adresse."
+        ]
+      },
+      {
+        "heading": "Bevor Sie schreiben",
+        "body": [
+          "FlyDroneMap bietet Referenzinformationen. Es ist weder eine Flugfreigabe noch Rechtsberatung, und die Entscheidung zu fliegen liegt immer bei der Pilotin bzw. dem Piloten und den offiziellen Hinweisen der Luftfahrtbehörde des jeweiligen Landes. Deshalb können wir weder beurteilen, ob ein bestimmter Flug erlaubt ist, noch rechtlich beraten."
         ]
       },
       {
         "heading": "Geschäfts- & Partnerschaftsanfragen",
         "body": [
-          "Für Werbe-, Partnerschafts- oder Presseanfragen wenden Sie sich bitte an dieselbe E-Mail-Adresse wie oben."
+          "Für Werbe-, Partnerschafts- oder Presseanfragen wenden Sie sich bitte an dieselbe E-Mail-Adresse wie oben. Wie Affiliate-Links und Anzeigen auf der Website gekennzeichnet werden, ist auf der Offenlegungsseite beschrieben."
         ]
       }
     ]
@@ -1594,7 +1614,7 @@
     },
     "ndFilter": {
       "shareText": "Basis-Verschlusszeit {base} → Ziel {target}: {stops} Blendenstufen nötig · {needsFilter, select, yes {empfohlener ND-Filter {filter}} other {kein ND-Filter nötig}}",
-      "metaTitle": "ND-Filter-Rechner für Drohnen – passende Stufe finden",
+      "metaTitle": "ND-Filter-Rechner für Drohnen – Stufe finden",
       "metaDescription": "Verschlusszeit und Bildrate (180-Grad-Regel) oder Ziel-Verschlusszeit eingeben und die nötige ND-Stufe samt Ergebnis-Verschlusszeit erhalten.",
       "title": "ND-Filter-Rechner für Drohnen",
       "subtitle": "Geben Sie die Verschlusszeit ohne Filter und Ihre Wunschzeit ein. Wir zeigen die nötigen Blendenstufen und den passenden ND-Filter.",
@@ -1829,7 +1849,7 @@
     },
     "goldenHour": {
       "noPlace": "Wählen Sie einen Ort, dann erscheint das Ergebnis hier.",
-      "metaTitle": "Goldene Stunde & Sonnenauf-/untergang – Drohnenplanung",
+      "metaTitle": "Goldene Stunde & Sonnenuntergang – Drohnenflug",
       "metaDescription": "Stadt oder Koordinaten und Datum eingeben: Sonnenaufgang, -untergang, Goldene und Blaue Stunde samt Sonnenrichtung für Drohnenaufnahmen planen.",
       "title": "Goldene Stunde & Sonnenauf-/untergang",
       "subtitle": "Wählen Sie Ort und Datum und sehen Sie Sonnenauf- und -untergang, Goldene und Blaue Stunde sowie die Richtung, in der die Sonne auf- und untergeht.",
@@ -2132,7 +2152,7 @@
       ]
     },
     "checklist": {
-      "metaTitle": "Drohnen-Checkliste vor dem Flug – abhaken und drucken",
+      "metaTitle": "Drohnen-Checkliste vor dem Flug zum Abhaken",
       "metaDescription": "Checkliste vor dem Drohnenflug zu Regeln, Wetter, Fluggerät, Akkus, Startplatz und Kontrollen im Flug. Punkte abhaken und für den Einsatz ausdrucken.",
       "title": "Drohnen-Checkliste vor dem Flug",
       "subtitle": "Gehen Sie vor jedem Flug Regeln, Wetter, Fluggerät, Akkus und Startplatz an einer Stelle durch – und drucken Sie die Liste bei Bedarf aus.",

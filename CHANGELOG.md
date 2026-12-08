@@ -1,3 +1,18 @@
+## 2026-12-08 — 애드센스 신청 전 점검 반영 5차(낮은 우선순위 일괄): 검색결과 제목·설명 길이 정리 + 보안 헤더 + RSS 언어 표시 + 문의 페이지 보강
+- 배경: 점검 문서의 낮은 우선순위 항목 — 검색결과에서 잘리는 긴 제목(97쪽)·긴 설명(15쪽), 보안 응답 헤더 없음, RSS 채널 언어(en)와 글 언어 불일치, 문의 페이지가 짧음.
+- 제목 — 사이트가 제목 뒤에 ` · FlyDroneMap`(14자)을 붙이므로 화면에 나오는 길이가 65자를 넘는 것을 손으로 다시 씀(글마다 다르게, 의미 유지):
+  - 가이드: 새 선택 필드 `metaTitle`(frontmatter) 도입 — `guides.ts` 타입에 `metaTitle?` 추가, `guides/[slug]/page.tsx`가 `<title>`·OG·트위터 카드에만 `metaTitle ?? title` 사용. 본문 H1·JSON-LD headline·목록 카드는 기존 `title` 그대로. 영어 27·스페인어 44·독일어 40, 총 111개 파일에 `metaTitle` 추가(한국어·일본어는 길이 문제 없음).
+  - 신규 5개국 규정·기존 일부 규정 페이지(`Regulations.countries.*.metaTitle`)와 도구 6곳(`Tools.*.metaTitle`): en/es/de 중 51자 초과분만 교체.
+- 설명 — 170자 초과분 교체: 가이드 12개 파일(en 3·es 6·de 3, `description`) + 규정 `metaDescription` en 4·es 5·de 5. 사실(금액·기준·날짜)은 그대로, 문장만 줄임.
+- FAQ — 설명이 짧던(영어 52자) 문제: `Faq.metaDescription`(5개 언어) 신설, `faq/page.tsx`가 메타 설명에 사용(본문 부제는 `subtitle` 유지). 내용은 실제 FAQ 6문항 범위(FAA 승인 대체 여부·날씨/KP 출처·미국 밖 사용·계정·요금).
+- 보안 헤더 — `next.config.ts` `headers()`: `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: SAMEORIGIN`, `Permissions-Policy: camera=(), microphone=(), geolocation=(self)`. 위치 기능(골든아워 플래너·대시보드)이 geolocation을 쓰므로 자기 사이트에서는 허용, 광고용 항목은 건드리지 않음. 같은 출처 iframe(개발용 뷰포트 토글)은 허용.
+  - CSP는 이번에 넣지 않음: 애드센스·GA4·지도 타일·동의 배너와 충돌해 광고·통계가 깨질 위험이 커서(필요하면 Report-Only로 먼저 측정). HSTS는 Vercel이 이미 붙임.
+- RSS — `rss.xml/route.ts`: 채널 `<language>en</language>` 제거(5개 언어 글이 섞여 있음), 글마다 `<dc:language>ko|en|ja|es|de</dc:language>` 추가(`xmlns:dc` 선언), 채널 설명에 언어 구성 명시. 제출 주소·글 목록은 그대로.
+- 문의 페이지(`Contact.sections`, 5개 언어): 3개 섹션 → 6개 섹션. 운영자(필명 SH) 직접 확인 안내, 신고 시 포함할 정보, 규정·데이터 오류 제보 절차(공식 출처 링크 요청 → 재확인 → 수정·확인일 갱신, 외부 데이터 오류는 원본 정정 시 반영), 개인정보·쿠키 문의(개인정보 처리방침 안내), 문의 전 안내(참고 정보이며 비행 승인·법률 자문 아님), 비즈니스·제휴(고지 페이지 안내). 언어별로 문장 구조를 달리 씀. 약속하지 않는 내용(처리 기한 보장 등)은 쓰지 않음.
+- 하지 않은 것: 규정 페이지 구조화 데이터·확인일 일괄 표시(효과 대비 위험·작업량), 자체 동의 배너의 구글 인증 CMP 교체(승인 이후 과제).
+- 검증: 가이드 365개 frontmatter 파싱 오류 0·화면 제목 65자 초과 0·설명 170자 초과(en/es/de) 0, 메시지 JSON 변경 외 내용 동일 확인, 5개 언어 키 1,075개 동일, `tsc --noEmit` 0 오류, eslint 오류 0. (이 기기에서는 SWC 바이너리 문제로 `next build`를 실행하지 못해 배포 후 헤더·RSS·가이드 제목을 실제 주소로 확인 필요.)
+- 롤백: `git revert <이번 커밋>`(헤더만 되돌리려면 `next.config.ts`의 `headers()` 삭제). 백업: `.backups/backup_20261208_050738_adsense-precheck-4_low-priority_사전`.
+
 ## 2026-12-08 — 애드센스 신청 전 점검 반영 4차: 가이드 이미지 21개 보강 + 작성자 필명·소개 정리
 - 배경: 점검에서 Article 구조화 데이터의 `image`가 비어 있던 가이드 21개(5개 언어 105개 파일, 일부 언어는 이미지 필드도 없었음)와, 작성자가 `admin_SH`(소개 없음)로만 표기되던 문제.
 - 가이드 이미지 — 기존 Unsplash 첨부 도구(`automation/.env` 키, `download_location` 호출·작성자 크레딧·UTM 유지)를 가이드별 검색어로 맞춰 사용: 21개 모두 서로 다른 사진(`public/guides/images/<slug>.webp` 1600px webp, 40~700KB), 5개 언어 frontmatter에 `image·imageCredit·imageCreditUrl` 추가. 모델별 풍속 가이드는 DJI 공식 이미지 없이 일반 드론·풍경 사진으로. 완료 후 5개 언어 모두 이미지 없는 가이드 0개. 미리보기로 주제 적합성 눈으로 확인(모델 가이드의 드론 기종이 실제 모델과 다를 수 있는 일반 사진임).

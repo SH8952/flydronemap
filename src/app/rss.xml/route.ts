@@ -15,6 +15,9 @@ import { getAllGuidesMeta } from "@/lib/guides";
 
 const MAX_ITEMS = 50;
 
+// 2026-12-08: 피드에는 5개 언어 글이 섞여 있으므로 채널 <language> 를 한 가지(en)로
+// 고정하지 않고, 글마다 <dc:language> 로 언어를 표시한다.
+
 function escapeXml(value: string): string {
   return value
     .replace(/&/g, "&amp;")
@@ -49,6 +52,7 @@ export async function GET() {
       <guid isPermaLink="true">${item.url}</guid>
       <pubDate>${item.date.toUTCString()}</pubDate>
       <description>${escapeXml(item.description)}</description>
+      <dc:language>${item.locale}</dc:language>
     </item>`,
     )
     .join("");
@@ -57,12 +61,11 @@ export async function GET() {
     items.length > 0 ? items[0].date.toUTCString() : new Date().toUTCString();
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>FlyDroneMap Guides</title>
     <link>${SITE_URL}</link>
-    <description>FlyDroneMap drone weather &amp; airspace guides — new and updated articles across all languages.</description>
-    <language>en</language>
+    <description>FlyDroneMap drone weather &amp; airspace guides — new and updated articles in Korean, English, Japanese, Spanish and German (each item's language is in dc:language).</description>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>${itemsXml}
   </channel>
 </rss>`;

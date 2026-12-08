@@ -384,7 +384,8 @@
   },
   "Faq": {
     "title": "Frequently Asked Questions",
-    "subtitle": "Answers to common questions about using FlyDroneMap."
+    "subtitle": "Answers to common questions about using FlyDroneMap.",
+    "metaDescription": "Answers to common questions about FlyDroneMap: whether it replaces FAA authorization, where the weather and Kp data come from, use outside the U.S., accounts and cost."
   },
   "Frame": {
     "title": "EXIF Frame Generator",
@@ -1084,7 +1085,7 @@
           "registration": "Registering your drone",
           "airspaceMap": "NRC Drone Site Selection Tool"
         },
-        "metaTitle": "Canada Drone Rules: Registration & Pilot Certificate",
+        "metaTitle": "Canada Drone Rules: Registration & Certificates",
         "metaDescription": "Canada drone rules from Transport Canada: registration from 250 g, Basic and Advanced certificates, distances from people and airports, where to fly."
       },
       "au": {
@@ -1172,8 +1173,8 @@
           "registration": "CAAT UAS Portal",
           "flightApproval": "NBTC drone registration"
         },
-        "metaTitle": "Thailand drone rules: registration, insurance and flight approval",
-        "metaDescription": "Thailand drone rules for visitors: NBTC and CAAT registration, 1,000,000 baht insurance, the 90 m altitude limit, airport and restricted-area distances, and the CAAT UAS Portal."
+        "metaTitle": "Thailand Drone Rules: Registration & Insurance",
+        "metaDescription": "Thailand drone rules for visitors: NBTC and CAAT registration, 1,000,000 baht insurance, the 90 m limit, airport distances and the CAAT UAS Portal."
       },
       "tw": {
         "name": "Taiwan",
@@ -1228,8 +1229,8 @@
           "official": "CAA (Civil Aeronautics Administration)",
           "registration": "CAA drone portal"
         },
-        "metaTitle": "Taiwan drone rules: CAA registration, certificates and the 122 m limit",
-        "metaDescription": "Taiwan drone rules for visitors: CAA drone portal registration, pilot certificate recognition, the 400 ft (about 122 m) daytime-only limit and where to check current notices."
+        "metaTitle": "Taiwan Drone Rules: CAA Registration, 122 m Limit",
+        "metaDescription": "Taiwan drone rules for visitors: CAA portal registration, pilot certificate recognition, the 400 ft (about 122 m) daytime-only limit and current notices."
       },
       "sg": {
         "name": "Singapore",
@@ -1286,8 +1287,8 @@
           "registration": "CAAS drone registration",
           "airspaceMap": "CAAS no-fly zones and flying areas"
         },
-        "metaTitle": "Singapore drone rules: registration over 250 g, permits and no-fly zones",
-        "metaDescription": "Singapore drone rules for visitors: CAAS registration above 250 g, the S$25 label, training certificates by weight, Class 2 permits and the no-fly zones to check before you fly."
+        "metaTitle": "Singapore Drone Rules: Registration & Permits",
+        "metaDescription": "Singapore drone rules for visitors: CAAS registration above 250 g, the S$25 label, training by weight, Class 2 permits and the no-fly zones to check."
       },
       "ph": {
         "name": "Philippines",
@@ -1318,8 +1319,8 @@
           "registration": "CAAP RPA registration",
           "flightApproval": "CAAP types of operations"
         },
-        "metaTitle": "Philippines drone rules: CAAP registration, pilot certificate and permits",
-        "metaDescription": "Philippines drone rules for visitors: CAAP registration for commercial drones and drones from 7 kg, the Remote Pilot Certificate, the 400 ft limit and Special Flight Permits."
+        "metaTitle": "Philippines Drone Rules: CAAP Registration",
+        "metaDescription": "Philippines drone rules for visitors: CAAP registration for commercial drones and drones from 7 kg, the Remote Pilot Certificate, the 400 ft limit and permits."
       },
       "hk": {
         "name": "Hong Kong",
@@ -1382,7 +1383,7 @@
           "registration": "CAD eSUA registration",
           "airspaceMap": "eSUA drone map"
         },
-        "metaTitle": "Hong Kong drone rules: eSUA registration over 250 g and the 300 ft limit",
+        "metaTitle": "Hong Kong Drone Rules: eSUA Registration, Limits",
         "metaDescription": "Hong Kong drone rules for visitors: eSUA registration above 250 g, the minimum pilot age of 14, advanced ratings, the 300 ft (about 90 m) limit and the eSUA drone map."
       }
     },
@@ -1484,19 +1485,38 @@
       {
         "heading": "Email Us",
         "body": [
-          "The fastest way to reach us is by email: skysmoga@gmail.com. We read every message and try to reply within a few business days."
+          "The fastest way to reach us is by email: skysmoga@gmail.com. FlyDroneMap is run by an individual operator (pen name SH), and every message is read personally. We try to reply within a few business days, though busy periods or questions that need checking can take longer."
         ]
       },
       {
         "heading": "Bug Reports & Feature Requests",
         "body": [
-          "Found something broken, or have an idea for a feature we should add? Send us the details (what happened, your browser/device, and steps to reproduce if it's a bug) and we'll look into it."
+          "Found something broken, or have an idea for a feature we should add? Please send the address of the page, the language and browser or device you were using, and what you did and what happened (a screenshot helps). We will reproduce the problem, check it and follow up."
+        ]
+      },
+      {
+        "heading": "Reporting Outdated or Incorrect Rules and Data",
+        "body": [
+          "Each country regulation page lists its official sources and the date it was last checked. If you believe something is outdated or wrong, tell us the page address and send a link to the official document it conflicts with. We re-check the official source, correct the page and update the checked date.",
+          "Weather, Kp index and airspace information is loaded from outside public data sources, so an error in the original data may remain until the issuing organisation corrects it."
+        ]
+      },
+      {
+        "heading": "Privacy and Cookie Questions",
+        "body": [
+          "How cookies, analytics and advertising are used is explained on the Privacy Policy page. For anything the policy does not cover, or for a request about your personal data, write to the email address above."
+        ]
+      },
+      {
+        "heading": "Before You Write",
+        "body": [
+          "FlyDroneMap provides reference information. It is not flight authorization or legal advice, and the decision to fly always rests with the pilot and the official guidance of the country's aviation authority. For that reason we cannot judge whether a specific flight is permitted or give legal advice."
         ]
       },
       {
         "heading": "Business & Partnership Inquiries",
         "body": [
-          "For advertising, partnership, or press inquiries, please reach out to the same email address above."
+          "For advertising, partnership, or press inquiries, please reach out to the same email address above. How affiliate links and ads are labelled on the site is described on the disclosure page."
         ]
       }
     ]
@@ -1594,7 +1614,7 @@
     },
     "ndFilter": {
       "shareText": "Base shutter {base} → target {target}: {stops} stops needed · {needsFilter, select, yes {recommended ND filter {filter}} other {no ND filter needed}}",
-      "metaTitle": "Drone ND Filter Calculator – Pick the Right ND Strength",
+      "metaTitle": "Drone ND Filter Calculator – Right ND Strength",
       "metaDescription": "Enter your shutter speed and frame rate (180-degree rule) or a target shutter to get the ND strength you need and the resulting shutter.",
       "title": "Drone ND Filter Calculator",
       "subtitle": "Enter the shutter speed your camera picks without a filter and the shutter you want. We show the stops of light to cut and the closest ND filter.",
@@ -1661,7 +1681,7 @@
     },
     "flightTime": {
       "shareText": "Base {base} · wind {wind} m/s · {temp}°C → estimated flight time {total} ({usable} usable after reserve)",
-      "metaTitle": "Drone Flight Time Calculator – Wind and Cold Adjusted",
+      "metaTitle": "Drone Flight Time Calculator – Wind & Cold",
       "metaDescription": "Start from rated flight time or battery specs, add wind, temperature, flying style and battery health, and estimate usable time and a safe turnaround.",
       "title": "Drone Flight Time Calculator",
       "subtitle": "Start from the rated flight time (or battery specs) and factor in wind, temperature and flying style to estimate how long you can really fly and when to head back.",
@@ -1829,7 +1849,7 @@
     },
     "goldenHour": {
       "noPlace": "Choose a location and the results will appear here.",
-      "metaTitle": "Golden Hour & Sunrise Sunset Planner for Drone Shoots",
+      "metaTitle": "Golden Hour & Sunset Planner for Drone Shoots",
       "metaDescription": "Enter a city or coordinates and a date to get sunrise, sunset, golden hour and blue hour times plus sun direction for planning aerial drone shoots.",
       "title": "Golden Hour & Sunrise/Sunset Planner",
       "subtitle": "Pick a location and a date to see sunrise, sunset, golden hour and blue hour times, and the direction the sun rises and sets.",
@@ -1925,7 +1945,7 @@
     },
     "gsd": {
       "shareText": "Altitude {altitude} → GSD {gsd}, footprint {width} × {height}",
-      "metaTitle": "Drone GSD Calculator – Ground Resolution by Altitude",
+      "metaTitle": "Drone GSD Calculator – Resolution by Altitude",
       "metaDescription": "Find a drone photo's GSD (cm per pixel), ground footprint and shot spacing from altitude, sensor and focal length, or the altitude for a target GSD.",
       "title": "Drone GSD Calculator",
       "subtitle": "From your altitude and camera specs, find how much ground one pixel covers (GSD), the footprint of each photo and the shot spacing for your overlap.",
@@ -2007,7 +2027,7 @@
     },
     "densityAltitude": {
       "shareText": "Elevation {elevation} · {temp} · pressure {qnh} → density altitude {density}",
-      "metaTitle": "Drone Density Altitude Calculator – Hot & High Flying",
+      "metaTitle": "Drone Density Altitude Calculator – Hot & High",
       "metaDescription": "Calculate density altitude, air density ratio and extra hover power from elevation, temperature and QNH to judge drone performance when hot or high.",
       "title": "Drone Density Altitude Calculator",
       "subtitle": "From elevation, temperature and pressure, see how thin the air really is (density altitude) and how much more power a hover takes.",
@@ -2236,7 +2256,7 @@
       ]
     },
     "euCategory": {
-      "metaTitle": "EU Drone Class (C0–C4) & A1/A2/A3 Subcategory Checker",
+      "metaTitle": "EU Drone Class (C0–C4) & A1/A2/A3 Checker",
       "metaDescription": "Pick your drone's C-class label and weight to see its EU open-category subcategory (A1, A2, A3), training, registration and Remote ID.",
       "title": "EU Drone Class & Subcategory Checker",
       "subtitle": "Choose your drone's class label (C0–C4) and weight to see which EU open-category subcategory (A1, A2, A3) applies, and what training and registration you need.",

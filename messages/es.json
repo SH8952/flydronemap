@@ -384,7 +384,8 @@
   },
   "Faq": {
     "title": "Preguntas Frecuentes",
-    "subtitle": "Respuestas a las preguntas más comunes sobre el uso de FlyDroneMap."
+    "subtitle": "Respuestas a las preguntas más comunes sobre el uso de FlyDroneMap.",
+    "metaDescription": "Respuestas sobre FlyDroneMap: si sustituye la autorización de la FAA, de dónde salen los datos de clima y Kp, uso fuera de EE. UU., cuentas y coste."
   },
   "Frame": {
     "title": "Generador de Marcos EXIF",
@@ -1054,7 +1055,7 @@
           "registration": "Registro para volar (Flyer ID y Operator ID)",
           "airspaceMap": "Mapas de restricciones del espacio aéreo UAS de NATS"
         },
-        "metaTitle": "Normas de drones en Reino Unido: Flyer ID y Operator ID",
+        "metaTitle": "Drones en Reino Unido: Flyer ID y Operator ID",
         "metaDescription": "Normas de drones en el Reino Unido (CAA): Flyer ID, Operator ID, límite de 120 m, distancia a las personas y cómo comprobar las zonas FRZ."
       },
       "ca": {
@@ -1172,8 +1173,8 @@
           "registration": "Portal UAS de la CAAT",
           "flightApproval": "Registro de drones de la NBTC"
         },
-        "metaTitle": "Normas de drones en Tailandia: registro, seguro y aprobación de vuelo",
-        "metaDescription": "Normas de drones en Tailandia para visitantes: registro en la NBTC y la CAAT, seguro de 1.000.000 de bat, límite de 90 m de altura, distancias a aeropuertos y zonas restringidas, y el portal UAS de la CAAT."
+        "metaTitle": "Normas de drones en Tailandia: registro y seguro",
+        "metaDescription": "Normas de drones en Tailandia para visitantes: registro NBTC y CAAT, seguro de 1.000.000 de bat, límite de 90 m, distancias a aeropuertos y portal UAS."
       },
       "tw": {
         "name": "Taiwán",
@@ -1228,8 +1229,8 @@
           "official": "CAA (Administración de Aeronáutica Civil)",
           "registration": "Portal de drones de la CAA"
         },
-        "metaTitle": "Normas de drones en Taiwán: registro en la CAA, certificados y límite de 122 m",
-        "metaDescription": "Normas de drones en Taiwán para visitantes: registro en el portal de la CAA, reconocimiento de certificados de piloto, límite de 400 ft (unos 122 m) solo de día y dónde consultar los avisos vigentes."
+        "metaTitle": "Normas de drones en Taiwán: registro y 122 m",
+        "metaDescription": "Normas de drones en Taiwán para visitantes: registro en el portal de la CAA, reconocimiento de certificados, límite de 400 ft (unos 122 m) solo de día y avisos."
       },
       "sg": {
         "name": "Singapur",
@@ -1286,8 +1287,8 @@
           "registration": "Registro de drones de la CAAS",
           "airspaceMap": "Zonas prohibidas y zonas de vuelo de la CAAS"
         },
-        "metaTitle": "Normas de drones en Singapur: registro desde 250 g, permisos y zonas prohibidas",
-        "metaDescription": "Normas de drones en Singapur para visitantes: registro en la CAAS por encima de 250 g, etiqueta de 25 S$, certificados de formación según el peso, permisos Class 2 y zonas prohibidas que debes consultar antes de volar."
+        "metaTitle": "Normas de drones en Singapur: registro y permisos",
+        "metaDescription": "Normas de drones en Singapur para visitantes: registro CAAS desde 250 g, etiqueta de 25 S$, formación según el peso, permisos Class 2 y zonas prohibidas."
       },
       "ph": {
         "name": "Filipinas",
@@ -1318,8 +1319,8 @@
           "registration": "Registro de RPA de la CAAP",
           "flightApproval": "Tipos de operaciones de la CAAP"
         },
-        "metaTitle": "Normas de drones en Filipinas: registro en la CAAP, certificado de piloto y permisos",
-        "metaDescription": "Normas de drones en Filipinas para visitantes: registro en la CAAP para drones comerciales y de 7 kg o más, certificado de piloto remoto, límite de 400 ft y Special Flight Permits."
+        "metaTitle": "Normas de drones en Filipinas: CAAP y permisos",
+        "metaDescription": "Normas de drones en Filipinas para visitantes: registro CAAP para drones comerciales y de 7 kg o más, certificado de piloto remoto, límite de 400 ft y permisos."
       },
       "hk": {
         "name": "Hong Kong",
@@ -1382,8 +1383,8 @@
           "registration": "Registro eSUA del CAD",
           "airspaceMap": "Mapa de drones de eSUA"
         },
-        "metaTitle": "Normas de drones en Hong Kong: registro eSUA desde 250 g y límite de 300 ft",
-        "metaDescription": "Normas de drones en Hong Kong para visitantes: registro eSUA por encima de 250 g, edad mínima de piloto de 14 años, calificaciones avanzadas, límite de 300 ft (unos 90 m) y el mapa de drones de eSUA."
+        "metaTitle": "Normas de drones en Hong Kong: registro eSUA",
+        "metaDescription": "Normas de drones en Hong Kong para visitantes: registro eSUA desde 250 g, edad mínima de 14 años, calificaciones, límite de 300 ft (unos 90 m) y mapa eSUA."
       }
     },
     "relatedGuidesTitle": "Guías relacionadas",
@@ -1484,19 +1485,38 @@
       {
         "heading": "Escríbenos por correo",
         "body": [
-          "La forma más rápida de contactarnos es por correo electrónico: skysmoga@gmail.com. Leemos todos los mensajes e intentamos responder en unos pocos días hábiles."
+          "La forma más rápida de contactarnos es por correo electrónico: skysmoga@gmail.com. FlyDroneMap lo gestiona una persona a título individual (seudónimo SH) y leemos cada mensaje personalmente. Intentamos responder en unos pocos días hábiles, aunque en épocas con mucha carga o si hay que comprobar algo puede tardar más."
         ]
       },
       {
         "heading": "Reportar errores y sugerir funciones",
         "body": [
-          "¿Encontraste algo que no funciona bien o tienes una idea para una función que deberíamos añadir? Cuéntanos los detalles (qué ocurrió, tu navegador/dispositivo y los pasos para reproducirlo si es un error) y lo revisaremos."
+          "¿Encontraste algo que no funciona bien o tienes una idea para una función que deberíamos añadir? Envíanos la dirección de la página, el idioma y el navegador o dispositivo que usabas, y qué hiciste y qué ocurrió (una captura de pantalla ayuda). Lo reproduciremos, lo comprobaremos y te responderemos."
+        ]
+      },
+      {
+        "heading": "Avisar de normas o datos desactualizados o erróneos",
+        "body": [
+          "Cada página de normativa por país indica sus fuentes oficiales y la fecha de la última comprobación. Si crees que algo está desactualizado o es incorrecto, indícanos la dirección de la página y el enlace al documento oficial con el que no coincide. Volveremos a consultar la fuente oficial, corregiremos la página y actualizaremos la fecha de comprobación.",
+          "La información de clima, índice Kp y espacio aéreo se carga desde fuentes públicas externas, por lo que un error en el dato original puede persistir hasta que lo corrija el organismo que lo publica."
+        ]
+      },
+      {
+        "heading": "Consultas sobre privacidad y cookies",
+        "body": [
+          "Cómo se usan las cookies, el análisis y la publicidad se explica en la página de la Política de privacidad. Para lo que la política no cubra, o para una solicitud sobre tus datos personales, escribe a la dirección de correo indicada arriba."
+        ]
+      },
+      {
+        "heading": "Antes de escribirnos",
+        "body": [
+          "FlyDroneMap ofrece información de referencia. No es una autorización de vuelo ni asesoramiento jurídico, y la decisión de volar corresponde siempre al piloto y a las indicaciones oficiales de la autoridad aeronáutica del país. Por eso no podemos valorar si un vuelo concreto está permitido ni dar asesoramiento legal."
         ]
       },
       {
         "heading": "Consultas comerciales y de colaboración",
         "body": [
-          "Para consultas de publicidad, colaboración o prensa, escríbenos a la misma dirección de correo indicada arriba."
+          "Para consultas de publicidad, colaboración o prensa, escríbenos a la misma dirección de correo indicada arriba. La forma en que se señalan los enlaces de afiliado y los anuncios en el sitio se describe en la página de divulgación."
         ]
       }
     ]
@@ -1661,7 +1681,7 @@
     },
     "flightTime": {
       "shareText": "Base {base} · viento {wind} m/s · {temp}°C → tiempo de vuelo estimado {total} ({usable} utilizables tras la reserva)",
-      "metaTitle": "Calculadora de autonomía de dron – con viento y frío",
+      "metaTitle": "Calculadora de autonomía de dron: viento y frío",
       "metaDescription": "Parte de la autonomía nominal o de la batería, suma viento, temperatura, estilo de vuelo y estado de la batería y estima el tiempo útil y el retorno.",
       "title": "Calculadora de autonomía de dron",
       "subtitle": "Parte de la autonomía nominal del fabricante (o de las especificaciones de la batería) y aplica viento, temperatura y estilo de vuelo para estimar cuánto puedes volar de verdad y cuándo volver.",
@@ -1829,7 +1849,7 @@
     },
     "goldenHour": {
       "noPlace": "Elige un lugar y los resultados aparecerán aquí.",
-      "metaTitle": "Hora dorada, amanecer y atardecer – Planifica el dron",
+      "metaTitle": "Hora dorada y atardecer: planifica tu dron",
       "metaDescription": "Introduce ciudad o coordenadas y fecha para ver amanecer, atardecer, hora dorada y hora azul, y la dirección del sol al planificar tomas con dron.",
       "title": "Hora dorada y amanecer/atardecer",
       "subtitle": "Elige un lugar y una fecha para ver las horas de amanecer, atardecer, hora dorada y hora azul, y la dirección por la que sale y se pone el sol.",
@@ -1925,7 +1945,7 @@
     },
     "gsd": {
       "shareText": "Altitud {altitude} → GSD {gsd}, huella {width} × {height}",
-      "metaTitle": "Calculadora GSD de dron – resolución por altura de vuelo",
+      "metaTitle": "Calculadora GSD de dron: resolución por altura",
       "metaDescription": "Calcula el GSD (cm por píxel), la huella en el suelo y el intervalo entre fotos con la altura, el sensor y la focal, o la altura para un GSD objetivo.",
       "title": "Calculadora GSD para dron",
       "subtitle": "Con tu altura de vuelo y las especificaciones de la cámara, obtén cuánto terreno cubre un píxel (GSD), la huella de cada foto y el espaciado entre disparos según el solape.",

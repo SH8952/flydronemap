@@ -43,9 +43,11 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const meta = getGuideMeta(locale as Locale, slug);
   if (!meta) return {};
+  // 검색결과 제목은 짧게(metaTitle), 본문 H1 은 원래 title 그대로.
+  const seoTitle = meta.metaTitle ?? meta.title;
 
   return {
-    title: meta.title,
+    title: seoTitle,
     description: meta.description,
     alternates: {
       canonical: `${SITE_URL}/${locale}/guides/${slug}`,
@@ -55,7 +57,7 @@ export async function generateMetadata({
       type: "article",
       locale: ogLocale(locale),
       siteName: "FlyDroneMap",
-      title: meta.title,
+      title: seoTitle,
       description: meta.description,
       url: `${SITE_URL}/${locale}/guides/${slug}`,
       publishedTime: meta.publishedAt,
@@ -66,7 +68,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: meta.title,
+      title: seoTitle,
       description: meta.description,
       images: [meta.image ? `${SITE_URL}${meta.image}` : DEFAULT_OG_IMAGE.url],
     },

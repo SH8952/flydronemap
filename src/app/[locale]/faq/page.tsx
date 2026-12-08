@@ -15,7 +15,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Faq" });
   const title = t("title");
-  const description = t("subtitle");
+  const description = t("metaDescription");
 
   return {
     title,
