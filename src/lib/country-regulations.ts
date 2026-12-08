@@ -320,11 +320,13 @@ export const REGULATIONS_VERIFIED_ON_BY_COUNTRY: Partial<
   fr: "2026-11-02",
   ch: "2026-11-02",
   // 2026-12-03: 1차 확대 5개국(각 공식 페이지를 이 날짜에 직접 열어 확인하고 작성)
-  th: "2026-12-03",
+  // 2026-12-07: 신청 전 점검 2차 — 태국·싱가포르·필리핀·홍콩은 공식 페이지를 다시 열어 보강.
+  // 대만은 드론 포털만 열람 가능했고(민항국 본 사이트는 robots 제한) 기존 확인일을 유지.
+  th: "2026-12-07",
   tw: "2026-12-03",
-  sg: "2026-12-03",
-  ph: "2026-12-03",
-  hk: "2026-12-03",
+  sg: "2026-12-07",
+  ph: "2026-12-07",
+  hk: "2026-12-07",
 };
 
 export function getRegulationVerifiedOn(id: RegulationCountryId): string {
@@ -408,6 +410,7 @@ export const REGULATION_SOURCES: Record<
     { name: "CAAS — Requirements for flying unmanned aircraft", url: "https://www.caas.gov.sg/unmanned-aircraft/requirements-for-flying-ua/" },
     { name: "CAAS — Operator and activity permits", url: "https://www.caas.gov.sg/unmanned-aircraft/operator-and-activity-permits/" },
     { name: "CAAS — UA registration and deregistration", url: "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/" },
+    { name: "CAAS — No-fly zones and UA flying areas", url: "https://www.caas.gov.sg/unmanned-aircraft/no-fly-zones-and-ua-flying-areas/" },
   ],
   ph: [
     { name: "CAAP — Philippine Civil Aviation Regulations (RPAS)", url: "https://www.caap.gov.ph/rpas-regulations/" },

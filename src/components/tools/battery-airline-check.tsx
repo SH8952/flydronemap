@@ -21,7 +21,7 @@ type Row = { id: number; mah: string; volts: string; wh: string; qty: string };
 const MAX_ROWS = 6;
 const FAA_URL = "https://www.faa.gov/hazmat/packsafe/lithium-batteries";
 const IATA_URL =
-  "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d424a/passenger-lithium-battery-guidance-document.pdf";
+  "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf";
 
 const CLASS_STYLE: Record<WhClass, string> = {
   standard: "border-emerald-500/50 bg-emerald-500/10",

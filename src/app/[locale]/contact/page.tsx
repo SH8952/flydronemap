@@ -11,9 +11,11 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Contact" });
   const title = t("title");
+  const description = t("description");
 
   return {
     title,
+    description,
     alternates: {
       canonical: `${SITE_URL}/${locale}/contact`,
       languages: languageAlternates("/contact"),
@@ -24,6 +26,7 @@ export async function generateMetadata({
       siteName: "FlyDroneMap",
       images: [DEFAULT_OG_IMAGE],
       title,
+      description,
       url: `${SITE_URL}/${locale}/contact`,
     },
   };

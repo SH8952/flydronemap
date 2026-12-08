@@ -460,61 +460,98 @@
   },
   "Privacy": {
     "title": "Política de Privacidad",
-    "updated": "Última actualización: 26 de agosto de 2026",
+    "description": "Qué datos trata FlyDroneMap al buscar o navegar: ubicación, Google Analytics, cookies de AdSense, su elección en Europa y cómo contactar con el operador.",
+    "updated": "Última actualización: 7 de diciembre de 2026",
     "sections": [
       {
         "heading": "Resumen",
         "body": [
-          "FlyDroneMap (\"nosotros\") opera este sitio web (el \"Servicio\"). Esta Política de Privacidad explica qué información se recopila cuando usas el Servicio y cómo se utiliza."
+          "FlyDroneMap («nosotros») es una referencia gratuita de meteorología y espacio aéreo para vuelos de dron, gestionada por un operador independiente. Esta política explica qué datos se tratan cuando usa flydronemap.com (el «Servicio»), con qué finalidad, quién interviene y qué opciones tiene. El responsable del tratamiento es ese operador (contacto: skysmoga@gmail.com). No hay cuentas de usuario y no pedimos nombre, correo electrónico ni datos de pago."
         ]
       },
       {
-        "heading": "Datos de ubicación",
+        "heading": "Qué datos tratamos y para qué",
         "body": [
-          "Cuando buscas una ubicación o usas el botón \"Usar mi ubicación\", las coordenadas se envían a nuestro servidor, que consulta proveedores de datos meteorológicos, geomagnéticos y de espacio aéreo de terceros en tu nombre y devuelve el resultado a tu navegador. No almacenamos las ubicaciones buscadas ni las asociamos con ningún identificador."
+          "Búsquedas y ubicación. Si busca un lugar o pulsa «Usar mi ubicación», el nombre del lugar o las coordenadas llegan a nuestro servidor, que consulta a los proveedores de meteorología, clima espacial, búsqueda de lugares y espacio aéreo y devuelve el resultado a su navegador. No guardamos los lugares buscados ni los asociamos a ningún identificador. «Usar mi ubicación» solo funciona si usted lo permite en el navegador.",
+          "Estadísticas de uso. Google Analytics 4 registra datos agregados como las páginas vistas, el tipo de navegador y de dispositivo, el sitio de origen y una región aproximada. Un contador de visitas propio, en nuestro servidor, guarda solo un número diario y un total; no guarda direcciones IP ni identificadores.",
+          "Registros del servidor. Nuestro proveedor de alojamiento, Vercel, trata datos técnicos de la solicitud, como la dirección IP y el tipo de navegador, para entregar el sitio y mantenerlo seguro. Base jurídica: nuestro interés legítimo en el funcionamiento y la seguridad del sitio (art. 6.1.f del RGPD)."
         ]
       },
       {
-        "heading": "Cookies y publicidad",
+        "heading": "Terceros que intervienen al mostrar resultados",
         "body": [
-          "Usamos Google AdSense para mostrar publicidad en el Servicio. Google y sus socios pueden usar cookies, identificadores de dispositivo y tecnologías similares para mostrar anuncios basados en tus visitas anteriores a este y otros sitios. Puedes obtener más información en la página de privacidad de anuncios de Google, y puedes optar por no recibir publicidad personalizada a través de la configuración de anuncios de Google.",
-          "También podemos usar cookies o tecnologías similares mediante proveedores de análisis para entender, de forma agregada y no identificable, cómo los visitantes usan el Servicio."
+          "Para mostrar resultados usamos Open-Meteo (meteorología y búsqueda de lugares), el Centro de Predicción del Clima Espacial de la NOAA (índice Kp), Google Places (solo en búsquedas escritas en coreano) y servicios públicos de espacio aéreo de autoridades como la FAA, ENAIRE, DIPUL, FOCA/swisstopo y DGAC/IGN.",
+          "Algunos mosaicos de mapa y capas de espacio aéreo los carga su navegador directamente desde OpenStreetMap o desde el servidor de mapas de la autoridad, por lo que esos servidores pueden ver su dirección IP y la zona del mapa que consulta. En varios países las zonas aéreas son archivos que su navegador descarga y comprueba en su propio equipo, y en ese caso no se envía ninguna ubicación."
+        ]
+      },
+      {
+        "heading": "Cookies y tecnologías similares",
+        "body": [
+          "Necesarias para el funcionamiento: una cookie «geo-country» (24 horas) con el país detectado por nuestro proveedor de alojamiento, que usamos para decidir qué enlaces de tiendas asociadas mostrar, y datos en el almacenamiento local del navegador con su elección sobre cookies, el tema claro u oscuro, el modelo de dron elegido y el avance de la lista de comprobación previa al vuelo. El almacenamiento de sesión recuerda qué categorías de guías ha abierto. Estos datos permanecen en su dispositivo.",
+          "Analítica: Google Analytics 4 instala cookies para contar y distinguir las visitas de forma agregada.",
+          "Publicidad: usamos Google AdSense. Google y sus socios, como proveedores externos, usan cookies, identificadores de dispositivo y tecnologías similares para mostrar anuncios basados en sus visitas anteriores a este y otros sitios web. Puede consultar cómo usa Google los datos de los sitios que utilizan sus servicios en https://policies.google.com/technologies/partner-sites. Puede desactivar la publicidad personalizada en Configuración de anuncios de Google (https://adssettings.google.com), en https://www.aboutads.info/choices y, en Europa, en https://www.youronlinechoices.eu.",
+          "En los ajustes del navegador puede bloquear o borrar las cookies en cualquier momento; algunas funciones, como recordar sus elecciones, podrían dejar de funcionar."
+        ]
+      },
+      {
+        "heading": "Su elección en Europa, Reino Unido y Suiza",
+        "body": [
+          "Si accede desde el Espacio Económico Europeo, el Reino Unido o Suiza, el almacenamiento para analítica y publicidad está desactivado por defecto y un aviso le pide aceptar o rechazar. Si rechaza, sigue desactivado. La base jurídica de estas cookies es su consentimiento (art. 6.1.a del RGPD), que puede retirar en cualquier momento. Su elección se guarda en el almacenamiento local del navegador; para que se la vuelvan a preguntar, borre los datos de este sitio en el navegador."
         ]
       },
       {
         "heading": "Enlaces de afiliados",
         "body": [
-          "Algunas páginas contienen enlaces de afiliados, incluyendo enlaces a Amazon Associates y Coupang Partners. Si haces clic en uno de estos enlaces y realizas una compra que califica, podemos ganar una comisión sin costo adicional para ti. Consulta nuestra Divulgación de Afiliados para más detalles."
+          "Algunas páginas contienen enlaces de afiliados, entre ellos de Amazon Associates y Coupang Partners. Si hace clic y realiza una compra que cumpla las condiciones, podemos recibir una comisión sin coste adicional para usted. El sitio del socio puede instalar sus propias cookies según su política. Más detalles en la página Divulgación de Afiliados."
+        ]
+      },
+      {
+        "heading": "Proveedores y transferencias internacionales",
+        "body": [
+          "Usamos Vercel para el alojamiento, Upstash para una pequeña base de datos que solo guarda el recuento de visitas, y los proveedores mencionados arriba. Estas empresas pueden tratar datos fuera de su país, incluido Estados Unidos. Nos apoyamos en las garantías que esos proveedores publican para tales transferencias."
+        ]
+      },
+      {
+        "heading": "Cuánto tiempo conservamos los datos",
+        "body": [
+          "No guardamos cuentas ni perfiles personales, y los lugares buscados no se almacenan. El contador de visitas conserva los números diarios unos dos días y un total acumulado. Google conserva los datos de analítica durante el plazo configurado en nuestra propiedad de Google Analytics. Los datos del navegador permanecen hasta que usted los borre, y la cookie geo-country caduca a las 24 horas."
+        ]
+      },
+      {
+        "heading": "Sus derechos",
+        "body": [
+          "Según su lugar de residencia (por ejemplo, el RGPD, el RGPD del Reino Unido, la ley suiza de protección de datos o las leyes de California y de Corea del Sur), puede tener derecho a acceder a sus datos, rectificarlos o suprimirlos, oponerse al tratamiento o limitarlo, y retirar su consentimiento en cualquier momento. Como no guardamos cuentas ni lugares buscados, la mayoría de los datos sobre usted están en Google o en su navegador y puede gestionarlos con los ajustes descritos. Para cualquier solicitud o duda, escriba a skysmoga@gmail.com. También puede presentar una reclamación ante la autoridad de protección de datos de su país (en España, la AEPD)."
         ]
       },
       {
         "heading": "Datos que no recopilamos",
         "body": [
-          "No requerimos registro de cuenta, y no recopilamos nombres, direcciones de correo electrónico ni información de pago a través del Servicio en sí."
+          "No exigimos registro de cuenta y no recopilamos nombres, correos electrónicos ni datos de pago a través del propio Servicio."
         ]
       },
       {
         "heading": "Privacidad de menores",
         "body": [
-          "El Servicio no está dirigido a menores de 13 años, y no recopilamos conscientemente información personal de menores."
+          "El Servicio no está dirigido a menores de 13 años y no recopilamos a sabiendas datos personales de menores."
         ]
       },
       {
         "heading": "Cambios en esta política",
         "body": [
-          "Podemos actualizar esta Política de Privacidad periódicamente. Los cambios se publicarán en esta página con una fecha de \"Última actualización\" actualizada."
+          "Podemos actualizar esta política de vez en cuando. Los cambios se publicarán en esta página con la fecha de «Última actualización» modificada."
         ]
       },
       {
         "heading": "Contacto",
         "body": [
-          "Si tienes preguntas sobre esta Política de Privacidad, contáctanos en skysmoga@gmail.com."
+          "Para preguntas o solicitudes sobre esta política, escriba al operador en skysmoga@gmail.com."
         ]
       }
     ]
   },
   "Terms": {
     "title": "Términos de Servicio",
+    "description": "Normas de uso de FlyDroneMap: referencia de planificación, no autorización de vuelo. Los datos de terceros pueden ser erróneos y cada vuelo es responsabilidad suya.",
     "updated": "Última actualización: 26 de agosto de 2026",
     "sections": [
       {
@@ -697,6 +734,7 @@
   },
   "Disclosure": {
     "title": "Divulgación de Afiliados",
+    "description": "En qué programas de afiliación participa FlyDroneMap, cuándo una compra por enlace puede dar comisión y por qué eso no afecta a los datos meteorológicos ni aéreos.",
     "updated": "Última actualización: 26 de agosto de 2026",
     "sections": [
       {
@@ -1072,23 +1110,52 @@
         "name": "Tailandia",
         "capital": "Bangkok",
         "authority": "Autoridad de Aviación Civil de Tailandia (CAAT) · Comisión Nacional de Radiodifusión y Telecomunicaciones (NBTC)",
+        "summaryTitle": "Normas de drones en Tailandia, en breve",
         "summary": [
-          "En Tailandia, los drones los supervisa la Autoridad de Aviación Civil de Tailandia (CAAT), y la Comisión Nacional de Radiodifusión y Telecomunicaciones (NBTC) gestiona el registro de la propiedad y de las radiofrecuencias. Según la guía del Gobierno tailandés para turistas, todo dron debe registrarse en la NBTC sea cual sea su peso, y también en la CAAT si lleva cámara o dispositivo de grabación o pesa más de 2 kg. Un dron no puede operarse hasta estar registrado en ambas.",
-          "El registro en la CAAT, el examen de conocimientos en línea y las aprobaciones de vuelo se gestionan en el portal UAS de la CAAT. Los visitantes necesitan una tarjeta SIM tailandesa para crear la cuenta, y la guía menciona un seguro obligatorio de responsabilidad civil a terceros de al menos 1.000.000 de bat. Las normas se han revisado varias veces desde 2025 (avisos de la CAAT de febrero y junio de 2026), y ahora se describe que se puede volar en general en todo el país tras el registro, el seguro y la aprobación de vuelo, salvo en distritos controlados de siete provincias.",
-          "Como los avisos cambian, confirma las normas vigentes con la CAAT antes de viajar. Volar a menos de 9 km de un aeropuerto, sobre edificios gubernamentales, hospitales o zonas militares, y sobre zonas urbanas o concentraciones de gente no está permitido sin autorización."
+          "En Tailandia intervienen dos organismos: la Autoridad de Aviación Civil de Tailandia (CAAT) y la Comisión Nacional de Radiodifusión y Telecomunicaciones (NBTC). La guía del Gobierno tailandés para turistas indica que todo dron debe registrarse en la NBTC sea cual sea su peso, y también en la CAAT si lleva cámara o dispositivo de grabación o pesa más de 2 kg.",
+          "Las normas han cambiado dos veces hace poco. Un aviso de la CAAT en vigor desde el 6 de febrero de 2026 impuso límites estrictos, con franjas horarias y presentación previa, y otro posterior, en vigor desde el 26 de junio de 2026, los relajó. La autoridad de turismo de Tailandia describe ahora los vuelos con dron como permitidos en la mayoría de los lugares, salvo en los distritos controlados de siete provincias.",
+          "Como los avisos cambian, confirma las normas vigentes con la CAAT antes de viajar. Esta página sigue la guía publicada en junio de 2026 y señala dónde difiere la anterior."
         ],
         "highlights": [
-          "Registra todos los drones en la NBTC. Regístralos también en la CAAT si llevan cámara o dispositivo de grabación o pesan más de 2 kg. Los drones de más de 25 kg necesitan además la aprobación escrita del ministro de Transporte. Muestra el número de registro en el dron (letras de al menos 3 mm en drones de menos de 25 kg).",
-          "Los visitantes crean una cuenta en el portal UAS de la CAAT, que requiere una tarjeta SIM tailandesa para la verificación de identidad con contraseña de un solo uso. La aprobación de vuelo se solicita en el portal antes de cada vuelo.",
-          "Contrata un seguro de responsabilidad civil a terceros de al menos 1.000.000 de bat; puede contratarse en el país o en el extranjero. El examen de conocimientos en línea de la CAAT da un certificado de piloto de dron válido durante 2 años, y si suspendes puedes repetirlo pasadas 24 horas.",
-          "Vuela a no más de 90 m (300 ft) sobre el suelo, de día y a la vista, y no entres en nubes. Volar por encima de 90 m o de noche requiere la aprobación escrita previa de la CAAT.",
-          "Mantén al menos 30 m de personas, vehículos y estructuras con drones de menos de 2 kg, y al menos 50 m con drones de 2 a 25 kg. Mantente a al menos 9 km de los aeropuertos salvo con aprobación. Las infracciones pueden acarrear hasta un año de cárcel, una multa de hasta 40.000 bat, o ambas cosas."
+          "Registra todo dron en la NBTC. Regístralo también en la CAAT si lleva cámara o dispositivo de grabación o pesa más de 2 kg. Los drones de más de 25 kg necesitan además la aprobación por escrito del ministro de Transportes.",
+          "El registro en la CAAT se hace únicamente en el UAS Portal de la CAAT. Los visitantes necesitan una tarjeta SIM tailandesa para crear la cuenta, y la identidad se comprueba con una contraseña de un solo uso. El examen de conocimientos en línea del portal da un certificado de piloto de dron válido durante 2 años, y si suspendes puedes repetirlo pasadas 24 horas.",
+          "Contrata un seguro de responsabilidad civil frente a terceros de al menos 1.000.000 de bahts; puede contratarse en Tailandia o en el extranjero. El número de registro debe verse en el dron, con letras de al menos 3 mm de altura en drones de menos de 25 kg.",
+          "El aviso de febrero de 2026 solo permitía volar entre las 06:00 y las 18:00 (con aprobación previa para primera hora de la mañana y el atardecer, y prohibición de 00:01 a 04:00), fijaba un techo de 90 m y pedía los datos del vuelo con al menos 3 días de antelación. La guía de junio de 2026 no repite las franjas horarias y no queda claro si siguen vigentes, así que confírmalo con la CAAT.",
+          "Siguen existiendo distritos controlados en siete provincias: Ubon Ratchathani, Si Sa Ket, Surin, Buri Ram, Sa Kaeo, Chanthaburi y Trat (distritos concretos de cada una). Allí los vuelos recreativos o turísticos no se permiten por lo general salvo que la CAAT y el propietario de la zona los autoricen expresamente.",
+          "La aprobación del vuelo se solicita en el UAS Portal antes de cada vuelo, y la guía describe presentar la zona, la fecha, la hora y la finalidad con al menos 3 días de antelación y avisar al Centro Antidrones (Anti-Drone Centre). No se indica plazo de tramitación, así que no lo dejes para el último día.",
+          "Vuela a no más de 90 m (300 ft), de día, a la vista y sin entrar en nubes. Mantén al menos 30 m de personas, vehículos y estructuras con drones de menos de 2 kg, y al menos 50 m con drones de 2 a 25 kg. Los vuelos por encima de 90 m o nocturnos necesitan aprobación previa por escrito.",
+          "La guía de 2025 exige aprobación a menos de 9 km de un aeropuerto, y el aviso de febrero de 2026 trató como zona prohibida un radio de 9 km alrededor de 14 aeropuertos y pistas designados, así que considera el entorno de los aeropuertos como zona vedada salvo que la CAAT confirme otra cosa. Volar sobre zonas urbanas, concentraciones de gente, edificios públicos, hospitales y zonas militares requiere autorización, y las infracciones pueden castigarse con hasta un año de cárcel, una multa de hasta 40.000 bahts o ambas."
+        ],
+        "topics": [
+          {
+            "title": "Registro, seguro y examen de piloto",
+            "from": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "title": "Qué cambió en 2026",
+            "from": [
+              3,
+              4
+            ]
+          },
+          {
+            "title": "Aprobación y límites de vuelo",
+            "from": [
+              5,
+              6,
+              7
+            ]
+          }
         ],
         "checklist": [
-          "Registra el dron en la NBTC y, si corresponde, en la CAAT antes de volar, y lleva el justificante de registro.",
-          "Crea tu cuenta en el portal UAS de la CAAT (hace falta una SIM tailandesa) y solicita la aprobación de vuelo antes de cada vuelo.",
-          "Contrata un seguro de responsabilidad civil a terceros de al menos 1.000.000 de bat y lleva la póliza contigo.",
-          "Consulta el aviso vigente de la CAAT sobre distritos restringidos y zonas aeroportuarias, y vuela por debajo de 90 m, de día y a la vista."
+          "Registra el dron en la NBTC y, cuando corresponda, en la CAAT antes de volar, y lleva contigo el justificante de registro.",
+          "Crea tu cuenta del UAS Portal de la CAAT (hace falta una SIM tailandesa) y solicita la aprobación antes de cada vuelo, con unos días de margen.",
+          "Contrata un seguro de responsabilidad civil frente a terceros de al menos 1.000.000 de bahts y lleva la póliza contigo.",
+          "Consulta el aviso vigente de la CAAT sobre distritos controlados y zonas de aeropuertos, y vuela por debajo de 90 m, de día y a la vista."
         ],
         "links": {
           "official": "CAAT (Autoridad de Aviación Civil de Tailandia)",
@@ -1102,22 +1169,50 @@
         "name": "Taiwán",
         "capital": "Taipéi",
         "authority": "Administración de Aeronáutica Civil (CAA)",
+        "summaryTitle": "Normas de drones en Taiwán, en breve",
         "summary": [
-          "En Taiwán, los drones los supervisa la Administración de Aeronáutica Civil (CAA). El registro y los trámites relacionados se gestionan en el portal de drones de la CAA, y los requisitos dependen del peso del dron y de su uso, así que consulta en el portal las normas que se aplican a tu aeronave antes de volar.",
-          "La CAA fija las normas sobre los certificados de piloto, y un certificado expedido en otro país no es válido automáticamente en Taiwán: los certificados extranjeros deben ser reconocidos por la CAA. Si piensas volar, infórmate de esto con bastante antelación al viaje.",
-          "La guía de la CAA describe una altura máxima de 400 ft (unos 122 m) y vuelo solo de día. Los avisos y la información de zonas se actualizan en el sitio de la CAA, así que confirma las normas vigentes allí antes de cada viaje."
+          "En Taiwán, los drones los supervisa la Administración de Aeronáutica Civil (CAA). El registro y los trámites relacionados se hacen en el portal de drones de la CAA, y lo que se aplica depende del peso del dron y de cómo se use.",
+          "El portal indica que los vuelos deben cumplir la Ley de Aeronáutica Civil y las normas de gestión de drones de control remoto (Remote Control Drone Management Rules). Dónde se puede volar lo fijan los anuncios de la CAA y de los gobiernos de condados y ciudades, y el portal los publica en un mapa.",
+          "Para los visitantes, las páginas del portal explican cómo los extranjeros pueden convalidar un registro de dron o una licencia de piloto extranjeros. Consulta con la CAA cómo se aplica a un viaje corto y hazlo con mucha antelación."
         ],
         "highlights": [
-          "Gestiona el registro y los trámites relacionados en el portal de drones de la CAA, y comprueba allí qué categorías de peso y uso corresponden a tu dron.",
-          "Vuela a no más de 400 ft (unos 122 m) sobre el suelo y solo de día.",
-          "Las normas sobre certificados de piloto las fija la CAA. Un certificado de otro país necesita el reconocimiento de la CAA antes de poder usarlo en Taiwán.",
-          "Consulta los avisos vigentes de la CAA sobre zonas restringidas, como los alrededores de los aeropuertos, antes de elegir dónde volar."
+          "Haz el registro y los trámites relacionados en el portal de drones de la CAA, y comprueba allí qué categoría de peso y uso corresponde a tu dron. El portal indica que los vuelos deben cumplir la Ley de Aeronáutica Civil y las normas de gestión de drones de control remoto.",
+          "Un certificado de piloto de otro país no es válido automáticamente. El portal tiene un Área para extranjeros, tras iniciar sesión, donde los extranjeros pueden solicitar la convalidación de un registro de dron, una inspección y una licencia de piloto remoto extranjeros.",
+          "La guía de la CAA describe una altura máxima de 400 ft (unos 122 m) y vuelo solo de día. Confirma las cifras vigentes en el sitio de la CAA antes de cada viaje.",
+          "El portal enlaza con un mapa de áreas de actividad para comprobar dónde puedes volar. Es solo de referencia: si difiere de un anuncio oficial, prevalece el anuncio. Cuando lo consultamos, sus datos cubrían los anuncios hasta el 24 de julio de 2026.",
+          "El mapa combina tres tipos de zonas: el espacio aéreo que la CAA ha declarado prohibido o restringido, incluidas distancias fijas alrededor de aeropuertos y aeródromos; áreas que los gobiernos de condados y ciudades cierran por interés público y seguridad; y áreas que la autoridad central pide anunciar a los gobiernos locales.",
+          "El mapa no abarca otras leyes. El portal cita como ejemplos la Ley de Parques Nacionales y la Ley de Puertos Comerciales (Commercial Port Act), así que consulta a la autoridad correspondiente si piensas volar en un parque o un puerto. Los organismos públicos, las escuelas y las personas jurídicas necesitan el consentimiento de la autoridad competente antes de volar en una zona restringida.",
+          "El portal recuerda que la Ley de Aeronáutica Civil permite multas de hasta 1.500.000 NT$ y advertía de muchas infracciones cerca de los embalses de Zengwen, Hushan y Baoshan. También publica avisos temporales de prohibición de vuelo por eventos, así que vuelve a consultarlo poco antes de volar."
+        ],
+        "topics": [
+          {
+            "title": "Registro, certificados y límites",
+            "from": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "title": "Dónde volar: el mapa de áreas de actividad",
+            "from": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "title": "Sanciones y avisos temporales",
+            "from": [
+              6
+            ]
+          }
         ],
         "checklist": [
           "Abre el portal de drones de la CAA y confirma las normas de registro para el peso y el uso de tu dron.",
-          "Si tienes un certificado de piloto de otro país, comprueba si la CAA lo reconoce.",
-          "Planifica solo vuelos diurnos y mantén el dron por debajo de 400 ft (unos 122 m).",
-          "Lee los últimos avisos de la CAA sobre zonas restringidas antes de volar."
+          "Si tienes un certificado de piloto de otro país, pregunta si la CAA lo convalida y cómo antes de viajar.",
+          "Consulta el mapa de áreas de actividad para tu lugar de vuelo y revisa los últimos avisos del portal sobre zonas prohibidas por eventos.",
+          "Planifica solo vuelos diurnos y mantén el dron por debajo de 400 ft (unos 122 m)."
         ],
         "links": {
           "official": "CAA (Administración de Aeronáutica Civil)",
@@ -1130,22 +1225,51 @@
         "name": "Singapur",
         "capital": "Singapur",
         "authority": "Autoridad de Aviación Civil de Singapur (CAAS)",
+        "summaryTitle": "Normas de drones en Singapur, en breve",
         "summary": [
-          "En Singapur, las aeronaves no tripuladas las regula la Autoridad de Aviación Civil de Singapur (CAAS). Un dron de más de 250 g debe registrarse y llevar una etiqueta de registro, que cuesta 25 S$. Los drones más ligeros no están sujetos al registro, pero las normas del espacio aéreo se les aplican igualmente.",
-          "Los requisitos de formación aumentan con el peso y la finalidad. Según la CAAS, hace falta un Certificado de Formación Básica (Basic Training Certificate) para drones de más de 1,5 kg y una licencia de piloto (Pilot Licence) para drones de más de 7 kg o para uso empresarial. Volar por encima de 200 ft AMSL, cerca de aeropuertos o en zonas restringidas requiere un permiso Class 2 de la CAAS.",
-          "Singapur tiene un espacio aéreo pequeño y muy transitado, con muchas zonas de exclusión aérea, así que consulta las páginas de la CAAS sobre zonas prohibidas y zonas de vuelo antes de planificar cualquier vuelo."
+          "En Singapur, las aeronaves no tripuladas las regula la Autoridad de Aviación Civil de Singapur (CAAS). Las normas dependen de tres cosas: el peso del dron, la finalidad del vuelo (recreativa, educativa o profesional) y dónde vuelas. El registro empieza en 250 g, y la formación y los permisos aumentan con el peso y la finalidad.",
+          "Singapur también ofrece dos Áreas de vuelo para aeronaves no tripuladas (Unmanned Aircraft Flying Areas) que cualquiera puede usar sin coste. El país es pequeño y su espacio aéreo está muy concurrido, así que comprueba las zonas de exclusión aérea en cada vuelo."
         ],
         "highlights": [
-          "Registra en la CAAS todo dron de más de 250 g y coloca la etiqueta de registro (25 S$).",
-          "Un dron de más de 1,5 kg necesita un Certificado de Formación Básica. Por encima de 7 kg, o para uso empresarial, hace falta una licencia de piloto.",
-          "Se requiere un permiso Class 2 de la CAAS para volar por encima de 200 ft AMSL, cerca de aeropuertos y en zonas restringidas.",
-          "Usa las páginas de la CAAS sobre zonas prohibidas y zonas de vuelo de aeronaves no tripuladas para comprobar tu ubicación antes de cada vuelo."
+          "Registra todo dron de más de 250 g: compra una etiqueta de registro (25 S$) y completa el registro en el UA Portal de la CAAS. La edad mínima para registrar es de 16 años; para menores de 16, lo registra un progenitor o tutor legal.",
+          "Los visitantes sin Singpass pueden iniciar sesión con un UAPass. La CAAS lo presenta como la vía para turistas y extranjeros, indica que tarda unos cinco días hábiles y aconseja crearlo antes de llegar. Las etiquetas se compran en línea (envío solo dentro de Singapur, hasta cinco días hábiles) o en oficinas de SingPost designadas, y se fijan al cuerpo principal del dron.",
+          "Operar un dron de más de 250 g sin registrar es una infracción con multa de hasta 10.000 S$ y/o hasta seis meses de cárcel. Al aire libre, un dron de más de 250 g necesita además identificación remota por difusión (Broadcast Remote Identification).",
+          "El vuelo recreativo al aire libre exige un Certificado de formación básica (Basic Training Certificate) o una licencia de piloto para un dron de más de 1,5 kg y hasta 7 kg, y una licencia de piloto por encima de 7 kg. Los vuelos profesionales al aire libre exigen licencia de piloto sea cual sea el peso, más un permiso de operador (Operator Permit) y un permiso de actividad Clase 1.",
+          "Un dron recreativo de 25 kg o menos necesita un permiso de actividad Clase 2 para volar por encima de 200 ft AMSL (unos 60 m), a menos de 5 km de un aeródromo o base aérea militar, o en una zona restringida o peligrosa. La CAAS indica una tasa de 110 S$ y un plazo medio de tramitación de 5 días hábiles, y las solicitudes se hacen en eSOMS con Singpass o CorpPass. La página no describe una vía aparte para visitantes, así que consulta antes a la CAAS.",
+          "Hacen falta un permiso de actividad Clase 1 y un permiso de operador para los vuelos fuera de la línea de visión, los eventos con más de 50 asistentes y los drones recreativos de más de 25 kg.",
+          "Trata como zona de exclusión aérea todo lo que esté a menos de 5 km de un aeródromo y todas las zonas peligrosas, prohibidas, restringidas y protegidas. Volar en una zona protegida requiere un permiso de la Policía de Singapur, y la CAAS puede establecer áreas restringidas temporales durante eventos como el desfile del Día Nacional. Consulta OneMap antes de volar y ten en cuenta que los parques nacionales, las reservas naturales y la propiedad privada pueden tener normas propias.",
+          "Las dos áreas de vuelo, en el embalse de Pandan (16 hectáreas) y en Dover Road (0,6 hectáreas), abren todos los días de 7:00 a 19:00 sin coste. En Pandan te quedas dentro de la zona señalizada con banderas, y en Dover Road mantienes el dron a la vista y lejos de los árboles."
+        ],
+        "topics": [
+          {
+            "title": "Registro e identificación remota",
+            "from": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "title": "Formación y permisos",
+            "from": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "title": "Dónde volar",
+            "from": [
+              6,
+              7
+            ]
+          }
         ],
         "checklist": [
-          "Comprueba el peso de tu dron y regístralo en la CAAS si supera los 250 g.",
-          "Confirma si el peso de tu dron o tu finalidad exigen un Certificado de Formación Básica o una licencia de piloto.",
-          "Consulta las zonas prohibidas y las zonas de vuelo de la CAAS para el lugar que planeas.",
-          "Solicita un permiso Class 2 si piensas volar por encima de 200 ft AMSL, cerca de un aeropuerto o en una zona restringida."
+          "Comprueba el peso de tu dron y, si supera 250 g, regístralo en la CAAS y compra la etiqueta.",
+          "Si no tienes Singpass, crea un UAPass antes de llegar.",
+          "Averigua si tu vuelo es recreativo o profesional y si el peso o la finalidad exigen formación o un permiso.",
+          "Consulta en OneMap las zonas de exclusión aérea, las áreas restringidas temporales y las dos áreas de vuelo de tu ubicación."
         ],
         "links": {
           "official": "CAAS (Autoridad de Aviación Civil de Singapur)",
@@ -1159,22 +1283,25 @@
         "name": "Filipinas",
         "capital": "Manila",
         "authority": "Autoridad de Aviación Civil de Filipinas (CAAP)",
+        "summaryTitle": "Dos preguntas deciden las normas de Filipinas",
         "summary": [
-          "En Filipinas, las aeronaves pilotadas a distancia las regula la Autoridad de Aviación Civil de Filipinas (CAAP). Un dron de uso comercial debe registrarse en la CAAP sea cual sea su peso, mientras que uno de uso no comercial solo necesita registro a partir de 7 kg.",
-          "Para las operaciones comerciales y los drones de 7 kg o más se exige un certificado de piloto remoto (Controller Certificate), con una edad mínima de 18 años. Los vuelos fuera de los límites habituales necesitan un Special Flight Permit: por encima de 400 ft AGL, de noche, a menos de 10 km de un aeropuerto y sobre zonas pobladas.",
-          "Consulta las páginas de la CAAP sobre la normativa RPAS, el registro y los tipos de operaciones para conocer el procedimiento vigente antes de planificar un vuelo."
+          "En Filipinas, las aeronaves pilotadas a distancia las regula la Autoridad de Aviación Civil de Filipinas (CAAP). Dos preguntas resuelven casi todo lo que necesitas: ¿es un vuelo comercial? y ¿pesa el dron 7 kg o más?",
+          "Comercial significa cualquier uso con fines de lucro. Un dron comercial debe registrarse sea cual sea su peso, y el operador necesita un certificado de controlador (controller certificate) y un certificado de operador de RPAS. El vuelo deportivo o recreativo no necesita ninguno de ellos hasta que el dron llega a 7 kg."
         ],
         "highlights": [
-          "Registra en la CAAP todo dron de uso comercial, sea cual sea su peso. Un dron no comercial necesita registro a partir de 7 kg.",
-          "Los operadores comerciales y los de drones de 7 kg o más necesitan un certificado de piloto remoto (Controller Certificate) y deben tener al menos 18 años.",
-          "El límite de altura habitual es 400 ft AGL. Volar por encima requiere un Special Flight Permit.",
-          "También hace falta un Special Flight Permit para vuelos nocturnos, a menos de 10 km de un aeropuerto y sobre zonas pobladas."
+          "Una operación comercial, es decir, el uso de un dron con fines de lucro, necesita el registro del dron (de cualquier peso), un certificado de piloto remoto (controlador) y un certificado de operador de RPAS. Las páginas de la CAAP enumeran el certificado de operador pero no explican cómo obtenerlo.",
+          "Un vuelo no comercial deportivo o recreativo no necesita registro ni certificado salvo que el dron pese 7 kg o más. A partir de 7 kg, el dron debe registrarse, incluidos los construidos a medida, y el operador necesita un certificado de controlador.",
+          "El registro es un trámite en papel con inspección. Solicitas por carta una marca de registro (indicando modelo y número de serie), esperas la aprobación, pagas la tasa (la página indica 1.500 Php más 12 % de IVA) y presentas documentos como la prueba de propiedad y una póliza de seguro. Después, una inspección comprueba el número de serie y la marca antes de emitir el certificado de registro.",
+          "Para obtener el certificado de controlador debes tener al menos 18 años, haber completado el curso del fabricante para el tipo de dron, tener al menos 5 horas de experiencia fuera del espacio aéreo controlado, aprobar el examen de RPAS y superar un vuelo de demostración. El certificado es válido por cinco años.",
+          "El Permiso de vuelo especial (Special Flight Permit) se aplica por igual a los vuelos comerciales y no comerciales, y es necesario para volar de noche, fuera de la línea de visión, a menos de 10 km de un aeropuerto, sobre zonas pobladas o por encima de 400 ft AGL.",
+          "Las páginas de la CAAP no dicen nada sobre visitantes ni pilotos extranjeros y no indican importes de sanciones: remiten a la Parte 1 de la normativa de aviación civil filipina (PCAR) para las sanciones y a la Parte 11 para las limitaciones operativas. Si tu viaje depende de volar un dron, consulta a la CAAP con antelación."
         ],
         "checklist": [
-          "Decide si tu vuelo es comercial y compara el peso del dron con el umbral de 7 kg.",
-          "Regístrate en la CAAP si las normas lo exigen y confirma qué certificado de piloto necesitas.",
-          "Solicita un Special Flight Permit si piensas volar por encima de 400 ft AGL, de noche, cerca de un aeropuerto o sobre zonas pobladas.",
-          "Lee las páginas de la CAAP sobre tipos de operaciones antes de volar."
+          "Decide si el vuelo es comercial y compara el peso de tu dron con el umbral de 7 kg.",
+          "Si hace falta registro, empieza pronto: incluye revisión de documentos y una inspección en persona.",
+          "Comprueba los requisitos del certificado de controlador, incluidos el curso del fabricante y las 5 horas de experiencia.",
+          "Solicita un Permiso de vuelo especial si piensas volar de noche, fuera de la vista, cerca de un aeropuerto, sobre zonas pobladas o por encima de 400 ft AGL.",
+          "Si eres visitante, consulta a la CAAP con antelación si puedes volar y cómo, porque sus páginas no fijan normas para visitantes."
         ],
         "links": {
           "official": "Normativa RPAS de la CAAP",
@@ -1188,22 +1315,57 @@
         "name": "Hong Kong",
         "capital": "Hong Kong",
         "authority": "Departamento de Aviación Civil (CAD)",
+        "summaryTitle": "Normas de drones en Hong Kong, en breve",
         "summary": [
-          "En Hong Kong, las pequeñas aeronaves no tripuladas las regula el Departamento de Aviación Civil (CAD). Un dron de más de 250 g debe registrarse mediante el sistema en línea eSUA del CAD.",
-          "La edad mínima para volar es de 14 años, y las operaciones clasificadas como avanzadas requieren una calificación avanzada. La altura máxima es de 300 ft (unos 90 m) sobre el suelo.",
-          "El sitio eSUA también ofrece un mapa de drones para comprobar dónde se puede volar. Consulta la página de requisitos reglamentarios del CAD para conocer las normas vigentes antes de planificar un vuelo."
+          "En Hong Kong, las pequeñas aeronaves no tripuladas las regula el Departamento de Aviación Civil (CAD) mediante la Small Unmanned Aircraft Order. El CAD clasifica los drones por peso: hasta 250 g, de 250 g a 7 kg y clases más pesadas que siempre requieren permiso. La mayoría de las normas prácticas para un visitante salen de esta división por peso.",
+          "Un dron de 250 g o menos que vuela en las condiciones estándar no necesita registro. Un dron de más de 250 g debe registrarse en el sistema en línea eSUA del CAD y llevar una etiqueta del CAD, y el piloto remoto debe tener al menos 14 años.",
+          "Solo se puede volar de día, a la vista y con buen tiempo, y hay zonas de vuelo restringido en lugares como el puerto de Victoria y el aeropuerto. El mapa de drones de eSUA muestra las zonas: consúltalo antes de cada vuelo y revisa la página de requisitos reglamentarios del CAD para conocer las normas vigentes."
         ],
         "highlights": [
-          "Registra todo dron de más de 250 g en el sistema eSUA del CAD antes de volar.",
-          "Los pilotos deben tener al menos 14 años.",
-          "Las operaciones clasificadas como avanzadas requieren una calificación avanzada.",
-          "Mantén el dron por debajo de 300 ft (unos 90 m) sobre el suelo y usa el mapa de drones de eSUA para comprobar tu ubicación."
+          "En las condiciones estándar, un dron de hasta 250 g no necesita registro. Uno de más de 250 g y hasta 7 kg se registra en eSUA: el responsable debe tener al menos 18 años, el piloto remoto al menos 14, y el dron lleva la etiqueta de registro del CAD.",
+          "Las operaciones avanzadas necesitan el permiso del CAD antes del vuelo, además de formación avanzada, la superación de la evaluación de una organización aprobada y una habilitación avanzada. Incluyen drones de hasta 7 kg que superan las condiciones estándar, drones de más de 7 kg, el transporte de mercancías peligrosas, el vuelo en una zona de vuelo restringido y los vuelos transfronterizos.",
+          "Para las operaciones avanzadas, el CAD indica un seguro de responsabilidad civil frente a terceros de al menos 10 millones de HK$ para drones de hasta 25 kg. El mínimo es mayor para drones más pesados (15 millones de HK$ por encima de 25 kg y 20 millones por encima de 75 kg).",
+          "Los visitantes que no residen en Hong Kong registran su cuenta de eSUA con sus documentos de viaje. El CAD indica que los registros presentados por no residentes suelen ser válidos durante seis meses y aconseja solicitarlos cuando los planes de la visita sean concretos.",
+          "La etiqueta no se puede imprimir en casa. Se recoge en persona en la sede del CAD, la recoge un representante autorizado con una carta firmada, o se envía por correo ordinario local a una dirección de Hong Kong. El CAD no envía etiquetas al extranjero ni por mensajería, y una dirección de hotel necesita un justificante de reserva.",
+          "La altura máxima es de 300 ft (unos 90 m) sobre el suelo para drones de más de 250 g y de 100 ft (unos 30 m) para la clase estándar de 250 g. Vuela solo de día, mantén el dron a la vista y no vueles mientras esté en vigor una alerta por lluvia intensa, una alerta por ciclón tropical o una señal de monzón fuerte.",
+          "Solo se puede entrar en una zona de vuelo restringido si el vuelo transcurre por completo dentro de un recinto cerrado. Entre los ejemplos del CAD están el puerto de Victoria, el Aeropuerto Internacional de Hong Kong y la zona cercana al helipuerto de Cheung Chau, y pide comprobar el mapa de drones de eSUA antes de cada vuelo.",
+          "No sobrevueles a personas que no participen en el vuelo y evita la zona de prohibición cercana a Penny's Bay (el CAD cita Hong Kong Disneyland como ejemplo). Los vuelos deben quedarse dentro de Hong Kong salvo permiso del CAD, que también recuerda respetar las ordenanzas de privacidad y de telecomunicaciones."
+        ],
+        "topics": [
+          {
+            "title": "Clases por peso y qué exige cada una",
+            "from": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "title": "Si viajas desde el extranjero",
+            "from": [
+              3,
+              4
+            ]
+          },
+          {
+            "title": "Altura, luz diurna y tiempo",
+            "from": [
+              5
+            ]
+          },
+          {
+            "title": "Zonas restringidas y otras obligaciones",
+            "from": [
+              6,
+              7
+            ]
+          }
         ],
         "checklist": [
-          "Comprueba el peso de tu dron y regístralo en eSUA si supera los 250 g.",
-          "Asegúrate de que el piloto tenga al menos 14 años.",
-          "Comprueba si tu operación prevista cuenta como avanzada y requiere una calificación avanzada.",
-          "Consulta el mapa de drones de eSUA para tu ubicación antes de cada vuelo."
+          "Pesa tu dron y comprueba a qué clase pertenece: hasta 250 g, de 250 g a 7 kg o más pesado.",
+          "Si viajas, crea la cuenta de eSUA con tus documentos de viaje y decide cómo recogerás la etiqueta antes de salir.",
+          "Consulta el mapa de drones de eSUA y las alertas meteorológicas el día del vuelo.",
+          "Vuela de día, a la vista y por debajo del límite de altura de la clase de tu dron."
         ],
         "links": {
           "official": "Requisitos reglamentarios del CAD",
@@ -1307,6 +1469,7 @@
   },
   "Contact": {
     "title": "Contacta con FlyDroneMap",
+    "description": "Escriba al operador de FlyDroneMap para avisar de un error, proponer una función, señalar una norma antigua o consultar sobre publicidad. Respondemos en unos días.",
     "sections": [
       {
         "heading": "Escríbenos por correo",
