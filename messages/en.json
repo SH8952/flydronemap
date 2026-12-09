@@ -388,7 +388,25 @@
   "Faq": {
     "title": "Frequently Asked Questions",
     "subtitle": "Answers to common questions about using FlyDroneMap.",
-    "metaDescription": "Answers to common questions about FlyDroneMap: whether it replaces FAA authorization, where the weather and Kp data come from, use outside the U.S., accounts and cost."
+    "metaDescription": "Answers to common questions about FlyDroneMap: whether it replaces FAA authorization, where the weather and Kp data come from, use outside the U.S., accounts and cost.",
+    "extra": [
+      {
+        "question": "Should I look at gusts or at average wind speed?",
+        "answer": "Look at gusts. Even when the average is low, a sudden gust affects the stability of an aircraft more. In the wind resistance guides, FlyDroneMap marks caution from 50% and not recommended from 70% of the maximum wind resistance stated by the manufacturer. Those levels are the site's own."
+      },
+      {
+        "question": "What does the last checked date on a country page mean?",
+        "answer": "It is the date on which the operator last checked that country's official sources. Rules change, so before a flight please check the official authority links on the page again for the latest wording."
+      },
+      {
+        "question": "What if the weather shown differs from what I see on site?",
+        "answer": "Forecast data comes in wide grid cells and wind speed refers to 10 m above ground, so it can differ from conditions among terrain or buildings, or from the wind at 80–120 m. Check the wind yourself before takeoff, and postpone if in doubt."
+      },
+      {
+        "question": "How do I report a mistake or outdated information?",
+        "answer": "Email the address on the Contact page with the URL of the page and a link to the official document that supports your point. We will check the official source again, correct the text and update the checked date."
+      }
+    ]
   },
   "Frame": {
     "title": "EXIF Frame Generator",
@@ -556,7 +574,7 @@
   "Terms": {
     "title": "Terms of Service",
     "description": "Ground rules for FlyDroneMap: a planning reference, not flight authorization. Third-party data can be late or wrong, and each flight is your responsibility.",
-    "updated": "Last updated: August 26, 2026",
+    "updated": "Last updated: December 9, 2026",
     "sections": [
       {
         "heading": "Acceptance of Terms",
@@ -598,6 +616,24 @@
         "heading": "Changes to These Terms",
         "body": [
           "We may update these Terms from time to time. Continued use of the Service after changes are posted constitutes acceptance of the revised Terms."
+        ]
+      },
+      {
+        "heading": "External Links and Third-Party Services",
+        "body": [
+          "The Service contains links to outside sites such as the FAA, national aviation authorities and manufacturers. We do not control their content, policies or availability, and a link is a pointer to help you understand a topic, not an endorsement of what is on the other side. When you use an outside site, its own terms and privacy policy apply."
+        ]
+      },
+      {
+        "heading": "Your Responsibilities",
+        "body": [
+          "Before every flight you are responsible for checking local rules, airspace, the weather at the site and the condition of the aircraft and battery. The thresholds shown by the Service, such as the good, caution and not recommended bands for each model, are reference levels set by FlyDroneMap and are not official standards of a manufacturer or an aviation authority. Please also avoid automated requests that put excessive load on the Service or its data providers."
+        ]
+      },
+      {
+        "heading": "Copyright and Credits",
+        "body": [
+          "Guide articles, calculators and the layout of the pages belong to the operator. Photographs used in articles follow the terms of the photographer and source shown with each image, such as Unsplash. Links and short quotations with a clear credit are welcome; if you need to copy a whole page or reuse material commercially, please write to us first."
         ]
       },
       {
@@ -746,7 +782,7 @@
   "Disclosure": {
     "title": "Affiliate Disclosure",
     "description": "Which affiliate programs FlyDroneMap joins, when a link purchase can earn a commission, and why that never affects the weather, Kp or airspace data.",
-    "updated": "Last updated: August 26, 2026",
+    "updated": "Last updated: December 9, 2026",
     "sections": [
       {
         "heading": "Our Participation in Affiliate Programs",
@@ -764,6 +800,24 @@
         "heading": "Our Editorial Independence",
         "body": [
           "Affiliate relationships never influence the weather, Kp index, or airspace data shown on this Service, which is sourced directly from independent third-party providers."
+        ]
+      },
+      {
+        "heading": "Things to Know When You Use a Link",
+        "body": [
+          "Clicking a product link takes you to an outside retailer such as Amazon or Coupang. Price, stock, shipping and returns are set by the retailer, and FlyDroneMap neither manages nor guarantees them. Before buying equipment, check the official specifications of the aircraft or accessory and the rules of the country where you plan to fly. Whether a particular item is allowed there can be checked at the official sources listed on each country's regulations page."
+        ]
+      },
+      {
+        "heading": "Ads and Affiliate Links Are Different",
+        "body": [
+          "Besides affiliate links, the site may show advertising. An affiliate link leads to a purchase and may earn a commission; an ad is separate content shown by an advertising service. Cookies and choices related to advertising are explained in the Privacy Policy. Either way, neither influences the weather, Kp index and airspace data or the regulatory guidance."
+        ]
+      },
+      {
+        "heading": "Keeping This Disclosure Current",
+        "body": [
+          "If the programs we take part in change, we will edit this page and update the date shown above."
         ]
       },
       {

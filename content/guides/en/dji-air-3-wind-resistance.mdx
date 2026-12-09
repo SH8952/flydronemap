@@ -3,7 +3,7 @@ title: "DJI Air 3 Wind Resistance: Official Limit and Real Conditions"
 metaTitle: "DJI Air 3 Wind Resistance: Limit vs. Reality"
 description: "DJI lists the Air 3 at 12 m/s (43.2 km/h) maximum wind resistance. See the spec table, FlyDroneMap's caution thresholds and how to judge real wind and gusts."
 publishedAt: "2026-10-17"
-updatedAt: "2026-11-24"
+updatedAt: "2026-12-08"
 tags: ["wind", "dji", "air-3", "gusts", "preflight"]
 category: "weather-safety"
 image: "/guides/images/dji-air-3-wind-resistance.webp"
@@ -54,9 +54,11 @@ FlyDroneMap compares the forecast gust with the official maximum. Good means the
 
 The dashboard also rates gusts on their own: low risk under 20 km/h, moderate from 20 to under 35 km/h, and high at 35 km/h and above. Both views are references, so use whichever shows the higher risk.
 
-## Why the limit is not your working limit
+## Working out the headwind return
 
-The manufacturer figure is a maximum under the manufacturer's conditions. Gusts add sudden pushes on top of the average wind, and the wind at 80–120 m is usually stronger than the 10 m forecast height, as explained in the guide on [wind shear by altitude](/en/guides/wind-shear-by-altitude-and-drone-flight). In practice, a light aircraft like the Air 3 drifts more and uses more battery when it flies into the wind, and you also need enough reserve to come back against a headwind. A tailwind outbound can hide how hard the return will be.
+The 12 m/s rating tells you what the airframe can survive; what you plan with is how fast it can still move home against the wind. Subtract a headwind from the Air 3's 21 m/s top speed (a still-air figure) and you get a ceiling on ground speed: 15 m/s at 6.0 m/s, where FlyDroneMap's caution begins; 12.6 m/s at 8.4 m/s, where not recommended begins; and 9 m/s at the official 12 m/s.
+
+The more telling number is the speed at which DJI measured the 46-minute flight time: a constant 28.8 km/h, or 8 m/s. An aircraft cruising at that speed into a 6 m/s headwind makes good only about 2 m/s, so a one-kilometre return takes more than eight minutes instead of two, and into 8.4 m/s it barely advances at all. Flying faster fixes that but burns more battery. This is plain arithmetic on published figures; real results shift with altitude and gusts.
 
 ## Things that trip people up
 
@@ -65,26 +67,27 @@ The manufacturer figure is a maximum under the manufacturer's conditions. Gusts 
 - Judging only by ground conditions when the aircraft will fly at 100 m.
 - Using the 46-minute flight time as a plan for windy days.
 
-## Launch-site routine
+## Plan the flight from the return leg backwards
 
-- Open the [FlyDroneMap dashboard](/en) and read the gusts, not only the average wind, for your location and hour.
-- Compare them with 21.6 and 30.2 km/h for this model, and read the [wind and gust checklist](/en/guides/wind-gust-checklist-before-drone-flight).
-- Check the wind at altitude and plan the return leg into the wind.
-- Compare other aircraft in [wind resistance by model](/en/guides/drone-wind-resistance-by-model) if you fly more than one.
+- Open the [FlyDroneMap dashboard](/en) and note the peak gust and wind direction for your hour.
+- If the way home is into the wind, subtract that wind from 21 m/s and from 8 m/s and write both numbers down. If the second one is below 2 m/s, do not go far in that direction.
+- Where you can, head out into the wind and come back with it behind you, because you have the most battery at the start and the least at the end.
+- Once gusts pass 21.6 km/h, start the [wind and gust checklist](/en/guides/wind-gust-checklist-before-drone-flight) again from the top.
+- See how other aircraft compare in [wind resistance by model](/en/guides/drone-wind-resistance-by-model).
 
 ## FAQ
 
-**What is the wind limit of the DJI Air 3?**
+### What is the wind limit of the DJI Air 3?
 
-DJI lists a maximum wind speed resistance of 12 m/s, or 43.2 km/h. The manual also advises against operating in wind speeds exceeding 12 m/s.
+DJI lists 12 m/s (43.2 km/h), and the manual also advises against operating in wind above 12 m/s.
 
-**Can I fly the Air 3 in 30 km/h wind?**
+### Can I fly the Air 3 in 30 km/h wind?
 
-30 km/h is about 8.3 m/s, roughly 69% of the official maximum. By FlyDroneMap's criteria that is caution, just below the not recommended range, and gusts above the average would push it higher.
+30 km/h is about 8.3 m/s, roughly 69% of the official maximum. It is almost exactly the cruising speed at which DJI measured the 46-minute flight time (8 m/s), so into a headwind of that strength the aircraft would barely move over the ground at that speed. Keep to short flights with the wind behind you on the way home.
 
-**Why is caution shown before the official limit?**
+### Why does the 8 m/s cruising speed matter?
 
-Because 12 m/s is a ceiling set under the maker's conditions. Gusts, stronger air at altitude and a return flight into the wind all eat into it, so the dashboard begins to warn at half of the figure. The 50% and 70% steps are FlyDroneMap's own margin.
+DJI states that the 46-minute figure was measured at a constant 28.8 km/h (8 m/s). Once a headwind approaches that value, the flight time on the spec sheet cannot be used for planning.
 
 ## Sources and further reading
 

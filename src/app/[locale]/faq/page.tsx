@@ -45,7 +45,10 @@ export default async function FaqPage({
   setRequestLocale(locale);
   const t = await getTranslations("Faq");
   const home = await getTranslations("Home");
-  const faqs: FaqItem[] = home.raw("faq");
+  const faqs: FaqItem[] = [
+    ...(home.raw("faq") as FaqItem[]),
+    ...(t.raw("extra") as FaqItem[]),
+  ];
 
   const faqJsonLd = {
     "@context": "https://schema.org",

@@ -253,7 +253,7 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
       { key: "official", url: "https://www.casa.gov.au/drones" },
       {
         key: "registration",
-        url: "https://www.casa.gov.au/knowyourdrone/registration",
+        url: "https://www.casa.gov.au/drones/drone-registration",
       },
     ],
   },
@@ -467,7 +467,7 @@ export const REGULATION_SOURCES: Record<
     { name: "CASA — Drone safety rules", url: "https://www.casa.gov.au/drones/drone-rules/drone-safety-rules" },
     { name: "CASA — Drone weight categories and requirements", url: "https://www.casa.gov.au/drones/operator-accreditation-certificate/drone-weight-categories-and-requirements" },
     { name: "CASA — Flying near airports", url: "https://www.casa.gov.au/drones/drone-rules/flying-near-airports" },
-    { name: "CASA — Registration", url: "https://www.casa.gov.au/knowyourdrone/registration" },
+    { name: "CASA — Registration", url: "https://www.casa.gov.au/drones/drone-registration" },
   ],
   th: [
     { name: "Thailand Government — Flying a Drone in Thailand: Updated Guide for Tourists (from 6 Feb 2026)", url: "https://thailand.go.th/issue-focus-detail/flying-a-drone-in-thailand--updated-guide-for-tourists-from-6-feb-2026" },

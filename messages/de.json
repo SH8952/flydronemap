@@ -388,7 +388,25 @@
   "Faq": {
     "title": "Häufig gestellte Fragen",
     "subtitle": "Antworten auf häufige Fragen zur Nutzung von FlyDroneMap.",
-    "metaDescription": "Antworten zu FlyDroneMap: ob es die FAA-Freigabe ersetzt, woher Wetter- und Kp-Daten stammen, Nutzung außerhalb der USA, Konto und Kosten."
+    "metaDescription": "Antworten zu FlyDroneMap: ob es die FAA-Freigabe ersetzt, woher Wetter- und Kp-Daten stammen, Nutzung außerhalb der USA, Konto und Kosten.",
+    "extra": [
+      {
+        "question": "Soll ich auf Böen oder auf die mittlere Windgeschwindigkeit achten?",
+        "answer": "Achten Sie auf Böen. Auch bei niedrigem Mittelwert wirkt sich eine plötzliche Böe stärker auf die Stabilität des Geräts aus. In den Ratgebern zur Windresistenz markiert FlyDroneMap ab 50 % der vom Hersteller genannten maximalen Windresistenz Vorsicht und ab 70 % nicht empfohlen. Diese Stufen stammen von der Seite selbst."
+      },
+      {
+        "question": "Was bedeutet das Datum der letzten Prüfung auf einer Länderseite?",
+        "answer": "Es ist das Datum, an dem der Betreiber die offiziellen Quellen des Landes zuletzt geprüft hat. Vorschriften ändern sich; prüfen Sie daher vor einem Flug die Links zu den offiziellen Behörden auf der Seite erneut auf den aktuellen Wortlaut."
+      },
+      {
+        "question": "Was, wenn das angezeigte Wetter von dem vor Ort abweicht?",
+        "answer": "Vorhersagedaten liegen in groben Gitterzellen vor, und die Windgeschwindigkeit bezieht sich auf 10 m über Grund; sie kann daher von den Bedingungen zwischen Gelände oder Gebäuden oder vom Wind in 80–120 m Höhe abweichen. Prüfen Sie den Wind vor dem Start selbst und verschieben Sie den Flug im Zweifel."
+      },
+      {
+        "question": "Wie melde ich einen Fehler oder veraltete Angaben?",
+        "answer": "Schreiben Sie an die E-Mail-Adresse auf der Kontaktseite und nennen Sie die URL der Seite sowie einen Link zum offiziellen Dokument, das Ihre Angabe stützt. Wir prüfen die offizielle Quelle erneut, korrigieren den Text und aktualisieren das Prüfdatum."
+      }
+    ]
   },
   "Frame": {
     "title": "EXIF-Rahmengenerator",
@@ -556,7 +574,7 @@
   "Terms": {
     "title": "Nutzungsbedingungen",
     "description": "Nutzungsregeln für FlyDroneMap: eine Planungshilfe, keine Flugfreigabe. Daten Dritter können falsch oder verspätet sein, und jeder Flug liegt in Ihrer Verantwortung.",
-    "updated": "Zuletzt aktualisiert: 26. August 2026",
+    "updated": "Zuletzt aktualisiert: 9. Dezember 2026",
     "sections": [
       {
         "heading": "Annahme der Bedingungen",
@@ -598,6 +616,24 @@
         "heading": "Änderungen dieser Bedingungen",
         "body": [
           "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Die fortgesetzte Nutzung des Dienstes nach Veröffentlichung von Änderungen gilt als Zustimmung zu den überarbeiteten Bedingungen."
+        ]
+      },
+      {
+        "heading": "Externe Links und Dienste Dritter",
+        "body": [
+          "Der Dienst enthält Links zu externen Seiten wie der FAA, nationalen Luftfahrtbehörden und Herstellern. Wir kontrollieren weder deren Inhalte noch Richtlinien oder Verfügbarkeit, und ein Link ist ein Verweis zum besseren Verständnis eines Themas, keine Empfehlung dessen, was auf der anderen Seite steht. Bei der Nutzung externer Seiten gelten deren eigene Bedingungen und Datenschutzerklärung."
+        ]
+      },
+      {
+        "heading": "Ihre Verantwortung",
+        "body": [
+          "Vor jedem Flug sind Sie selbst dafür verantwortlich, die örtlichen Vorschriften, den Luftraum, das Wetter vor Ort sowie den Zustand von Fluggerät und Akku zu prüfen. Die vom Dienst angezeigten Schwellen, etwa die Bereiche gut, Vorsicht und nicht empfohlen je Modell, sind von FlyDroneMap gesetzte Richtwerte und keine offiziellen Vorgaben eines Herstellers oder einer Luftfahrtbehörde. Bitte vermeiden Sie außerdem automatisierte Anfragen, die den Dienst oder seine Datenanbieter übermäßig belasten."
+        ]
+      },
+      {
+        "heading": "Urheberrecht und Quellenangaben",
+        "body": [
+          "Ratgeberartikel, Rechner und das Seitenlayout gehören dem Betreiber. Für Fotos in den Artikeln gelten die Bedingungen des Fotografen und der Quelle, die beim jeweiligen Bild angegeben sind, etwa Unsplash. Links und kurze Zitate mit klarer Quellenangabe sind willkommen; wenn Sie eine ganze Seite kopieren oder Material kommerziell weiterverwenden möchten, schreiben Sie uns bitte zuvor."
         ]
       },
       {
@@ -746,7 +782,7 @@
   "Disclosure": {
     "title": "Affiliate-Offenlegung",
     "description": "An welchen Affiliate-Programmen FlyDroneMap teilnimmt, wann ein Kauf über einen Link Provision bringen kann und warum das Wetter- und Luftraumdaten nie beeinflusst.",
-    "updated": "Zuletzt aktualisiert: 26. August 2026",
+    "updated": "Zuletzt aktualisiert: 9. Dezember 2026",
     "sections": [
       {
         "heading": "Unsere Teilnahme an Affiliate-Programmen",
@@ -764,6 +800,24 @@
         "heading": "Unsere redaktionelle Unabhängigkeit",
         "body": [
           "Affiliate-Beziehungen haben keinerlei Einfluss auf die in diesem Dienst angezeigten Wetter-, Kp-Index- oder Luftraumdaten, die direkt von unabhängigen Drittanbietern stammen."
+        ]
+      },
+      {
+        "heading": "Was Sie bei der Nutzung eines Links wissen sollten",
+        "body": [
+          "Ein Klick auf einen Produktlink führt zu einem externen Händler wie Amazon oder Coupang. Preis, Lagerbestand, Versand und Rückgabe legt der Händler fest; FlyDroneMap verwaltet oder garantiert sie nicht. Prüfen Sie vor dem Kauf von Ausrüstung die offiziellen Daten des Geräts oder Zubehörs und die Regeln des Landes, in dem Sie fliegen möchten. Ob ein bestimmter Artikel dort erlaubt ist, lässt sich an den offiziellen Quellen auf der jeweiligen Länderseite nachprüfen."
+        ]
+      },
+      {
+        "heading": "Werbung und Affiliate-Links sind verschieden",
+        "body": [
+          "Neben Affiliate-Links kann die Seite Werbung anzeigen. Ein Affiliate-Link führt zu einem Kauf und kann eine Provision einbringen; eine Anzeige ist ein getrennter Inhalt, den ein Werbedienst ausspielt. Cookies und Auswahlmöglichkeiten rund um Werbung erklärt die Datenschutzerklärung. In beiden Fällen bleiben die Wetter-, Kp-Index- und Luftraumdaten sowie die Hinweise zu den Vorschriften unbeeinflusst."
+        ]
+      },
+      {
+        "heading": "Wie wir diesen Hinweis aktuell halten",
+        "body": [
+          "Ändern sich die Programme, an denen wir teilnehmen, passen wir diese Seite an und aktualisieren das oben genannte Datum."
         ]
       },
       {

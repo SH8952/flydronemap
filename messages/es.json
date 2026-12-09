@@ -388,7 +388,25 @@
   "Faq": {
     "title": "Preguntas Frecuentes",
     "subtitle": "Respuestas a las preguntas más comunes sobre el uso de FlyDroneMap.",
-    "metaDescription": "Respuestas sobre FlyDroneMap: si sustituye la autorización de la FAA, de dónde salen los datos de clima y Kp, uso fuera de EE. UU., cuentas y coste."
+    "metaDescription": "Respuestas sobre FlyDroneMap: si sustituye la autorización de la FAA, de dónde salen los datos de clima y Kp, uso fuera de EE. UU., cuentas y coste.",
+    "extra": [
+      {
+        "question": "¿Debo mirar las ráfagas o la velocidad media del viento?",
+        "answer": "Mira las ráfagas. Aunque la media sea baja, una ráfaga repentina afecta más a la estabilidad del aparato. En las guías de resistencia al viento, FlyDroneMap marca precaución desde el 50 % y no recomendado desde el 70 % de la resistencia máxima al viento que indica el fabricante. Esos niveles son propios del sitio."
+      },
+      {
+        "question": "¿Qué significa la fecha de última comprobación de la página de un país?",
+        "answer": "Es la fecha en la que el operador revisó por última vez las fuentes oficiales de ese país. La normativa cambia, así que antes de volar vuelve a consultar los enlaces oficiales de la página para ver el texto más reciente."
+      },
+      {
+        "question": "¿Y si el tiempo mostrado no coincide con lo que veo en el lugar?",
+        "answer": "Los datos de previsión llegan en celdas amplias y la velocidad del viento se refiere a 10 m sobre el suelo, así que puede diferir de lo que ocurre entre el relieve o los edificios, o del viento a 80–120 m. Comprueba el viento tú mismo antes de despegar y aplaza el vuelo si dudas."
+      },
+      {
+        "question": "¿Cómo aviso de un error o de información desactualizada?",
+        "answer": "Escribe al correo de la página de contacto con la URL de la página y un enlace al documento oficial que respalde tu observación. Revisaremos de nuevo la fuente oficial, corregiremos el texto y actualizaremos la fecha de comprobación."
+      }
+    ]
   },
   "Frame": {
     "title": "Generador de Marcos EXIF",
@@ -556,7 +574,7 @@
   "Terms": {
     "title": "Términos de Servicio",
     "description": "Normas de uso de FlyDroneMap: referencia de planificación, no autorización de vuelo. Los datos de terceros pueden ser erróneos y cada vuelo es responsabilidad suya.",
-    "updated": "Última actualización: 26 de agosto de 2026",
+    "updated": "Última actualización: 9 de diciembre de 2026",
     "sections": [
       {
         "heading": "Aceptación de los Términos",
@@ -598,6 +616,24 @@
         "heading": "Cambios en estos Términos",
         "body": [
           "Podemos actualizar estos Términos periódicamente. El uso continuado del Servicio después de que se publiquen los cambios constituye la aceptación de los Términos revisados."
+        ]
+      },
+      {
+        "heading": "Enlaces externos y servicios de terceros",
+        "body": [
+          "El Servicio contiene enlaces a sitios externos como la FAA, autoridades aeronáuticas nacionales y fabricantes. No controlamos su contenido, sus políticas ni su disponibilidad, y un enlace es una referencia para entender un tema, no un respaldo de lo que haya al otro lado. Al usar un sitio externo se aplican sus propios términos y su política de privacidad."
+        ]
+      },
+      {
+        "heading": "Tus responsabilidades",
+        "body": [
+          "Antes de cada vuelo eres responsable de comprobar la normativa local, el espacio aéreo, el tiempo en el lugar y el estado del aparato y de la batería. Los umbrales que muestra el Servicio, como las franjas buena, precaución y no recomendada de cada modelo, son niveles de referencia fijados por FlyDroneMap y no normas oficiales de un fabricante o de una autoridad aeronáutica. Evita también las peticiones automatizadas que sobrecarguen el Servicio o a sus proveedores de datos."
+        ]
+      },
+      {
+        "heading": "Derechos de autor y créditos",
+        "body": [
+          "Los artículos de las guías, las calculadoras y el diseño de las páginas pertenecen al operador. Las fotografías de los artículos siguen las condiciones del fotógrafo y de la fuente indicados junto a cada imagen, como Unsplash. Los enlaces y las citas breves con crédito claro son bienvenidos; si necesitas copiar una página entera o reutilizar el material con fines comerciales, escríbenos antes."
         ]
       },
       {
@@ -746,7 +782,7 @@
   "Disclosure": {
     "title": "Divulgación de Afiliados",
     "description": "En qué programas de afiliación participa FlyDroneMap, cuándo una compra por enlace puede dar comisión y por qué eso no afecta a los datos meteorológicos ni aéreos.",
-    "updated": "Última actualización: 26 de agosto de 2026",
+    "updated": "Última actualización: 9 de diciembre de 2026",
     "sections": [
       {
         "heading": "Nuestra participación en programas de afiliados",
@@ -764,6 +800,24 @@
         "heading": "Nuestra independencia editorial",
         "body": [
           "Las relaciones de afiliados nunca influyen en los datos meteorológicos, de índice Kp o de espacio aéreo mostrados en este Servicio, que provienen directamente de proveedores independientes de terceros."
+        ]
+      },
+      {
+        "heading": "Qué conviene saber al usar un enlace",
+        "body": [
+          "Al pulsar un enlace de producto pasas a una tienda externa, como Amazon o Coupang. El precio, el stock, el envío y las devoluciones los fija el vendedor, y FlyDroneMap ni los gestiona ni los garantiza. Antes de comprar un equipo, consulta las especificaciones oficiales del aparato o accesorio y las normas del país donde piensas volar. Si un artículo concreto está permitido allí, puedes comprobarlo en las fuentes oficiales que figuran en la página de normativa de cada país."
+        ]
+      },
+      {
+        "heading": "Los anuncios y los enlaces de afiliados son distintos",
+        "body": [
+          "Además de los enlaces de afiliados, el sitio puede mostrar publicidad. Un enlace de afiliado lleva a una compra y puede generar comisión; un anuncio es contenido distinto que muestra un servicio publicitario. Las cookies y las opciones relacionadas con la publicidad se explican en la Política de privacidad. En ambos casos, ninguno influye en los datos meteorológicos, del índice Kp y del espacio aéreo ni en la información normativa."
+        ]
+      },
+      {
+        "heading": "Cómo mantenemos esta divulgación al día",
+        "body": [
+          "Si cambian los programas en los que participamos, editaremos esta página y actualizaremos la fecha indicada arriba."
         ]
       },
       {
