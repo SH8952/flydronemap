@@ -1,3 +1,9 @@
+## 2026-12-09 — 일본어 가이드 설명(검색결과 설명문) 8개 보강
+- 배경: 라이브 재점검에서 일본어 가이드 설명이 45~49자로 짧던 8곳(moa-explained, why-rain-is-dangerous-for-drone-flights, visibility-and-safe-drone-flight-standards, understanding-us-airspace-classes, temperature-and-drone-battery-performance, solar-wind-and-drone-communication-interference, camera-settings-for-flying-in-strong-wind, beginner-drone-preflight-checklist).
+- 변경: 각 글의 실제 소제목 범위만 담아 63~77자로 다시 씀. 번역체가 아니라 일본어 설명문으로 자연스럽게 쓰고, 글마다 문장 구조를 다르게 함(질문형·요약형·장면 나열형 등). `description` frontmatter만 수정, 본문·제목·`updatedAt`은 그대로(메타 설명만 바뀌므로 sitemap lastmod는 건드리지 않음).
+- 검증: 변경 MDX 8개 컴파일 오류 0.
+- 롤백: `git revert <이번 커밋>`. 백업: `.backups/backup_20261209_053428_ja-desc-8_事前`.
+
 ## 2026-12-09 — 정밀 점검 후속 보강 6단계: 외부 링크 교체 + DJI 내풍 가이드 차별화 + 일본어 설명 보강 + 얇은 페이지 보강 + 독일어 내부 링크
 - 배경: 정밀 점검(Googlebot·애드센스 봇 기준, 읽기 전용) 보고서(`flydronemap-adsense-googlebot-strict-audit-2026-12-08`)의 남은 주의 사항을 순서대로 처리.
 - 1단계 외부 링크: 호주 CASA 등록 링크 `knowyourdrone/registration` → CASA 사이트 내 메뉴에 실제 있는 `drones/drone-registration`(`country-regulations.ts` 2곳). 생활법령 포털 특별비행승인 링크는 옛 주소가 포털 첫 화면으로만 연결돼, 같은 주제(csm 1814)의 "야간비행·가시권 밖 비행 특별비행승인" 본문 페이지로 교체(`vlos-bvlos-explained` 5개 언어). 나머지(FAA·Unsplash 401/403 등)는 점검 환경의 봇 차단 응답이라 그대로 둠, ENAIRE는 실제 접속 200 확인.
