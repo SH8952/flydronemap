@@ -3,7 +3,7 @@ title: "DJI Air 3S Windresistenz: Offizielles Limit und reale Bedingungen"
 metaTitle: "DJI Air 3S Windresistenz: Limit und Praxis"
 description: "DJI gibt für die Air 3S eine maximale Windresistenz von 12 m/s (43,2 km/h) an. Datentabelle, FlyDroneMap-Schwellen und wie Sie echten Wind und Böen einschätzen."
 publishedAt: "2026-10-17"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 tags: ["wind", "dji", "air-3s", "gusts", "preflight"]
 category: "weather-safety"
 image: "/guides/images/dji-air-3s-wind-resistance.webp"
@@ -13,89 +13,71 @@ imageCreditUrl: "https://unsplash.com/@chwdy?utm_source=FlyDroneMap&utm_medium=r
 
 DJI gibt für die Air 3S eine maximale Windresistenz von 12 m/s an, also 43,2 km/h. Das ist derselbe Wert wie bei der Air 3, doch die Air 3S ist ein anderes Fluggerät mit eigenen technischen Daten und einem eigenen Handbuch. Diese Seite stellt den offiziellen Wert neben die übrigen Daten, zeigt die Schwellen, die FlyDroneMap für dieses Modell anwendet, und nennt, was Sie vor dem Start prüfen sollten.
 
-## Das Wichtigste in Kürze
+## Gleicher Windwert, anderes Gerät
 
-- Die Spezifikationsseite von DJI nennt für die Air 3S eine maximale Windresistenz (Max Wind Speed Resistance) von 12 m/s (43,2 km/h).
-- Das Handbuch der Air 3S rät, bei schwerem Wetter wie starkem Wind nicht zu fliegen, und warnt, dass das Fluggerät bei zu hoher Windgeschwindigkeit womöglich nicht zum Startpunkt zurückkehren kann.
-- Bei FlyDroneMap gelten für dieses Modell Böen unter 21,6 km/h als gut, ab 21,6 km/h als Vorsicht und ab 30,2 km/h als nicht empfohlen. Das sind eigene Schwellen der Seite, kein offizieller Standard.
-- Laut Handbuch verringert Kälte die Windresistenz des Fluggeräts, ein Wert für milde Tage lässt sich also nicht einfach auf frostige Tage übertragen.
+Wer von der Air 3 auf die Air 3S schaut, findet bei der Windresistenz keinen Unterschied: beide 12 m/s. An anderer Stelle gehen die Daten auseinander:
 
-## Offizielle technische Daten
+| Datenpunkt | Air 3S | Air 3 |
+|---|---|---|
+| Max. Windresistenz | 12 m/s (43,2 km/h) | 12 m/s (43,2 km/h) |
+| Startgewicht | 724 g | 720 g |
+| Max. Flugzeit | 45 Minuten | 46 Minuten |
+| Hinderniserkennung | Mit LiDAR nach vorn | Mit Infrarotsensor nach unten statt Front-LiDAR |
 
-Die Werte stammen von der Air-3S-Spezifikationsseite von DJI. Die Hinweise zum Wind stammen aus dem Air 3S User Manual v1.0 (englisch).
+DJI sagt nicht, dass sich dadurch das Windlimit ändert. Weil es aber getrennte Geräte mit getrennten Handbüchern sind, übertragen Sie Berechnungen für die Air 3 nicht unverändert auf die Air 3S. Eine Übersicht mit weiteren Modellen bietet [Windresistenz nach Modell](/de/guides/drone-wind-resistance-by-model).
+
+## Das Datenblatt der Air 3S
+
+Die Werte stammen von der Spezifikationsseite der Air 3S bei DJI, die Hinweise zum Wind aus dem Benutzerhandbuch der Air 3S v1.0 (Englisch).
 
 | Merkmal | Wert |
 |---|---|
-| Maximale Windresistenz | 12 m/s (43,2 km/h) |
+| Max. Windresistenz | 12 m/s (43,2 km/h) |
 | Startgewicht | 724 g |
-| Maximale Horizontalgeschwindigkeit | 21 m/s (75,6 km/h), in der EU 19 m/s (68,4 km/h); in windloser Umgebung auf Meereshöhe |
-| Maximale Flugzeit | 45 Minuten |
-| Maximale Schwebezeit | 41 Minuten, gemessen in windloser Umgebung auf Meereshöhe |
-| Maximale Starthöhe | 6000 m |
+| Max. Horizontalgeschwindigkeit | 21 m/s (75,6 km/h), in der EU-Region 19 m/s (68,4 km/h); bei Windstille auf äquivalenter Meereshöhe |
+| Max. Flugzeit | 45 Minuten |
+| Max. Schwebezeit | 41 Minuten, gemessen bei Windstille auf Meereshöhe |
+| Max. Starthöhe | 6000 m |
 | Betriebstemperatur | -10 bis 40 °C |
 | Satellitennavigation | GPS + Galileo + BeiDou |
-| Hinderniserkennung | Omnidirektionales binokulares Sichtsystem, ergänzt durch nach vorn gerichtetes LiDAR |
+| Hinderniserkennung | Omnidirektionales Binokularsystem, ergänzt durch nach vorn gerichtetes LiDAR |
 
-Die Spezifikationsseite nennt die Testbedingungen für den Wert von 12 m/s nicht. Verstehen Sie ihn daher als Maximum des Herstellers und nicht als Zusage, dass der Flug bei dieser Windgeschwindigkeit stabil bleibt.
+Die Seite nennt die Testbedingungen hinter den 12 m/s nicht. Betrachten Sie den Wert deshalb als Herstellerhöchstwert und nicht als Zusage für stabilen Flug bei dieser Geschwindigkeit.
 
-## Was das Handbuch zum Wind sagt
+## Was das Handbuch zum Wind verlangt
 
-Das Handbuch der Air 3S verlangt, bei schwerem Wetter wie starkem Wind, Schnee, Regen und Nebel nicht zu fliegen, und auch bei schlechtem Wetter allgemein, etwa an Regen- oder Windtagen. Zur automatischen Rückkehr (RTH) warnt es, dass das Fluggerät bei zu hoher Windgeschwindigkeit womöglich nicht zum Startpunkt zurückkehren kann und dass die Akkuschätzung ungenau sein kann, wenn sich die aktuelle Höhe und die Rückkehrhöhe stark unterscheiden, weil der Wind in verschiedenen Höhen anders weht. Außerdem kann bei starkem Wind der Gimbal während der Aufnahme vibrieren, und im ATTI-Modus kann das Fluggerät weder automatisch schweben noch bremsen, sodass der Wind es seitlich versetzen kann. Prüfen Sie vor dem Flug das aktuelle Handbuch für Ihr Gerät.
+Das Handbuch der Air 3S fordert, bei schwerem Wetter wie starkem Wind, Schnee, Regen und Nebel nicht zu fliegen und auch bei schlechtem Wetter wie an Regen- oder Windtagen darauf zu verzichten. Zur Rückkehrfunktion warnt es, das Fluggerät könne bei zu hoher Windgeschwindigkeit womöglich nicht zum Startpunkt zurückfinden, und die Akkuschätzung könne ungenau sein, wenn sich aktuelle Höhe und Rückkehrhöhe stark unterscheiden, weil die Windgeschwindigkeit in verschiedenen Höhen verschieden ist. Außerdem vermerkt es, dass starker Wind den Gimbal während der Aufnahme zum Vibrieren bringen kann und dass das Fluggerät im ATTI-Modus weder automatisch schweben noch bremsen kann, sodass Wind es seitlich versetzen kann. Prüfen Sie vor dem Flug das neueste Handbuch für Ihr Gerät.
 
-## Wie FlyDroneMap dieses Modell bewertet
+## Wie FlyDroneMap bewertet
 
-FlyDroneMap vergleicht die vorhergesagte Böe mit dem offiziellen Maximum. Gut bedeutet, dass der aktuelle Wind oder die Böe unter 50 % des Maximums liegt, Vorsicht gilt ab 50 % und nicht empfohlen ab 70 %. Für die Air 3S ergibt das:
+Das Dashboard setzt die vorhergesagte Böe ins Verhältnis zum offiziellen Maximum: unter 50 % gilt als gut, ab 50 % beginnt Vorsicht, ab 70 % ist es nicht empfohlen. Diese Linien stammen von FlyDroneMap selbst und nicht von DJI. Für die Air 3S heißt das:
 
-| Stufe | Anteil von 43,2 km/h | Böengeschwindigkeit |
+| Stufe | Anteil an 43,2 km/h | Böengeschwindigkeit |
 |---|---|---|
 | Gut | unter 50 % | unter 21,6 km/h |
 | Vorsicht | 50 % bis unter 70 % | 21,6 bis unter 30,2 km/h |
-| Nicht empfohlen | 70 % oder mehr | 30,2 km/h und mehr |
+| Nicht empfohlen | 70 % oder mehr | 30,2 km/h und darüber |
 
-Das Dashboard bewertet Böen außerdem für sich: geringes Risiko unter 20 km/h, mäßig von 20 bis unter 35 km/h, hoch ab 35 km/h. Weichen beide Bewertungen voneinander ab, folgen Sie der vorsichtigeren.
+Daneben gibt es eine eigene Skala für das Böenrisiko: niedrig unter 20 km/h, mäßig von 20 bis unter 35 km/h, hoch ab 35 km/h. Widersprechen sich beide Sichten, folgen Sie der vorsichtigeren. Ein Beispiel dafür sind 30 km/h: das sind etwa 8,3 m/s, rund 69 % des offiziellen Maximums, also Vorsicht, knapp unter „nicht empfohlen“. Kommen an einem kalten Tag der Verlust an Windresistenz aus dem Handbuch und beim Filmen das Gimbal-Zittern hinzu, urteilen Sie noch vorsichtiger.
 
-## Wie die Bedingungen im Handbuch die 12 m/s schmälern
+## Drei Dinge, die die 12 m/s schmälern
 
-Die Air 3S hat dieselben 12 m/s wie die Air 3, doch für die Windbeurteilung dieses Geräts zählt mehr, was das Handbuch dazu sagt. Erstens Kälte: Laut Handbuch sinkt die Windresistenz, wenn die Akkukapazität abnimmt – an einem Wintermorgen sollten Sie also nicht mit den vollen 12 m/s rechnen. Zweitens Filmen: Bei starkem Wind kann der Gimbal während der Aufnahme zittern; geht es um Videomaterial, ist die brauchbare Bildqualität daher schon bei deutlich weniger Wind erreicht als die Sicherheitsgrenze. Drittens Höhe: Liegen aktuelle Höhe und Rückflughöhe weit auseinander, kann der Windunterschied zwischen beiden Ebenen die Akkuschätzung für den automatischen Rückflug ungenau machen – das benachteiligt Pläne, die hoch hinaufgehen und weit hinausführen.
+1. Kälte. Laut Handbuch sinkt die Windresistenz, wenn Kälte die Akkukapazität verringert. Wie stark, sagt DJI nicht; an einem kalten Tag gelten die 12 m/s deshalb als Obergrenze, nie als Ausgangswert.
+2. Filmen. Starker Wind kann den Gimbal bei der Aufnahme zum Zittern bringen; wenn es Ihnen um Bildmaterial geht, endet die brauchbare Bildqualität bei einer Windgeschwindigkeit weit unter dem Sicherheitslimit.
+3. Höhe. Liegen aktuelle Höhe und Rückkehrhöhe weit auseinander, können Windunterschiede zwischen beiden Ebenen die Akkuschätzung für die automatische Rückkehr ungenau machen, was Pläne bestraft, die hoch steigen und weit wegführen.
 
-Gegenüber der Air 3 unterscheiden sich die Werte leicht: Startgewicht 724 g gegenüber 720 g, Flugzeit 45 gegenüber 46 Minuten, und die Hinderniserkennung wird mit einem Front-LiDAR statt eines Infrarotsensors nach unten angegeben. Dass sich dadurch das Windlimit ändert, sagt DJI nicht.
+## Was Sie daraus machen
 
-## Anpassungen für kalte Tage und Aufnahmetage
+- Lesen Sie bei Kälte die Bedingungen eine Stufe vorsichtiger als üblich und behandeln Sie einen guten Tag wie einen Vorsichtstag.
+- Planen Sie für Videoaufnahmen nur Tage, an denen die Böen unter 21,6 km/h bleiben, und beenden Sie die Aufnahme, sobald der Gimbal zittert.
+- Steigen Sie nicht höher als nötig, damit der Abstand zwischen aktueller Höhe und Rückkehrhöhe klein bleibt.
+- Vergleichen Sie die stündlichen Böen im [FlyDroneMap-Dashboard](/de) mit der [Checkliste für Wind und Böen](/de/guides/wind-gust-checklist-before-drone-flight).
 
-- DJI nennt keinen Wert dafür, wie stark Kapazität und Windresistenz bei kalter Luft oder kaltem Akku sinken. Lesen Sie die Bedingungen daher eine Stufe vorsichtiger als sonst und behandeln Sie einen guten Tag wie einen Vorsichtstag.
-- Wer Video dreht, plant nur Tage mit Böen unter 21,6 km/h und bricht die Aufnahme ab, sobald der Gimbal zittert.
-- Steigen Sie nicht höher als nötig, damit der Abstand zwischen aktueller Höhe und Rückflughöhe klein bleibt.
-- Prüfen Sie die Böen nach Stunden im [FlyDroneMap-Dashboard](/de) anhand der [Checkliste für Wind und Böen](/de/guides/wind-gust-checklist-before-drone-flight).
-- Den Vergleich mit anderen Modellen, auch der Air 3, finden Sie unter [Windresistenz nach Modell](/de/guides/drone-wind-resistance-by-model).
+Typische Fehler sind, 43,2 km/h als Ziel statt als Obergrenze zu lesen, Böen abzutun, weil der Durchschnittswind niedrig wirkt, an einem windigen oder kalten Tag mit der Flugzeit von 45 Minuten zu planen und Air 3 und Air 3S zu verwechseln: Gewichte, Sensoren und Handbücher unterscheiden sich, obwohl der Windwert derselbe ist.
 
-## Häufige Fehler
+## Weiterführende DJI-Seiten
 
-- 43,2 km/h als Ziel statt als Obergrenze zu lesen.
-- Böen zu ignorieren, weil der Durchschnittswind niedrig aussieht.
-- Die 45 Minuten Flugzeit auch an windigen oder kalten Tagen zu erwarten.
-- Air 3 und Air 3S zu verwechseln: Der Windwert ist gleich, Gewicht, Sensoren und Handbuch unterscheiden sich.
-
-## Häufige Fragen
-
-### Wie hoch ist das Windlimit der DJI Air 3S?
-
-DJI gibt auf der Datenblattseite der Air 3S eine maximale Windresistenz von 12 m/s an, also 43,2 km/h.
-
-### Ist das Windlimit der Air 3S dasselbe wie bei der Air 3?
-
-Der veröffentlichte Wert ist derselbe, 12 m/s. Es sind aber eigene Geräte mit eigenen Datenblättern und Handbüchern; Startgewicht, Flugzeit und Hinderniserkennung unterscheiden sich, übertragen Sie die Rechnungen zur Air 3 also nicht einfach.
-
-### Kann ich die Air 3S bei 30 km/h Wind fliegen?
-
-30 km/h sind etwa 8,3 m/s, rund 69 % des offiziellen Maximums: Vorsicht, knapp unter „nicht empfohlen“. An einem kalten Tag kommt der im Handbuch beschriebene Verlust an Windresistenz hinzu, beim Filmen das Gimbal-Zittern; beurteilen Sie die Lage entsprechend vorsichtiger.
-
-### Beeinflusst Kälte das Windlimit?
-
-Das Handbuch sagt, dass die Windresistenz sinkt, wenn Kälte die Akkukapazität verringert. Wie stark, steht dort nicht; behandeln Sie die 12 m/s an kalten Tagen daher nur als Obergrenze, nie als Ausgangswert.
-
-## Quellen und weiterführende Links
-
-- [DJI — Air 3S specs](https://www.dji.com/air-3s/specs)
-- [DJI — Air 3S User Manual v1.0](https://dl.djicdn.com/downloads/DJI_Air_3S/UM/20260423/DJI_Air_3S_um_en1.pdf)
-- [DJI — Air 3S Download Center](https://www.dji.com/downloads/products/air-3s)
-- [DJI — Support for DJI Air 3S](https://www.dji.com/ae/support/product/air-3s)
+- [DJI — Spezifikationen der Air 3S](https://www.dji.com/air-3s/specs)
+- [DJI — Benutzerhandbuch der Air 3S v1.0](https://dl.djicdn.com/downloads/DJI_Air_3S/UM/20260423/DJI_Air_3S_um_en1.pdf)
+- [DJI — Download-Center der Air 3S](https://www.dji.com/downloads/products/air-3s)
+- [DJI — Support für die DJI Air 3S](https://www.dji.com/ae/support/product/air-3s)

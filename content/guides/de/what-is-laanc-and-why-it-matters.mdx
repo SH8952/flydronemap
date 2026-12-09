@@ -3,7 +3,7 @@ title: "Was ist LAANC und warum es für Drohnenpiloten wichtig ist"
 metaTitle: "Was ist LAANC und warum es wichtig ist"
 description: "Wie das automatisierte Luftraumgenehmigungssystem LAANC der FAA funktioniert, wann ein Antrag nicht automatisch erfolgt und wann Sie es brauchen."
 publishedAt: "2026-08-26"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["laanc", "faa", "authorization"]
 category: "us-airspace-regulations"
 image: "/guides/images/what-is-laanc-and-why-it-matters.webp"
@@ -11,79 +11,61 @@ imageCredit: "Lukas Souza"
 imageCreditUrl: "https://unsplash.com/@lukassouza?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-LAANC (Low Altitude Authorization and Notification Capability) ist das System der FAA, um Drohnenpiloten nahezu in Echtzeit eine Genehmigung für Flüge in kontrolliertem Luftraum zu erteilen.
+LAANC steht für Low Altitude Authorization and Notification Capability. Dahinter steckt das System der FAA, mit dem Drohnenpiloten eine Genehmigung für den kontrollierten Luftraum nahezu in Echtzeit erhalten. Wer in den USA unterwegs ist, trifft darauf spätestens dann, wenn der Wunschplatz zum Fliegen nicht weit von einem Flughafen liegt.
 
-## Das Wichtigste in Kürze
+## Was vor LAANC galt
 
-- LAANC ist eine Zusammenarbeit von FAA und Industrie. Piloten beantragen die Genehmigung über von der FAA zugelassene UAS Service Supplier, per App oder am Desktop.
-- Es deckt kontrollierten Luftraum in 400 ft oder tiefer ab, und Anträge innerhalb der Obergrenze der UAS Facility Map können nahezu in Echtzeit genehmigt werden.
-- Part-107-Piloten und Freizeitpiloten können es nutzen, aber nur Part-107-Piloten können eine weitere Abstimmung über der Kartenobergrenze beantragen.
-- Flughäfen ohne LAANC nutzen das langsamere, manuelle Verfahren über FAA DroneZone.
-- LAANC erteilt ausschließlich eine Luftraumgenehmigung. NOTAMs, TFRs, Wetter und alle übrigen Regeln bleiben Ihre Verantwortung.
+Wer im kontrollierten Luftraum nahe einem Flughafen fliegen will, braucht vorab die Genehmigung der Flugsicherung (ATC). Vor der Automatisierung hieß das: ein manueller Antrag, den Menschen prüfen. Die FAA-Seite für Part-107-Piloten erklärt, dass manuelle Anträge über FAA DroneZone von Hand in den Air Traffic Service Centers der FAA bearbeitet werden und die Bearbeitung historisch bis zu acht Wochen gedauert hat. LAANC automatisiert den Normalfall: Wird eine Höhe beantragt, auf die sich Flughafen und ATC schon verständigt haben, kann die Antwort über eine von der FAA zugelassene App nahezu in Echtzeit kommen.
 
-## Welches Problem es löst
+## Die Technik dahinter: UAS Facility Maps
 
-Ein Flug in kontrolliertem Luftraum in der Nähe eines Flughafens erfordert eine vorherige ATC-Genehmigung. Vor der Automatisierung bedeutete das einen manuellen Antrag, der von Menschen geprüft wurde. Die FAA-Seite für Part-107-Piloten gibt an, dass manuelle Anträge über FAA DroneZone in den Air Traffic Service Centers der FAA von Hand bearbeitet werden und die Bearbeitung bisher bis zu acht Wochen gedauert hat. LAANC automatisiert den Regelfall: Ein Antrag für eine Höhe, auf die sich Flughafen und ATC bereits geeinigt haben, kann über eine von der FAA zugelassene App nahezu in Echtzeit beantwortet werden.
+Grundlage sind die UAS Facility Maps. Das sind Raster über dem kontrollierten Luftraum rund um Flughäfen mit Tower. Sie geben die maximale Höhe an, in 50-Fuß-Schritten von 0 bis 400 Fuß über Grund (AGL), bis zu der kleine Drohnen ohne gesonderte Abstimmung mit der Anlage genehmigt werden können. Die Flugverkehrsvorschrift der FAA legt fest, dass Flüge, die in oder unter der für ein Rasterfeld eingetragenen Höhe beantragt werden, ohne Abstimmung mit der Anlage genehmigt werden, und dass ein Wert von null bedeutet: keine UA-Flüge ohne Abstimmung mit der Anlage. Der zuständige Flugverkehrsleiter überprüft die Karten mindestens einmal im Jahr oder bei Bedarf.
 
-## Wie es in der Praxis funktioniert
+## Vom Antrag zur Antwort
 
-LAANC stützt sich auf UAS Facility Maps. Das sind Raster über dem kontrollierten Luftraum um Flughäfen mit Kontrollturm, die die maximale Höhe angeben, in 50-ft-Schritten von 0 bis 400 ft AGL, bis zu der eine Kleindrohne ohne gesonderte Abstimmung mit der Dienststelle genehmigt werden kann. Die Flugsicherungsanweisung der FAA legt fest, dass Flüge, die auf oder unter der für ein Rastersegment angegebenen Höhe beantragt werden, ohne Abstimmung mit der Dienststelle genehmigt werden, und dass ein Wert von null bedeutet, dass ohne diese Abstimmung keine UA-Flüge genehmigt werden. Der zuständige Flugverkehrsleiter überprüft die Karten mindestens jährlich oder bei Änderungsbedarf.
+LAANC ist eine Zusammenarbeit von FAA und Industrie. Beantragt wird nicht auf einer FAA-Seite, sondern bei einem von der FAA zugelassenen UAS Service Supplier, per App oder Desktop-Werkzeug. Sie geben Ort, Zeit und Höhe an. Liegt die Anfrage innerhalb der vorab genehmigten Obergrenze, wird sie automatisch erteilt. Anträge sind bis zu 90 Tage im Voraus möglich, und die FAA weist darauf hin, dass Drohnenpiloten den Tower vor dem Flug nicht benachrichtigen müssen, es sei denn, die Genehmigung verlangt es ausdrücklich.
 
-Ein Pilot beantragt über einen zugelassenen UAS Service Supplier eine Genehmigung für einen bestimmten Ort, eine bestimmte Zeit und eine bestimmte Höhe. Liegt der Antrag innerhalb der vorab genehmigten Obergrenze, wird er automatisch erteilt. Anträge sind bis zu 90 Tage im Voraus möglich, und die FAA weist darauf hin, dass Drohnenpiloten den Turm vor dem Flug nicht benachrichtigen müssen, es sei denn, die Genehmigung verlangt es ausdrücklich.
+Die FAA führt auf ihrer LAANC-Seite eine Liste zugelassener Anbieter. Sie unterscheiden sich bei den unterstützten Plattformen und den angebotenen Genehmigungsarten; wählen Sie also einen, der zu Ihrem Gerät und Ihrem Einsatz passt. Auch die Unternehmen, die den FAA-Dienst B4UFLY betreiben, sind zugelassene UAS Service Supplier für LAANC.
 
-## Wer es nutzen kann
+## Wer was beantragen darf
 
 | Pilotentyp | Voraussetzungen | LAANC nahezu in Echtzeit | Weitere Abstimmung |
 |---|---|---|---|
-| Part 107 | Drohne registrieren und ein Remote Pilot Certificate besitzen | Ja | Ja |
-| Freizeit (Section 44809) | Drohne registrieren und den TRUST-Test bestehen | Ja | Nein |
+| Part 107 | Drohne registrieren, Remote-Pilot-Zeugnis besitzen | Ja | Ja |
+| Freizeit (Section 44809) | Drohne registrieren, TRUST-Test bestehen | Ja | Nein |
 
-Die FAA führt auf ihrer LAANC-Seite eine Reihe zugelassener UAS Service Supplier auf. Sie unterscheiden sich in den unterstützten Plattformen und den angebotenen Genehmigungsarten. Wählen Sie also einen, der zu Ihrem Gerät und Ihrem Einsatz passt. Die Unternehmen, die den B4UFLY-Dienst der FAA bereitstellen, sind zugleich von der FAA zugelassene UAS Service Supplier für LAANC.
+Freizeitpiloten müssen in oder unter der Höhe der Facility Map bleiben.
 
-## Wenn ein Antrag nicht automatisch erfolgt
+## Wenn es nicht automatisch geht
 
-Müssen Sie höher fliegen als die Obergrenze einer Rasterzelle, können Part-107-Piloten einen Antrag auf weitere Abstimmung bis zu 400 ft stellen. Die FAA-Seite zu Part 107 gibt an, dass diese Anträge mindestens 72 Stunden vor der gewünschten Startzeit eingereicht werden müssen und dass die Dienststelle sie genehmigen, mit Auflagen wie zeitlichen oder Höhenbeschränkungen versehen oder ablehnen kann. Die Genehmigung erfolgt nicht sofort und ist nicht garantiert. Freizeitpiloten müssen auf oder unter der Höhe der Facility Map bleiben.
+Brauchen Sie mehr Höhe, als die Obergrenze eines Rasterfelds zulässt, können Part-107-Piloten eine Anfrage auf weitere Abstimmung stellen, bis zu 400 Fuß. Nach der FAA-Seite zu Part 107 muss sie mindestens 72 Stunden vor dem gewünschten Beginn eingereicht werden; die Anlage kann sie genehmigen, Auflagen wie zeitliche oder höhenmäßige Grenzen hinzufügen oder ablehnen. Die Zusage kommt also nicht sofort und ist nicht garantiert.
 
-Ist der nächstgelegene Flughafen nicht für LAANC freigeschaltet, wird stattdessen der manuelle Weg über FAA DroneZone genutzt. Die LAANC-Seite der FAA nannte bei der Aktualisierung dieses Artikels 726 Flughäfen mit LAANC. Diese Zahl kann sich ändern, prüfen Sie daher die aktuelle Seite und die Abdeckungskarte Ihres Anbieters.
+Ist der nächste Flughafen nicht für LAANC freigeschaltet, bleibt der manuelle Weg über FAA DroneZone, langsamer und von Hand bearbeitet. Die LAANC-Seite der FAA nannte zum Zeitpunkt unserer Aktualisierung 726 Flughäfen mit LAANC; die Zahl kann sich ändern, prüfen Sie deshalb die aktuelle Seite und die Abdeckungskarte Ihres Anbieters.
 
 ## Was LAANC nicht leistet
 
-Die FAA stellt ausdrücklich klar, dass LAANC ausschließlich Luftraumgenehmigungen liefert. Piloten müssen weiterhin NOTAMs und Wetterbedingungen prüfen und alle Luftraumbeschränkungen einhalten. Eine LAANC-Genehmigung hebt keine TFR auf und ersetzt weder die Sichtverbindung noch die übrigen Betriebsregeln. Siehe unsere Leitfäden zu [TFRs](/de/guides/temporary-flight-restrictions-tfr-explained) und zu den [Grundlagen von Part 107](/de/guides/faa-part-107-explained).
+Die FAA sagt es ausdrücklich: LAANC erteilt ausschließlich Luftraumgenehmigungen. Piloten müssen weiterhin NOTAMs und Wetterlage prüfen und alle Luftraumbeschränkungen beachten. Eine LAANC-Genehmigung hebt keine TFR auf und ersetzt weder die Sichtverbindung noch die übrigen Betriebsregeln. Mehr dazu in unseren Beiträgen zu [TFRs](/de/guides/temporary-flight-restrictions-tfr-explained) und zu den [Grundlagen von Part 107](/de/guides/faa-part-107-explained).
 
-## Warum das auch wichtig ist, wenn Sie selten in der Nähe von Flughäfen fliegen
+## Auch relevant, wenn Sie selten an Flughäfen fliegen
 
-Luftraumgrenzen reichen oft weiter, als viele Piloten erwarten, und ein Ort, der wie offenes Land wirkt, kann dennoch innerhalb eines bodennahen Bereichs der Klasse D oder E liegen, der an einen nahen kleinen Flughafen gebunden ist. Zu prüfen, ob Sie eine LAANC-Genehmigung benötigen — statt einfach anzunehmen, dass Sie es nicht tun —, gehört zu einer verantwortungsvollen Vorflugplanung. Zu den Klassen selbst lesen Sie die [US-Luftraumklassen](/de/guides/understanding-us-airspace-classes), und für die vollständige Routine die [Prüfpunkte vor dem Flug in Flughafennähe](/de/guides/checks-before-flying-near-an-airport).
+Luftraumgrenzen reichen weiter, als viele Piloten erwarten, und ein Ort, der wie freies Land aussieht, kann trotzdem in einem Class-D- oder bodennahen Class-E-Bereich liegen, der zu einem nahen kleinen Flugplatz gehört. Zu prüfen, ob eine LAANC-Genehmigung nötig ist, statt es auszuschließen, gehört zur verantwortungsvollen Flugvorbereitung. Zu den Klassen selbst siehe [US-Luftraumklassen](/de/guides/understanding-us-airspace-classes), für die ganze Routine [Prüfungen vor Flügen in Flughafennähe](/de/guides/checks-before-flying-near-an-airport).
 
-## Die Rolle dieses Dashboards
+## Wie das Dashboard dazu passt
 
-Die Obergrenzendaten auf dem [Dashboard](/de) von FlyDroneMap spiegeln UAS-Facility-Map-Daten der FAA wider, wie sie auch LAANC nutzt, rein zu Informationszwecken. Siehe auch die [Seite zu den US-Vorschriften](/de/regulations/us). Bestätigen Sie die tatsächliche Genehmigung vor einem Flug in kontrolliertem Luftraum stets über einen zugelassenen LAANC-Anbieter oder FAA DroneZone.
+Die Daten zu Luftraumobergrenzen im [FlyDroneMap-Dashboard](/de) beruhen auf FAA-Daten der UAS Facility Maps, wie LAANC sie nutzt, und dienen nur der Information. Siehe auch die [Regelübersicht für die USA](/de/regulations/us). Bestätigen Sie die tatsächliche Genehmigung immer über einen zugelassenen LAANC-Anbieter oder FAA DroneZone, bevor Sie im kontrollierten Luftraum fliegen.
 
-## Häufige Fehler
+## Irrtümer und kurze Antworten
 
-- Die Dashboard-Obergrenze als Genehmigung behandeln. Sie ist eine Orientierung, keine Erlaubnis.
-- Mehr Höhe beantragen als nötig und sich dann über die Verzögerung durch die weitere Abstimmung wundern.
-- Vergessen, dass sich Karten ändern. Die Werte der Facility Maps werden überprüft und angepasst, stellen Sie daher jedes Mal einen neuen Antrag.
-- Annehmen, dass eine Genehmigung weitere Prüfungen überflüssig macht.
+Vier Irrtümer kommen oft vor. Die Obergrenze im Dashboard gilt als Genehmigung, obwohl sie nur eine Referenz ist. Eine höhere Höhe als nötig wird beantragt, und dann überrascht die Verzögerung durch die weitere Abstimmung. Dass sich Karten ändern, gerät in Vergessenheit; die Werte der Facility Maps werden geprüft und angepasst, also stellen Sie jedes Mal einen frischen Antrag. Und die Zusage wird so verstanden, als seien keine weiteren Prüfungen mehr nötig.
 
-## Häufige Fragen
+| Frage | Antwort |
+|---|---|
+| Wie weit im Voraus kann ich beantragen? | Laut FAA bis zu 90 Tage vor dem Flug; Genehmigung nahezu in Echtzeit ist möglich, wenn die Anfrage innerhalb der Obergrenze der Facility Map liegt. |
+| Können Freizeitpiloten LAANC nutzen? | Ja, nach Registrierung der Drohne und bestandenem TRUST. Sie müssen in oder unter der Höhe der Facility Map fliegen und können keine weitere Abstimmung beantragen. |
+| Was bedeutet eine Obergrenze von null? | Für dieses Rasterfeld sind ohne Abstimmung mit der Anlage keine Flüge genehmigt. Part-107-Piloten können weitere Abstimmung beantragen; Freizeitpiloten sollten dort ohne Genehmigung nicht fliegen. |
+| Muss ich nach der Zusage den Tower anrufen? | Laut FAA nur, wenn die Genehmigung es ausdrücklich verlangt. |
 
-### Wie weit im Voraus kann ich eine Genehmigung beantragen?
-
-Die FAA gibt an, dass Anträge bis zu 90 Tage vor dem Flug eingereicht werden können. Eine Genehmigung nahezu in Echtzeit ist für Anträge innerhalb der Obergrenze der Facility Map möglich.
-
-### Können Freizeitpiloten LAANC nutzen?
-
-Ja, nach der Registrierung der Drohne und bestandenem TRUST. Sie müssen auf oder unter der Höhe der Facility Map fliegen und können keine weitere Abstimmung beantragen.
-
-### Was bedeutet eine Obergrenze von null?
-
-Sie bedeutet, dass in dieser Rasterzelle ohne Abstimmung mit der Dienststelle kein Flug genehmigt wird. Part-107-Piloten können eine weitere Abstimmung beantragen. Freizeitpiloten sollten dort ohne Genehmigung nicht fliegen.
-
-### Muss ich nach der LAANC-Genehmigung den Turm anrufen?
-
-Nein, es sei denn, die Genehmigung verlangt es ausdrücklich, so die FAA.
-
-## Quellen und weiterführende Links
+## Offizielle Unterlagen der FAA
 
 - [FAA — UAS Data Exchange (LAANC)](https://www.faa.gov/uas/getting_started/laanc)
 - [FAA — Airspace Authorizations for Recreational Flyers](https://www.faa.gov/uas/recreational_flyers/authorization)

@@ -3,7 +3,7 @@ title: "Qué es LAANC y por qué importa para los pilotos de drones"
 metaTitle: "Qué es LAANC y por qué importa a los pilotos"
 description: "Cómo funciona el sistema automatizado de autorización de espacio aéreo de la FAA y cuándo lo necesitas."
 publishedAt: "2026-08-26"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["laanc", "faa", "authorization"]
 category: "us-airspace-regulations"
 image: "/guides/images/what-is-laanc-and-why-it-matters.webp"
@@ -11,79 +11,51 @@ imageCredit: "Lukas Souza"
 imageCreditUrl: "https://unsplash.com/@lukassouza?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-LAANC (Capacidad de Autorización y Notificación de Baja Altitud) es el sistema de la FAA para conceder a los pilotos de drones una autorización casi en tiempo real para volar en espacio aéreo controlado.
+Imagina que has elegido para volar un descampado que, en el mapa, parece campo abierto, pero que queda a pocos kilómetros de un aeródromo pequeño con torre. Si el espacio aéreo sobre ese descampado es controlado, necesitas una autorización previa del control de tránsito aéreo (ATC) antes de despegar. LAANC (Low Altitude Authorization and Notification Capability) es el sistema de la FAA que concede esa autorización a los pilotos de drones casi en tiempo real.
 
-## Puntos clave
+## Antes de LAANC: semanas de espera
 
-- LAANC es una colaboración entre la FAA y la industria. Los pilotos piden la autorización a través de proveedores de servicios UAS aprobados por la FAA, con apps o herramientas de escritorio.
-- Cubre el espacio aéreo controlado a 400 pies o menos, y las solicitudes que estén dentro del techo del Mapa de Instalaciones UAS pueden aprobarse casi en tiempo real.
-- Lo pueden usar tanto los pilotos de la Parte 107 como los aficionados, pero solo los de la Parte 107 pueden pedir coordinación adicional por encima del techo del mapa.
-- Los aeropuertos sin LAANC usan el proceso manual, más lento, de FAA DroneZone.
-- LAANC concede solo autorización de espacio aéreo. Los NOTAM, las TFR, el tiempo y el resto de las reglas siguen siendo tu responsabilidad.
+Volar en espacio aéreo controlado cerca de un aeropuerto exige autorización previa del ATC, y antes de la automatización eso significaba una solicitud manual que revisaban personas. La página de la FAA para pilotos de la Parte 107 explica que las solicitudes manuales enviadas por FAA DroneZone se tramitan a mano en los Centros de Servicios de Tránsito Aéreo de la FAA, y que históricamente el proceso ha llegado a tardar hasta ocho semanas. LAANC automatiza el caso habitual: la petición de una altitud que el aeropuerto y el ATC ya han pactado puede responderse en tiempo casi real desde una aplicación aprobada por la FAA.
 
-## El problema que resuelve
+## De la app a la respuesta
 
-Volar en espacio aéreo controlado cerca de un aeropuerto exige autorización previa del ATC. Antes de la automatización eso significaba una solicitud manual revisada por personas. La página de la FAA para pilotos de la Parte 107 indica que las solicitudes manuales presentadas en FAA DroneZone se tramitan a mano en los Centros de Servicio de Tránsito Aéreo de la FAA y que, históricamente, el trámite ha llegado a tardar hasta ocho semanas. LAANC automatiza el caso habitual: una solicitud para una altitud que el aeropuerto y el ATC ya han acordado puede responderse casi en tiempo real mediante una app aprobada por la FAA.
+LAANC es una colaboración entre la FAA y la industria. No se pide en una web de la FAA, sino a través de un proveedor de servicios UAS (UAS Service Supplier) aprobado por la FAA, con una aplicación o una herramienta de escritorio. Funciona sobre los mapas de instalaciones UAS (UAS Facility Maps): cuadrículas sobre el espacio aéreo controlado alrededor de los aeropuertos con torre, que indican la altitud máxima, en saltos de 50 pies de 0 a 400 pies sobre el suelo (AGL), a la que se puede autorizar a drones pequeños sin coordinación específica con la instalación.
 
-## Cómo funciona en la práctica
+La orden de la FAA de tránsito aéreo establece que las operaciones solicitadas a una altitud igual o inferior a la indicada para un segmento de la cuadrícula se aprobarán sin coordinación con la instalación, y que un valor de cero significa que no hay vuelos UA autorizados sin esa coordinación. El responsable de tránsito aéreo revisa los mapas al menos una vez al año o cuando hay cambios.
 
-LAANC se apoya en los Mapas de Instalaciones UAS. Son cuadrículas sobre el espacio aéreo controlado alrededor de aeropuertos con torre que indican la altitud máxima, en escalones de 50 pies de 0 a 400 pies AGL, a la que un dron pequeño puede ser autorizado sin coordinación específica con la instalación. La orden de tránsito aéreo de la FAA establece que las operaciones solicitadas a la altitud indicada para un segmento de la cuadrícula, o por debajo, se aprueban sin coordinación con la instalación, y que un valor de cero significa que no se autoriza ningún vuelo de UA sin esa coordinación. El responsable de tránsito aéreo revisa los mapas al menos una vez al año o cuando hay que hacer cambios.
+El piloto pide la autorización para un lugar, una hora y una altitud concretos. Si la petición cae dentro del techo preaprobado, se concede automáticamente. Se puede solicitar con hasta 90 días de antelación, y la FAA señala que no hace falta avisar a la torre antes de volar, salvo que la propia autorización lo pida.
 
-Un piloto solicita autorización para un lugar, una hora y una altitud concretos a través de un proveedor UAS aprobado. Si la solicitud está dentro del techo preaprobado, se concede automáticamente. Se puede pedir con hasta 90 días de antelación, y la FAA señala que los pilotos de drones no necesitan avisar a la torre antes de volar, salvo que la autorización lo pida expresamente.
+## Quién puede pedirla
 
-## Quién puede usarlo
+Pueden usarla tanto los pilotos de la Parte 107 como los aficionados, con requisitos distintos. El piloto de la Parte 107 registra el dron y tiene el certificado de piloto remoto; con eso obtiene la autorización casi instantánea y, además, puede pedir coordinación adicional. El aficionado (Sección 44809) registra el dron y supera la prueba TRUST; también recibe la autorización casi en tiempo real, pero no puede pedir coordinación adicional y debe quedarse a la altitud del mapa de instalaciones o por debajo.
 
-| Tipo de piloto | Requisitos | LAANC casi en tiempo real | Coordinación adicional |
-|---|---|---|---|
-| Parte 107 | Registrar el dron y tener un certificado de piloto remoto | Sí | Sí |
-| Recreativo (Sección 44809) | Registrar el dron y superar la prueba TRUST | Sí | No |
+La FAA publica en su página de LAANC la lista de proveedores aprobados. Difieren en plataformas compatibles y en los tipos de autorización que ofrecen, así que elige el que encaje con tu dispositivo y tu uso. Las empresas que prestan el servicio B4UFLY de la FAA también son proveedores UAS aprobados para LAANC.
 
-La FAA enumera en su página de LAANC un conjunto de proveedores de servicios UAS aprobados. Se diferencian en las plataformas que admiten y en los tipos de autorización que ofrecen, así que elige el que se ajuste a tu dispositivo y a tu uso. Las empresas que prestan el servicio B4UFLY de la FAA también son proveedores de servicios UAS aprobados para LAANC.
+## Cuando la respuesta no es automática
 
-## Cuándo una solicitud no es automática
+Si necesitas volar por encima del techo de una celda de la cuadrícula, los pilotos de la Parte 107 pueden presentar una solicitud de coordinación adicional, hasta 400 pies. Según la página de la FAA para la Parte 107, estas solicitudes deben enviarse al menos 72 horas antes de la hora de inicio solicitada, y la instalación puede aprobarla, añadir mitigaciones (como límites de horario o de altitud) o rechazarla. La aprobación no es inmediata ni está asegurada.
 
-Si necesitas volar más alto que el techo de una celda de la cuadrícula, los pilotos de la Parte 107 pueden presentar una solicitud de coordinación adicional, hasta 400 pies. La página de la FAA sobre la Parte 107 indica que estas solicitudes deben presentarse al menos 72 horas antes de la hora de inicio solicitada, y que la instalación puede aprobarlas, añadir mitigaciones como límites de horario o de altitud, o rechazarlas. La aprobación no es instantánea ni está garantizada. Los aficionados deben mantenerse en la altitud del Mapa de Instalaciones o por debajo.
+Si el aeropuerto más cercano no tiene LAANC, se usa la vía manual de FAA DroneZone: más lenta y tramitada a mano. La página de LAANC de la FAA indicaba que el sistema estaba disponible en 726 aeropuertos cuando actualizamos este artículo; la cifra puede cambiar, así que consulta la página vigente y el mapa de cobertura de tu proveedor.
 
-Si el aeropuerto más cercano no tiene LAANC, se usa en su lugar la vía manual de FAA DroneZone. La página de LAANC de la FAA indicaba que LAANC estaba disponible en 726 aeropuertos cuando se actualizó este artículo; esa cifra puede cambiar, así que consulta la página actual y el mapa de cobertura de tu proveedor.
+## Lo que una aprobación LAANC no cubre
 
-## Lo que LAANC no hace
+La FAA es explícita: LAANC concede únicamente autorizaciones de espacio aéreo. El piloto debe seguir consultando los NOTAM y las condiciones meteorológicas y respetar todas las restricciones del espacio aéreo. Una aprobación LAANC no anula una TFR ni sustituye a la línea de visión directa ni a las demás reglas operativas. Tienes más en nuestras guías sobre las [TFR](/es/guides/temporary-flight-restrictions-tfr-explained) y los [fundamentos de la Parte 107](/es/guides/faa-part-107-explained).
 
-La FAA es explícita: LAANC proporciona solo autorizaciones de espacio aéreo. Los pilotos deben seguir comprobando los NOTAM y las condiciones meteorológicas y respetar todas las restricciones del espacio aéreo. Una aprobación LAANC no anula una TFR ni sustituye a la línea de visión ni al resto de las reglas de operación. Consulta nuestras guías sobre las [TFR](/es/guides/temporary-flight-restrictions-tfr-explained) y los [fundamentos de la Parte 107](/es/guides/faa-part-107-explained).
+## Aunque casi nunca vueles cerca de un aeropuerto
 
-## Por qué esto importa aunque rara vez vueles cerca de aeropuertos
+Los límites del espacio aéreo llegan más lejos de lo que muchos pilotos esperan, y un sitio que parece campo abierto puede estar dentro de una zona de clase D o de clase E a nivel de superficie ligada a un aeródromo pequeño cercano. Comprobar si necesitas autorización, en lugar de dar por hecho que no, forma parte de una buena planificación previa. Para entender las clases en sí, lee las [clases de espacio aéreo de EE. UU.](/es/guides/understanding-us-airspace-classes), y para la rutina completa, las [comprobaciones antes de volar cerca de un aeropuerto](/es/guides/checks-before-flying-near-an-airport).
 
-Los límites del espacio aéreo se extienden más de lo que muchos pilotos esperan, y un lugar que parece campo abierto puede seguir estando dentro de una zona de Clase D o de una Clase E de superficie vinculada a un pequeño aeropuerto cercano. Comprobar si necesitas autorización LAANC, en lugar de simplemente asumir que no, es parte estándar de una planificación previa al vuelo responsable. Para las clases en sí, lee las [clases de espacio aéreo de EE. UU.](/es/guides/understanding-us-airspace-classes), y para la rutina completa consulta las [comprobaciones antes de volar cerca de un aeropuerto](/es/guides/checks-before-flying-near-an-airport).
+## Dónde encaja este panel
 
-## El papel de este panel
+Los datos de techo de espacio aéreo del [panel de FlyDroneMap](/es) reflejan datos de los mapas de instalaciones UAS de la FAA, del tipo en que se apoya LAANC, y sirven solo como referencia informativa. Consulta también la [página de normativa de EE. UU.](/es/regulations/us). Antes de volar en espacio aéreo controlado, confirma siempre la autorización real con un proveedor LAANC aprobado o con FAA DroneZone.
 
-Los datos de techo de espacio aéreo del [panel](/es) de FlyDroneMap reflejan datos del Mapa de Instalaciones UAS de la FAA como los que usa LAANC, con fines informativos. Consulta también la [página de normativa de EE. UU.](/es/regulations/us). Confirma siempre la autorización real a través de un proveedor LAANC aprobado o de FAA DroneZone antes de volar en espacio aéreo controlado.
+## Cuatro tropiezos, cuatro dudas
 
-## Errores frecuentes
+Hay cuatro tropiezos clásicos. El primero es tomar por una autorización el techo que se ve en el panel: es una referencia, no un permiso. El segundo es pedir más altitud de la necesaria y sorprenderse después con el retraso de la coordinación adicional. El tercero, olvidar que los mapas cambian: los valores se revisan y modifican, así que conviene hacer una solicitud nueva cada vez. El cuarto, suponer que la aprobación exime del resto de comprobaciones.
 
-- Tratar el techo del panel como una autorización. Es una referencia, no un permiso.
-- Pedir más altitud de la necesaria y sorprenderse después por la demora de la coordinación adicional.
-- Olvidar que los mapas cambian. Los valores de los Mapas de Instalaciones se revisan y se actualizan, así que haz una solicitud nueva cada vez.
-- Suponer que la aprobación significa que no hacen falta más comprobaciones.
+Y las dudas que más se repiten. **¿Con cuánta antelación puedo pedirla?** La FAA dice que se puede solicitar hasta 90 días antes del vuelo, y que la aprobación casi en tiempo real es posible si la petición está dentro del techo del mapa. **¿Pueden usarla los aficionados?** Sí, tras registrar el dron y aprobar TRUST; deben volar a la altitud del mapa o por debajo y no pueden pedir coordinación adicional. **¿Qué significa un techo de cero?** Que no hay vuelos autorizados sin coordinación con la instalación para esa celda; los pilotos de la Parte 107 pueden pedir coordinación adicional, y los aficionados no deberían volar allí sin autorización. **¿Debo llamar a la torre tras la aprobación?** Según la FAA, no, salvo que la autorización lo pida expresamente.
 
-## Preguntas frecuentes
-
-### ¿Con cuánta antelación puedo pedir la autorización?
-
-La FAA indica que las solicitudes pueden presentarse hasta 90 días antes del vuelo. La aprobación casi en tiempo real es posible para las solicitudes que estén dentro del techo del Mapa de Instalaciones.
-
-### ¿Pueden los aficionados usar LAANC?
-
-Sí, después de registrar el dron y superar TRUST. Deben volar a la altitud del Mapa de Instalaciones o por debajo y no pueden pedir coordinación adicional.
-
-### ¿Qué significa un techo de cero?
-
-Significa que no se autoriza ningún vuelo en esa celda sin coordinación con la instalación. Los pilotos de la Parte 107 pueden pedir coordinación adicional; los aficionados no deben volar allí sin autorización.
-
-### ¿Tengo que llamar a la torre después de la aprobación LAANC?
-
-No, salvo que la autorización lo pida expresamente, según la FAA.
-
-## Fuentes y lecturas recomendadas
+## Páginas de la FAA que hemos consultado
 
 - [FAA — UAS Data Exchange (LAANC)](https://www.faa.gov/uas/getting_started/laanc)
 - [FAA — Airspace Authorizations for Recreational Flyers](https://www.faa.gov/uas/recreational_flyers/authorization)
