@@ -1,3 +1,10 @@
+## 2026-12-09 — 번역본 느낌 정리: 1·2차 es·de 가이드 24편의 반복 소제목(FAQ·출처) 글별로 다시 지음
+- 배경: 4차까지 본문 구조는 글마다 다르게 다시 썼지만, 1·2차 파일의 FAQ·출처 소제목이 "Preguntas frecuentes / Fuentes y lecturas recomendadas", "Häufige Fragen / Fragen und Antworten / Quellen und weiterführende Links"로 거의 모든 글에서 똑같이 반복되어 같은 틀로 보일 수 있었음.
+- 대상: 1·2차 24편의 es·de 48개 파일(소제목 줄만 75곳 수정, 본문·링크·표·수치는 그대로). 글의 주제에 맞춰 지음(예: es "Dudas sobre el multitrayecto" / de "Fragen zur Mehrwegeausbreitung", es "Enlaces oficiales suizos" / de "Offizielle Schweizer Stellen", de "Typische Rückfragen"·"DJI-Dokumente und Support"). 이미 글 고유 표현이던 소제목(es "Preguntas que se repiten", de "Quellenmaterial" 등 일부)은 유지 또는 필요한 곳만 변경.
+- 확인: 소제목 텍스트에 의존하는 코드·앵커 링크 없음(목차는 제목에서 자동 생성, FAQPage JSON-LD는 /faq 페이지 메시지에서만 생성). `updatedAt`은 이미 2026-12-09라 그대로.
+- 검증: 변경 MDX 48개 컴파일 오류 0, `git status` 변경은 가이드 48개 + CHANGELOG. 반복 소제목 잔여: es "Fuentes y lecturas recomendadas" 43→30·"Preguntas frecuentes" 40→26, de "Quellen und weiterführende Links" 46→32·"Häufige Fragen" 32→22(나머지는 3·4차 파일 일부와 아직 다시 쓰지 않은 가이드).
+- 롤백: `git revert <이번 커밋>`. 백업: `.backups/backup_20261209_120745_es-de-heading-variety_사전`.
+
 ## 2026-12-09 — 번역본 느낌 정리 4차: 스페인어·독일어 가이드 12편(24개 파일)을 현지 맞춤으로 다시 씀
 - 배경: 1~3차에 이어, 영어↔스페인어·영어↔독일어·스페인어↔독일어 단락 구조가 직역처럼 대응하던 가이드를 다시 씀. 신청은 당분간 하지 않으므로 번역본처럼 보이는 문제를 먼저 정리(사용자 선택: es·de 현지 맞춤 재작성, 12편씩). "모든 가이드·도구 텍스트는 같은 틀·대량 생산 느낌 없이 all 커스텀" 상시 규칙 적용.
 - 대상 12편: fria-explained, beginner-drone-preflight-checklist, dji-avata-2-wind-resistance, dji-air-3-wind-resistance, wind-gust-checklist-before-drone-flight, return-to-home-settings-explained, beginner-drone-flying-practice-step-by-step, remote-id-requirements-explained, drone-wind-resistance-by-model, temperature-and-drone-battery-performance, camera-settings-for-flying-in-strong-wind, ionospheric-scintillation-and-drone-gps.
