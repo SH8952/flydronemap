@@ -3,7 +3,7 @@ title: "Firmware-Updates für Drohnen: Bewährte Vorgehensweisen"
 metaTitle: "Drohnen-Firmware-Updates: Best Practices"
 description: "Wann du Drohnen-Firmware aktualisierst, warum stabile Stromversorgung zählt, was du danach prüfst und was bei hängendem Update hilft."
 publishedAt: "2026-09-17"
-updatedAt: "2026-10-19"
+updatedAt: "2026-12-09"
 tags: ["firmware", "maintenance", "updates"]
 category: "gear-flight-tips"
 image: "/guides/images/best-practices-for-drone-firmware-updates.webp"
@@ -11,70 +11,47 @@ imageCredit: "Brecht Corbeel"
 imageCreditUrl: "https://unsplash.com/@brechtcorbeel?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Viele Piloten tippen auf „Aktualisieren", sobald eine Benachrichtigung erscheint, genau wie bei einer Smartphone-App. Firmware ist aber etwas anderes, denn sie steuert das Fluggerät selbst – ein unterbrochenes Update ist deshalb ein größeres Problem als ein fehlgeschlagenes App-Update. Dieser Leitfaden gibt allgemeine Gewohnheiten wieder und verlässt sich bei allem Modellspezifischen auf die Anweisungen deines Herstellers. Wir zitieren die veröffentlichten Seiten von DJI als Beispiel, weil sie weit verbreitet sind; sie gelten nicht für jede Marke.
+## Die Kurzfassung vorab
 
-## Das Wichtigste in Kürze
+| Schritt | Worauf es ankommt |
+|---|---|
+| Zeitpunkt | Update bei Aufforderung, aber nicht kurz vor einem wichtigen Flug |
+| Strom und Verbindung | Akkustand nach App- und Herstellerangabe, Kabel und Stromversorgung bis zum Ende ruhig halten |
+| Reihenfolge | Fluggerät, Fernsteuerung und App gemeinsam, wie die App es vorgibt |
+| Danach | Sicherheitseinstellungen prüfen, kurzer Testflug |
+| Wenn es hängt | Kein blindes Wiederholen, sondern Wiederherstellung laut Hersteller oder Support |
 
-- DJI sagt, die App DJI Fly fordere dich zu Firmware-Updates auf, wenn das Fluggerät mit der Fernsteuerung verbunden ist, und das Handbuch rät, jedes Mal zu aktualisieren, wenn du dazu aufgefordert wirst.
-- Die Anforderungen an Akkustand und Ablauf unterscheiden sich je nach Modell – folge deshalb dem, was die App und die Versionshinweise des Herstellers für dein Fluggerät sagen.
-- Starte kein Update unmittelbar vor einem wichtigen Flug. Lass Zeit zum Testen.
-- Halte Stromversorgung und Verbindungen stabil, bis das Update abgeschlossen ist.
-- Prüfe nach einem Update deine Einstellungen, mach einen kurzen Testflug und halte den Support-Kontakt des Herstellers für Wiederherstellungsschritte bereit.
+Viele Piloten tippen auf „Aktualisieren“, sobald eine Meldung erscheint, so wie bei einer Smartphone-App. Bei Firmware ist das heikler, weil sie das Fluggerät selbst steuert: Ein unterbrochenes Update ist ein größeres Problem als ein fehlgeschlagenes App-Update. Dieser Beitrag nennt allgemeine Gewohnheiten; für alles Modellspezifische gilt die Anleitung Ihres Herstellers. Die veröffentlichten DJI-Seiten dienen hier nur als Beispiel, weil sie weit verbreitet sind, und gelten nicht für jede Marke.
 
-## Wann du aktualisierst
+## Wann ein Update sinnvoll ist
 
-Das Handbuch der DJI Mini 4 Pro besagt, dass in DJI Fly eine Aufforderung erscheint, wenn neue Firmware verfügbar ist, und empfiehlt, bei jeder Aufforderung zu aktualisieren, um die beste Erfahrung zu haben. Für die meisten Flüge ist das ein vernünftiger Ausgangspunkt. Die praktische Ausnahme ist der Zeitpunkt: Steht ein wichtiger Auftrag oder eine Reise an, führe das Update Tage vorher durch, nicht am Abend davor, damit du Zeit hast, das Fluggerät zu testen und bei Problemen den Support zu kontaktieren. Wer ein zweites Fluggerät hat, kann zuerst das Ersatzgerät aktualisieren und prüfen, bevor er das Hauptgerät aktualisiert.
+Laut Handbuch der DJI Mini 4 Pro erscheint in DJI Fly eine Meldung, sobald neue Firmware verfügbar ist, und DJI empfiehlt, bei Aufforderung zu aktualisieren. Als Grundregel taugt das für die meisten Flüge. Der praktische Haken liegt im Zeitpunkt: Steht ein wichtiger Auftrag oder eine Reise an, spielen Sie das Update Tage vorher ein, nicht am Abend davor. So bleibt Zeit, das Fluggerät zu testen und notfalls den Support zu kontaktieren. Wer ein zweites Fluggerät besitzt, aktualisiert zuerst das Ersatzgerät und prüft es, bevor das Hauptgerät folgt. Das gilt auch für größere Flotten: erst eines, dann testen, dann die übrigen. Ein Fehler in einer neuen Version trifft dann ein Gerät und nicht alle, und Sie halten fest, welche Version auf welchem Gerät seit wann läuft.
 
-## Stabile Stromversorgung und Verbindung
+## Strom und Verbindung
 
-Die genaue Akkuanforderung hängt von Modell und Marke ab, und die Seiten, die wir geprüft haben, nennen dafür keinen Wert – nutze also die Angabe der App oder des Herstellers. Welche Zahl auch gilt, das Prinzip bleibt gleich: Ein Firmware-Update darf nicht unterbrochen werden. Lade Fluggerät und Fernsteuerung gut auf, nutze das vom Hersteller mitgelieferte Kabel oder ein kurzes in guter Qualität, vermeide USB-Hubs und berühre weder Kabel noch Einschalttaste, solange die App eine laufende Installation anzeigt. Wenn die App dich auffordert, das Fluggerät eingeschaltet zu lassen oder in einem bestimmten Modus zu halten, befolge das genau.
+Wie voll der Akku sein muss, hängt von Modell und Marke ab; die von uns gesichteten Seiten nennen keinen Wert, also gilt die Angabe der App oder des Herstellers. Unabhängig von der Zahl bleibt das Prinzip gleich: Ein Firmware-Update darf nicht unterbrochen werden. Laden Sie Fluggerät und Fernsteuerung gut auf, nehmen Sie das mitgelieferte oder ein kurzes, hochwertiges Kabel, vermeiden Sie Hubs, und fassen Sie weder Kabel noch Einschalttaste an, solange die App eine laufende Installation anzeigt. Verlangt die App, das Fluggerät eingeschaltet oder in einem bestimmten Modus zu lassen, tun Sie genau das.
 
-## Fluggerät, Fernsteuerung und App auf einen Stand bringen
+## Alles zusammen auf denselben Stand
 
-Werden mehrere Updates angeboten, etwa für das Fluggerät, die Fernsteuerung und die App, installiere sie zusammen, so wie die App es vorgibt. Unterschiedliche Versionen der Komponenten können zu Funktionen führen, die nicht arbeiten, oder zu Verbindungsproblemen, und die Aufforderungen der App sind dafür gedacht, die Teile auf einen Stand zu bringen. Kannst du ein Teil nicht aktualisieren, sieh vor dem Flug auf der Seite des Herstellers nach.
+Werden Updates für Fluggerät, Fernsteuerung und App angeboten, installieren Sie sie gemeinsam, so wie die App es vorgibt. Unterschiedliche Versionsstände können zu Funktionen führen, die nicht laufen, oder zu Verbindungsproblemen; die Hinweise der App sollen die Teile aufeinander abstimmen. Lässt sich ein Teil nicht aktualisieren, schauen Sie vor dem Flug auf die Seite des Herstellers.
 
-## Einstellungen danach prüfen
+## Was Sie nach dem Update kontrollieren
 
-Ein Update kann Standardwerte ändern, Menüpunkte verschieben oder Funktionen hinzufügen. Gehe nach jedem Update die Sicherheitseinstellungen durch, auf die du dich verlässt: die Return-to-Home-Höhe, die Aktion bei Signalverlust, Höhen- und Entfernungsgrenzen und die Hinderniserkennung. Vergleiche sie mit dem, was du vor dem Update genutzt hast, anhand deiner Notizen oder eines früheren Screenshots. Erwähnen die Versionshinweise eine Kalibrierung, führe sie wie beschrieben durch, auf freiem Gelände fern von Metall und Kabeln, und schließe vor einem echten Flug mit einem kurzen Schwebetest ab. Warum diese Einstellungen wichtig sind, erklärt unser [Return-to-Home-Leitfaden](/de/guides/return-to-home-settings-explained).
+Ein Update kann Standardwerte ändern, Menüpunkte verschieben oder Funktionen ergänzen. Gehen Sie danach die Sicherheitseinstellungen durch, auf die Sie sich verlassen: Rückkehrhöhe, Reaktion bei Signalverlust, Höhen- und Entfernungsgrenzen und Hinderniserkennung. Vergleichen Sie sie mit Ihren Notizen oder einem früheren Screenshot. Erwähnen die Versionshinweise eine Kalibrierung, führen Sie sie wie beschrieben im Freien aus, fern von Metall und Kabeln (mehr dazu im Beitrag zur [Kompasskalibrierung und zu magnetischen Störungen](/de/guides/compass-calibration-and-magnetic-interference)), und schließen Sie mit einem kurzen Schwebetest vor dem eigentlichen Flug ab. Warum gerade diese Einstellungen zählen, erklärt der Beitrag zu den [Rückkehrfunktionen](/de/guides/return-to-home-settings-explained).
 
-## Mehr als ein Fluggerät aktualisieren
+## Das Update hängt
 
-Wenn du mehrere Fluggeräte betreibst, aktualisiere zuerst eines, teste es und aktualisiere dann die anderen. Ein Problem in einer neuen Version betrifft dann ein Gerät statt der ganzen Flotte. Notiere dir, welche Version jedes Fluggerät hat und wann du es aktualisiert hast.
+Wenn der Fortschrittsbalken stillsteht, schalten Sie das Fluggerät nicht immer wieder aus und ein. Warten Sie eine angemessene Zeit, suchen Sie auf der Support-Seite Ihres Modells nach einem Wiederherstellungsverfahren und wenden Sie sich an den Support, wenn das Gerät darauf nicht reagiert. Modellspezifische Schritte können wir hier nicht nennen, sie hängen vom Produkt ab.
 
-## Wenn ein Update hängt oder fehlschlägt
+## Fragen, die immer wiederkommen
 
-Schalte das Fluggerät nicht wiederholt aus und wieder ein, wenn der Fortschrittsbalken festzuhängen scheint. Warte eine angemessene Zeit, sieh dann auf der Support-Seite des Herstellers für dein Modell nach einem Wiederherstellungsverfahren und kontaktiere den Support, wenn das Fluggerät darauf nicht reagiert. Modellspezifische Wiederherstellungsschritte können wir hier nicht angeben, weil sie vom Produkt abhängen.
+- **Immer die neueste Firmware?** DJI empfiehlt das Update bei Aufforderung. Zeitpunkt und Test liegen bei Ihnen, der Tag vor einem wichtigen Flug eignet sich nicht.
+- **Welcher Akkustand?** Das hängt vom Modell ab, die gesichteten Quellen nennen keinen. Maßgeblich sind App und Herstellerhinweise.
+- **Ändert ein Update meine Einstellungen?** Es kann Standardwerte ändern oder Optionen hinzufügen, prüfen Sie Ihre Sicherheitseinstellungen nach jedem Update.
 
-## Praktische Checkliste
-
-- Aktualisiere, wenn du dazu aufgefordert wirst, aber nicht unmittelbar vor einem wichtigen Flug.
-- Nutze den Akkustand, den die App oder der Hersteller verlangt, und halte Strom und Kabel die ganze Zeit stabil.
-- Aktualisiere Fluggerät, Fernsteuerung und App zusammen, wenn du dazu aufgefordert wirst.
-- Prüfe nach dem Update Return-to-Home, Aktion bei Signalverlust, Grenzen und Hinderniserkennung.
-- Kalibriere nur so, wie es die App oder die Versionshinweise vorgeben, und mach dann einen kurzen Testflug.
-- Wenn etwas schiefgeht, halte an und nutze die Wiederherstellungsseite oder den Support des Herstellers.
-
-## Häufige Fragen
-
-### Sollte ich immer die neueste Firmware installieren?
-
-Das Handbuch von DJI empfiehlt, bei jeder Aufforderung zu aktualisieren. Zeitpunkt und Tests liegen bei dir – vermeide also den Tag vor einem wichtigen Flug.
-
-### Welcher Akkustand ist nötig?
-
-Das hängt vom Modell ab, und die von uns geprüften Quellen nennen keinen. Folge der App und den Hinweisen des Herstellers für dein Fluggerät.
-
-### Kann ein Update meine Einstellungen verändern?
-
-Es kann Standardwerte ändern oder Optionen hinzufügen – prüfe deine Sicherheitseinstellungen deshalb nach jedem Update.
-
-### Was, wenn das Update hängen bleibt?
-
-Versuche es nicht blind erneut. Nutze das Wiederherstellungsverfahren des Herstellers für dein Modell oder kontaktiere den Support.
-
-## Quellen und weiterführende Links
+## Herstellerseiten und weiterführende Beiträge
 
 - [DJI — Support für die Mini 4 Pro](https://www.dji.com/support/product/mini-4-pro)
-- [DJI — Downloads und Handbücher zur Mini 4 Pro](https://www.dji.com/downloads/products/mini-4-pro)
-- [DJI — Download der App DJI Fly](https://www.dji.com/downloads/djiapp/dji-fly)
-- Mehr auf dieser Seite: [Kompasskalibrierung und magnetische Störungen](/de/guides/compass-calibration-and-magnetic-interference) und [Tipps zu Pflege und Lebensdauer von Drohnenakkus](/de/guides/drone-battery-care-and-lifespan-tips)
+- [DJI — Downloads und Handbücher der Mini 4 Pro](https://www.dji.com/downloads/products/mini-4-pro)
+- [DJI — Download der DJI-Fly-App](https://www.dji.com/downloads/djiapp/dji-fly)
+- Zum Zustand des Akkus: [Pflege und Lebensdauer von Drohnenakkus](/de/guides/drone-battery-care-and-lifespan-tips)

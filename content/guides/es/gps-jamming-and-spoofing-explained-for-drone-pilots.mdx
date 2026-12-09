@@ -3,7 +3,7 @@ title: "Interferencia y suplantación GPS explicadas para pilotos"
 metaTitle: "Interferencia y suplantación GPS para pilotos"
 description: "La diferencia entre una señal GPS bloqueada y una falsificada, y por qué tratarlas igual puede llevar tu dron a un lugar que nunca le indicaste."
 publishedAt: "2026-09-23"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["gps", "jamming", "spoofing", "security"]
 category: "space-weather-gps"
 image: "/guides/images/gps-jamming-and-spoofing-explained-for-drone-pilots.webp"
@@ -11,83 +11,55 @@ imageCredit: "Chris Cordes"
 imageCreditUrl: "https://unsplash.com/@4x4_touring?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Si tu dron pierde de pronto la señal GPS cerca de un aeropuerto, una instalación militar o un lugar con seguridad reforzada, lo natural es sospechar de un fallo del satélite o del software. A veces la causa es una interferencia deliberada. La inhibición (jamming) y la suplantación (spoofing) del GPS se dirigen contra el receptor a propósito, a diferencia de un pico del índice Kp o de un rebote en un edificio cercano, así que el modo de fallo es distinto y la respuesta correcta también.
+El mapa de la app dice que el dron está sobre el camino, pero lo ves derivar hacia los árboles mientras el indicador sigue en verde. Cuando pasa algo así cerca de una zona de conflicto, sobre todo, la causa puede ser una interferencia deliberada del GNSS, y hay dos variantes con efectos muy distintos: el inhibidor (jamming) niega la señal, el engaño (spoofing) la falsifica.
 
-## Puntos clave
+## Negar la señal o fingirla
 
-- La inhibición niega la señal: el receptor no puede adquirir ni seguir los satélites. La suplantación la falsifica: señales falsas parecidas a las GNSS pueden hacer que el receptor calcule una posición errónea.
-- La guía de recursos de la FAA enumera como indicios de inhibición los mensajes de fallo GNSS, y como indicios de suplantación el desacuerdo entre sistemas de navegación, velocidades sobre el suelo anormales y saltos bruscos de posición.
-- EASA indica que la suplantación implica más riesgo para la seguridad que la inhibición, porque se reconoce más tarde. Menciona como zonas afectadas los alrededores de zonas de conflicto o de riesgo geopolítico, entre ellas partes del Mediterráneo, el mar Negro, Oriente Medio, el Báltico y el Ártico.
-- El retorno a casa (RTH) depende de la posición GNSS. Si sospechas interferencia, vuela a la vista y aterriza manualmente en lugar de confiar en la automatización.
-- Según GPS.gov, el uso de inhibidores de GPS está prohibido por la ley federal de Estados Unidos. Las normas de otros países son distintas.
+La guía de recursos sobre interferencias GNSS de la FAA, escrita para la aviación, define el jamming como emisiones que no imitan las señales GNSS pero interfieren en la capacidad del receptor para adquirirlas y seguirlas: el resultado es una denegación de la señal. El spoofing es la emisión de señales parecidas a las GNSS que un receptor puede seguir junto con las reales, o en su lugar, y que pueden dar datos falsos de posición y de hora. La EASA usa definiciones parecidas en su boletín de información de seguridad sobre interrupciones y alteraciones del GNSS, y añade que el spoofing conlleva más riesgo para la seguridad que el jamming porque se reconoce más tarde.
 
-## La inhibición niega la señal; la suplantación la falsifica
+Esos documentos se escribieron para aeronaves tripuladas, pero la física es la misma para el receptor de un dron. Cómo reaccione tu aparato depende del fabricante y del modelo, así que mira en el manual qué hace cuando pierde el posicionamiento por satélite.
 
-La guía de recursos sobre interferencias GNSS de la FAA, escrita para la aviación, define la inhibición como emisiones que no imitan señales GNSS pero interfieren con la capacidad del receptor para adquirirlas y seguirlas. El resultado es la denegación de la señal. La suplantación es la emisión de señales parecidas a las GNSS que un receptor puede seguir junto con las reales o en su lugar, con lo que puede recibir datos falsos de posición y hora. EASA usa definiciones similares en su Boletín de Información de Seguridad sobre interrupciones y alteraciones del GNSS, y añade que la suplantación implica más riesgo para la seguridad que la inhibición porque las tripulaciones la reconocen más tarde.
+## Cómo se distingue de otras causas
 
-Esos documentos se escribieron para aeronaves tripuladas, pero la física es la misma para el receptor de un dron. La reacción de cada dron depende del fabricante y del modelo, así que consulta en tu manual qué hace la aeronave cuando pierde el posicionamiento por satélite.
-
-## En qué se diferencia del clima espacial y de la multitrayectoria
-
-| Causa | Escala | Cuándo | Qué puedes ver |
+| Causa | Escala | Cuándo aparece | Qué puedes ver |
 |---|---|---|---|
-| Clima espacial | Región amplia | Ligado a una tormenta o, cerca del ecuador, a la tarde-noche local | Precisión degradada o pérdida de enlace para muchos usuarios |
-| Multitrayectoria | Un punto cerca de reflectores | Cualquier día | Deriva repetible en el mismo lugar |
-| Inhibición | Alrededor de un transmisor | Puede aparecer y desaparecer de golpe | GPS perdido, avisos en pantalla |
-| Suplantación | Alrededor de un transmisor | Puede aparecer y desaparecer de golpe | Posición que parece válida pero es errónea o incoherente |
+| Clima espacial | Región amplia | Ligado a una ventana de tormenta o, cerca del ecuador, a la tarde local | Precisión degradada o pérdida de fijación para mucha gente |
+| Multitrayecto | Un punto junto a superficies reflectantes | Cualquier día | Deriva repetible en el mismo sitio |
+| Jamming | Alrededor de un transmisor | Puede aparecer y desaparecer de golpe | GPS perdido y avisos en pantalla |
+| Spoofing | Alrededor de un transmisor | Puede aparecer y desaparecer de golpe | Una posición que parece válida pero es errónea o incoherente |
 
-El patrón que hay que vigilar es la brusquedad y la incoherencia. La degradación por clima espacial es amplia y está ligada a una ventana de tormenta, como se explica en [cómo afecta el índice Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability). La multitrayectoria está fijada a un punto físico, como en [el error de multitrayectoria explicado](/es/guides/gps-multipath-error-explained-for-drone-pilots). La interferencia de un transmisor es local a ese transmisor y no está ligada a los datos de clima espacial.
+Lo que debe alertarte es lo brusco y la discordancia. La degradación por clima espacial es amplia y está atada a una ventana de tormenta, como explica [cómo afecta el índice Kp a la fiabilidad del GPS y de la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability). El multitrayecto se queda clavado en un punto físico, como en [el error de multitrayecto del GPS](/es/guides/gps-multipath-error-explained-for-drone-pilots). La interferencia de un transmisor es local a ese transmisor y no guarda relación con los datos de clima espacial.
 
-## Qué señales busca la guía de aviación
+## Qué dice la guía de aviación que se mire
 
-La guía de la FAA separa los indicios. Para la inhibición enumera mensajes de fallo GNSS en las pantallas de vuelo y la pérdida de funciones ADS-B y de enlace de datos. Para la suplantación, que califica de más insidiosa, enumera saltos de posición de varias millas en segundos, desacuerdo entre sistemas de navegación, indicaciones anormales de velocidad sobre el suelo y de viento, cambios en la hora del reloj y desvíos bruscos del rumbo del piloto automático. Un dron pequeño tiene menos instrumentos que comparar, así que la misma idea se traduce en un hábito sencillo: compara lo que dice la aplicación con lo que ves.
+La guía de la FAA separa los indicios. Del jamming cita los mensajes de fallo GNSS en las pantallas de vuelo y la pérdida de ADS-B y de funciones de enlace de datos. Del spoofing, al que llama más insidioso, cita saltos de posición de varias millas en segundos, discordancia entre sistemas de navegación, velocidad sobre el suelo e indicaciones de viento anormales, cambios en la hora del reloj y desviaciones bruscas de rumbo del piloto automático. Un dron pequeño tiene menos instrumentos que comparar, y por eso la idea se convierte en un hábito sencillo: contrasta lo que dice la app con lo que ves. ¿El marcador de la aeronave en el mapa coincide con dónde está el dron en el cielo? ¿Responde a los mandos como siempre o se desvía en una dirección inesperada mientras la app asegura una fijación fuerte? ¿Saltó de golpe el punto de origen o la posición en el mapa? ¿Otros dispositivos cercanos, como un móvil, muestran también posiciones raras?
 
-- ¿La marca de la aeronave en el mapa coincide con el lugar donde está el dron en el cielo?
-- ¿Responde el dron a las órdenes como de costumbre, o deriva en una dirección inesperada mientras la aplicación indica un enlace fuerte?
-- ¿Saltó de golpe el punto de origen o la posición en el mapa?
-- ¿Muestran posiciones raras otros dispositivos cercanos, como un teléfono?
+## Dónde se ha notificado
 
-## Dónde se han notificado interferencias
+El boletín de la EASA nombra zonas alrededor de áreas de conflicto o de riesgo geopolítico, entre ellas el Mediterráneo sur y oriental, el mar Negro, Oriente Medio, el mar Báltico y el Ártico, y remite a su web para la lista autorizada de regiones de información de vuelo afectadas. La lista cambia: usa la oficial vigente y no un recuerdo fijo. Para los vuelos con dron, el uso práctico es de planificación: si viajas a una región así, cuenta con que el GNSS pueda degradarse y consulta las normas y avisos locales antes de volar.
 
-El boletín de EASA menciona zonas alrededor de áreas de conflicto o de riesgo geopolítico, entre ellas el sur y el este del Mediterráneo, el mar Negro, Oriente Medio, el Báltico y el Ártico, y remite a su sitio web para la lista oficial de regiones de información de vuelo afectadas. La lista cambia, así que usa la oficial vigente en lugar de fiarte de un recuerdo fijo. Para los vuelos de dron, el uso práctico de esta información es la planificación: si viajas a una de esas regiones, cuenta con la posibilidad de un GNSS degradado y consulta las normas y avisos locales antes de volar.
+## Si sospechas que te interfieren
 
-## Errores comunes
+Si la fijación cae de golpe, sin degradación gradual previa, mantén la calma, no pierdas el dron de vista y pasa a un modo manual o de actitud si tu aeronave lo ofrece; la secuencia de vuelo está en [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak). Si lo que ves no coincide con la posición de la pantalla, fíate de tus ojos, pilota a mano y aterriza en el punto seguro más cercano. Antes de volar cerca de aeropuertos u otros lugares sensibles, consulta los avisos publicados (mira la guía de [NOTAM](/es/guides/notam-explained)). Si tu dron tiene posicionamiento visual u otra referencia secundaria, déjalo activado como comprobación extra. Y al aterrizar, anota lugar y hora: la guía de la FAA pide a los pilotos de aeronaves que notifiquen anomalías, y GPS.gov dice que en EE. UU. una sospecha de jamming puede denunciarse ante la FCC. Pregunta a tu autoridad local cómo deben notificar la interferencia los pilotos de drones.
 
-- Fiarse del estado GPS que muestra la pantalla antes que del comportamiento de la aeronave. Una señal falsa puede parecer tan sana como una real.
-- Confiar en el retorno a casa cuando se sospecha interferencia. La documentación de DJI sobre Return to Home enumera una señal GPS fuerte y un punto de origen registrado correctamente como condiciones previas del RTH de seguridad, así que una posición dudosa hace poco fiable el regreso automático. Esto varía según el fabricante y el modelo.
-- Suponer que un Kp tranquilo significa que el GPS es seguro. La interferencia no tiene nada que ver con el clima espacial.
-- Ignorar los avisos escritos. La guía de la FAA recomienda consultar los NOTAM de zonas con interferencias en la planificación previa.
+## Errores fáciles
 
-## Qué hacer si sospechas inhibición o suplantación
+Fiarse del estado de GPS en pantalla más que del comportamiento de la aeronave (una señal falsa puede parecer tan sana como una real); confiar en el retorno al punto de origen cuando se sospecha interferencia (la documentación de DJI lista una señal GPS fuerte y un punto de origen registrado como condiciones previas del RTH de seguridad, así que con una posición dudosa el regreso automático no es fiable; varía por fabricante y modelo); suponer que un Kp tranquilo garantiza un GPS seguro, cuando la interferencia nada tiene que ver con el clima espacial; e ignorar los avisos escritos, porque la guía de la FAA recomienda mirar los NOTAM de zonas de interferencia al planificar.
 
-- Si el enlace se pierde de golpe, sin degradación gradual previa, mantén la calma, no pierdas el dron de vista y pasa a un modo manual o de actitud si tu aeronave lo ofrece. En [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak) tienes la secuencia de vuelo.
-- Si lo que ves no coincide con la posición en pantalla, fíate de tus ojos, pilota a mano y aterriza en el punto seguro más cercano.
-- Antes de volar cerca de aeropuertos u otros lugares sensibles, consulta los avisos publicados; mira la guía sobre los [NOTAM](/es/guides/notam-explained).
-- Mantén activo el posicionamiento visual u otra referencia secundaria si tu dron la tiene, como comprobación adicional.
-- Tras aterrizar, anota el lugar y la hora. La guía de la FAA pide a los pilotos de aeronaves que notifiquen las anomalías, y GPS.gov indica que en EE. UU. la sospecha de inhibición puede comunicarse mediante una queja a la FCC. Pregunta a tu autoridad local cómo deben notificar las interferencias los pilotos de dron.
+## Cuatro dudas sobre la interferencia
 
-## Preguntas frecuentes
+**¿Es legal el jamming de GPS?** En Estados Unidos, GPS.gov indica que la ley federal prohíbe operar, comercializar o vender equipos de interferencia que perturben comunicaciones de radio autorizadas, incluido el GPS. Otros países tienen sus normas: consulta con tu regulador nacional.
 
-### ¿Es legal inhibir el GPS?
+**¿Distingo el spoofing de un error normal de GPS?** No solo por el número de satélites. Busca discordancias: la aeronave se comporta distinto de lo que dice la pantalla, la posición en el mapa salta o el marcador no coincide con lo que ves en el cielo.
 
-En Estados Unidos, GPS.gov afirma que la ley federal prohíbe operar, comercializar o vender equipos inhibidores que interfieran con comunicaciones de radio autorizadas, incluido el GPS. Otros países tienen sus propias normas, así que consulta a tu regulador nacional.
+**¿Me salvará el retorno al punto de origen?** No de forma fiable. El RTH depende de la posición GNSS, y el manual del DJI Mini 4K dice que la aeronave no puede regresar si la señal GPS es débil o no está disponible. El comportamiento cambia según el modelo: lee tu manual.
 
-### ¿Puedo distinguir la suplantación de un error normal de GPS?
+**¿Es frecuente cerca de aeropuertos?** Depende del lugar. La EASA y la FAA publican guías porque la interferencia es un problema reconocido para las aeronaves, y la FAA aconseja consultar los NOTAM de zonas de interferencia. Revisa los avisos de tu zona antes de volar.
 
-No solo por el número de satélites. Busca incoherencias: la aeronave se comporta distinto de lo que indica la pantalla, la posición en el mapa salta o la marca no coincide con lo que ves en el cielo.
-
-### ¿Me salvará el retorno a casa?
-
-No de forma fiable. El RTH depende de la posición GNSS, y el manual del DJI Mini 4K dice que la aeronave no puede volver si la señal GPS es débil o no está disponible. El comportamiento varía según el modelo, así que lee tu propio manual.
-
-### ¿Son comunes las interferencias cerca de aeropuertos?
-
-Depende del lugar. EASA y la FAA publican guías porque la interferencia es un problema reconocido para las aeronaves, y la FAA aconseja consultar los NOTAM de zonas con interferencias. Revisa los avisos de tu zona antes de volar.
-
-## Fuentes y lecturas recomendadas
+## Documentos citados
 
 - [FAA — GNSS Interference Resource Guide](https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs410/GNSS/GPS_GNSS_Interference_Resource_Guide.pdf)
-- [EASA — Safety Information Bulletin 2022-02 on GNSS outages and alterations](https://ad.easa.europa.eu/blob/EASA_SIB_2022_02R4.pdf/SIB_2022-02R4_1)
+- [EASA — Safety Information Bulletin 2022-02 sobre interrupciones y alteraciones del GNSS](https://ad.easa.europa.eu/blob/EASA_SIB_2022_02R4.pdf/SIB_2022-02R4_1)
 - [GPS.gov — GPS Jamming](https://archive.gps.gov/spectrum/jamming/)
 - [DJI — Drone RTH Logic](https://repair.dji.com/help/content?customId=en-us03400006776&spaceId=34&re=US&lang=en&documentType=artical&paperDocType=paper)
-- [DJI — DJI Mini 4K User Manual](https://dl.djicdn.com/downloads/DJI_Mini_4K/DJI_Mini_4K_User_Manual_v1.0_EN.pdf)
+- [DJI — Manual de usuario del DJI Mini 4K](https://dl.djicdn.com/downloads/DJI_Mini_4K/DJI_Mini_4K_User_Manual_v1.0_EN.pdf)
