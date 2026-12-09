@@ -2,7 +2,7 @@
 title: "Return-to-Home-Einstellungen erklärt"
 description: "Wie Return-to-Home bei DJI-Drohnen wie der Mini 4 Pro funktioniert: drei Auslöser, RTH-Höhe, Home-Point, niedriger Akku, Signalverlust und Starts vom Boot."
 publishedAt: "2026-09-19"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 tags: ["return-to-home", "rth", "safety", "gps"]
 category: "gear-flight-tips"
 image: "/guides/images/return-to-home-settings-explained.webp"
@@ -10,73 +10,65 @@ imageCredit: "Erik Mclean"
 imageCreditUrl: "https://unsplash.com/@introspectivedsgn?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Return-to-Home (RTH), die automatische Rückkehr zum Startpunkt, bringt deine Drohne nicht auf magische Weise zurück. Sie bringt sie so zurück, wie du sie eingestellt hast. Liegt die eingestellte Höhe unter einem Hindernis auf dem Weg oder ist der Home Point falsch, kann RTH genau das Problem erzeugen, das es lösen sollte. Dieser Leitfaden nutzt das Benutzerhandbuch der DJI Mini 4 Pro als Hauptquelle und vermerkt, wo ein Verhalten für dieses Fluggerät spezifisch ist. Andere Modelle und Marken unterscheiden sich – lies also dein eigenes Handbuch.
+Return-to-Home (RTH) holt deine Drohne nicht durch Zauberei zurück, sondern genau so, wie du es eingestellt hast. Liegt die eingestellte Höhe unter einem Hindernis auf dem Weg oder stimmt der Home-Point nicht, kann RTH das Problem erst erzeugen, das es lösen soll. Dieser Leitfaden stützt sich auf das Benutzerhandbuch der DJI Mini 4 Pro und vermerkt, wo etwas nur für dieses Gerät gilt. Andere Modelle und Marken unterscheiden sich, lies also das Handbuch deines Geräts.
 
-## Das Wichtigste in Kürze
+## Die Checkliste zuerst
 
-- Bei der Mini 4 Pro kann RTH auf drei Arten starten: Du löst es aus, der Akku ist niedrig, oder das Steuersignal zwischen Fernsteuerung und Fluggerät geht verloren.
-- Das Handbuch weist an, vor dem Start eine passende maximale Flughöhe und RTH-Höhe einzustellen. Die RTH-Höhe sollte höher sein als alle Hindernisse im Flugbereich.
-- Die erste Position, an der das Fluggerät ein starkes oder mittleres GNSS-Signal (Satellitenortung) erhält, wird als standardmäßiger Home Point gespeichert. Ein schwaches Signal aktualisiert den Home Point nicht.
-- Bei Signalverlust kannst du in den Sicherheitseinstellungen RTH, Landung oder Schweben wählen. Failsafe-RTH startet, wenn das Signal mehr als sechs Sekunden verloren war, der Home Point registriert ist und der Kompass normal funktioniert.
-- Das Handbuch sagt, du sollst nicht von bewegten Objekten wie Autos, Schiffen und Flugzeugen starten.
+1. Stelle maximale Höhe und RTH-Höhe für den Flugplatz vor dem Start ein und denke dabei an das höchste Hindernis.
+2. Warte, bis der Home-Point gespeichert ist, und bestätige das in der App.
+3. Wähle die Aktion bei Signalverlust bewusst: RTH, Landen oder Schweben.
+4. Beachte: Eine Warnung bei niedrigem Akku lässt sich abbrechen, die letzte automatische Landung nicht.
+5. Starte nicht von bewegten Fahrzeugen, Booten oder Luftfahrzeugen.
+6. Lies das Handbuch deines eigenen Modells, denn das Verhalten ist verschieden, und bleibe in Sichtweite.
 
-## Die drei Arten, wie RTH startet
+Wer dazu noch Übung braucht, findet im Leitfaden [Drohnenfliegen für Anfänger: Üben Schritt für Schritt](/de/guides/beginner-drone-flying-practice-step-by-step) eine sinnvolle Reihenfolge. Und weil jeder Rückflug Akku kostet, lohnt ein Blick auf [So verlängerst du die Flugzeit deiner Drohne](/de/guides/how-to-extend-drone-flight-time).
 
-Laut Handbuch kann RTH vom Piloten, durch einen niedrigen Akku oder durch den Verlust des Steuersignals gestartet werden. Hast du es selbst ausgelöst, kannst du es in der Regel mit der RTH-Taste oder der Pausetaste an der Fernsteuerung abbrechen. Bei niedrigem Akku schätzt das Fluggerät anhand von Position, Umgebung und Geschwindigkeit ab, ob die Restladung für den Heimweg reicht, und zeigt in DJI Fly eine Warnung an. Unternimmst du nichts, kehrt es nach einem Countdown automatisch zurück. Das Handbuch warnt, dass ein Abbruch nach der Warnung zu wenig Akku für eine sichere Landung übrig lassen kann. Reicht der Akku nur noch, um von der aktuellen Höhe abzusteigen, landet das Fluggerät automatisch; diese Landung lässt sich nicht abbrechen, du kannst aber weiterhin horizontal steuern und die Sinkrate beeinflussen. Weil sich das Verhalten je nach Modell unterscheidet, nimm nicht an, dass dein Fluggerät genauso funktioniert.
+## Wer RTH auslöst: drei Wege im Vergleich
 
-## Die RTH-Höhe musst du selbst festlegen
+Laut Handbuch kann RTH vom Piloten, vom niedrigen Akkustand oder vom Verlust des Steuersignals gestartet werden.
 
-Das Handbuch weist an, vor dem Flug eine passende RTH-Höhe einzustellen, und führt sie in seiner Checkliste vor dem Flug auf. Einen Standardwert nennt es in den Teilen, die wir lesen konnten, nicht, und ein Leitfaden eines Drittanbieters für dasselbe Fluggerät sagt nur, die RTH-Höhe solle höher sein als alle Hindernisse im Flugbereich. Daraus folgt die praktische Regel: Finde das höchste Hindernis auf deiner Route, etwa Bäume, Gebäude, Türme oder das Deck einer Brücke, und stelle die RTH-Höhe darüber ein, mit einer Reserve, die du für den Ort selbst festlegst. Prüfe diesen Wert vor jedem Flug, denn es ist leicht, eine Einstellung vom letzten Ort stehen zu lassen. Nimm nicht an, dass eine Zahl von dieser Seite oder aus einem Forum für dein Fluggerät stimmt.
+| Auslöser | Was passiert | Abbrechen? |
+|---|---|---|
+| Du selbst | Das Gerät fliegt zurück | Meist mit der RTH-Taste oder der Pausentaste am Controller |
+| Niedriger Akku | Das Gerät schätzt anhand von Position, Umgebung und Geschwindigkeit, ob die Restladung bis nach Hause reicht, und zeigt in DJI Fly eine Warnung. Ohne Eingriff kehrt es nach einem Countdown automatisch zurück | Ja, aber laut Handbuch kann ein Abbruch nach der Warnung zu wenig Akku für eine sichere Landung lassen |
+| Signalverlust | Je nach Einstellung RTH, Landen oder Schweben | Hängt von der gewählten Aktion ab |
 
-## Aufzeichnung des Home Points
+Reicht der Akku nur noch, um aus der aktuellen Höhe abzusteigen, landet das Gerät automatisch. Diese Landung lässt sich nicht abbrechen, du kannst aber weiter horizontal steuern und die Sinkrate beeinflussen. Weil sich das Verhalten je nach Modell unterscheidet, geh nicht davon aus, dass dein Gerät genauso arbeitet.
 
-Das Handbuch der Mini 4 Pro besagt, dass die erste Position, an der das Fluggerät ein starkes oder mittelstarkes GNSS-Signal empfängt, angezeigt durch ein weißes Symbol, als standardmäßiger Home Point gespeichert wird. Er kann vor dem Start aktualisiert werden, wenn ein neues starkes oder mittleres Signal empfangen wird, und wird bei schwachem Signal nicht aktualisiert. Du kannst ihn auch manuell in den Sicherheitseinstellungen aktualisieren. Warte, bis die App anzeigt, dass der Home Point aufgezeichnet wurde, bevor du startest, und prüfe ihn erneut, wenn du zu einer anderen Startstelle wechselst. Der Leitfaden des Drittanbieters vermerkt, dass der Pilot eine Sprachansage hört, wenn der Home Point aktualisiert wird.
+## Die RTH-Höhe musst du selbst wählen
 
-## Signalverlust
+Das Handbuch verlangt, vor dem Flug eine passende RTH-Höhe einzustellen, und führt sie in seiner Vorflug-Checkliste auf. In den Abschnitten, die wir lesen konnten, nennt es keinen Standardwert, und eine Drittanbieter-Anleitung für dasselbe Gerät sagt nur, die RTH-Höhe solle über allen Hindernissen im Flugbereich liegen. Daraus folgt die Praxisregel: Suche das höchste Hindernis auf deiner Strecke, etwa Bäume, Gebäude, Türme oder die Fahrbahn einer Brücke, und setze die RTH-Höhe darüber, mit einem Puffer, den du je nach Ort selbst festlegst. Prüfe den Wert vor jedem Flug, denn eine Einstellung vom vorigen Ort bleibt leicht stehen. Übernimm keine Zahl von dieser Seite oder aus einem Forum als richtig für dein Gerät.
 
-In den Sicherheitseinstellungen legst du fest, was das Fluggerät bei Verlust des Steuersignals tut: RTH, Landung oder Schweben. Ist RTH eingestellt, der Home Point registriert und funktioniert der Kompass normal, startet Failsafe-RTH, wenn das Signal mehr als sechs Sekunden verloren war. Bei wenig Licht fliegt das Fluggerät laut demselben Drittanbieter-Leitfaden nach dem Failsafe-RTH 50 Meter rückwärts, und die Hinderniserkennung ist nicht verfügbar – die von dir eingestellte Höhe ist dann noch wichtiger. Überlege dir vor dem Flug, welche Aktion zu deinem Ort passt. Über Wasser, Wald oder Menschenansammlungen kann die richtige Wahl anders ausfallen.
+## Home-Point: wo er gespeichert wird
+
+Laut Handbuch der Mini 4 Pro wird der erste Ort, an dem das Gerät ein starkes oder mäßig starkes GNSS-Signal empfängt (weißes Symbol), als Standard-Home-Point gespeichert. Er kann vor dem Start aktualisiert werden, wenn ein neues starkes oder mäßiges Signal eingeht, und bleibt unverändert, wenn das Signal schwach ist. Du kannst ihn auch manuell in den Sicherheitseinstellungen aktualisieren. Warte vor dem Start, bis die App zeigt, dass der Home-Point erfasst ist, und prüfe ihn erneut, wenn du den Startplatz wechselst. Die Drittanbieter-Anleitung vermerkt, dass der Pilot beim Aktualisieren des Home-Points eine Sprachansage hört.
+
+## Wenn das Signal abreißt
+
+In den Sicherheitseinstellungen legst du fest, was das Gerät bei Verlust des Controller-Signals tut: RTH, Landen oder Schweben. Steht es auf RTH, ist der Home-Point erfasst und arbeitet der Kompass normal, startet das Fail-safe-RTH, nachdem das Signal länger als sechs Sekunden verloren war. Bei wenig Licht fliegt das Gerät laut derselben Anleitung nach dem Fail-safe-RTH 50 Meter rückwärts, und die Hinderniserkennung steht nicht zur Verfügung; die eingestellte Höhe zählt dann noch mehr. Überlege dir vor dem Flug, welche Aktion zu deinem Platz passt. Über Wasser, Wald oder bewohntem Gebiet kann die richtige Wahl anders ausfallen.
 
 ## Nicht von bewegten Objekten starten
 
-Das Handbuch sagt, du sollst nicht von bewegten Objekten wie Autos, Schiffen und Flugzeugen starten. Die Begründung ist leicht nachzuvollziehen: RTH fliegt zum aufgezeichneten Punkt, und ein Boot oder Fahrzeug ist längst weitergefahren, wenn RTH startet. Ist ein Flug von einer bewegten Plattform nicht zu vermeiden, lies zuerst das Handbuch deines Modells und plane eine manuelle Rückkehr.
+Das Handbuch sagt, nicht von bewegten Objekten wie Autos, Schiffen und Flugzeugen zu starten. Der Grund liegt nahe: RTH fliegt zum gespeicherten Punkt, und ein Boot oder Fahrzeug ist weitergezogen, bis RTH beginnt. Ist ein Flug von einer beweglichen Plattform unvermeidlich, lies zuerst das Handbuch deines Modells und plane eine manuelle Rückkehr.
 
 ## GPS-Genauigkeit und Weltraumwetter
 
-RTH hängt von der Satellitenortung ab. Ist die GNSS-Qualität schlecht, sind Home Point und Rückflugweg weniger zuverlässig. Prüfe vor dem Flug den Kp-Index und den Satellitenstatus in der App, wie in unserem [Kp-Index-Leitfaden](/de/guides/what-is-the-kp-index) beschrieben, und halte einen Plan für die manuelle Rückkehr bereit.
+RTH hängt von der Satellitenortung ab. Bei schlechter GNSS-Qualität sind Home-Point und Rückweg weniger verlässlich. Prüfe vor dem Flug den Kp-Index und den Satellitenstatus in der App, wie in unserem [Kp-Index-Leitfaden](/de/guides/what-is-the-kp-index) beschrieben, und halte einen manuellen Rückflugplan bereit.
 
-## Praktische Checkliste
+## Kurz gefragt
 
-- Stelle vor dem Start die maximale Flughöhe und die RTH-Höhe für den Ort ein, mit dem höchsten Hindernis im Blick.
-- Warte, bis der Home Point aufgezeichnet ist, und bestätige ihn in der App.
-- Wähle die Aktion bei Signalverlust bewusst: RTH, Landung oder Schweben.
-- Wisse, dass sich eine Warnung bei niedrigem Akku abbrechen lässt, die abschließende automatische Landung aber nicht.
-- Starte nicht von fahrenden Fahrzeugen, Booten oder Flugzeugen.
-- Lies das Handbuch deines eigenen Modells, denn das Verhalten ist unterschiedlich, und halte Sichtkontakt.
+**Wie hoch ist die Standard-RTH-Höhe?** Die lesbaren Handbuchstellen nennen sie nicht. Sieh in den Einstellungen deines Geräts nach und stelle den Wert selbst ein.
 
-Wer die RTH-Höhe zum ersten Mal einstellt, übt sinnvollerweise zuerst in ruhiger Umgebung; die [Übungsreihenfolge für neue Piloten](/de/guides/beginner-drone-flying-practice-step-by-step) beschreibt den Weg vom sicheren Ort bis zu neuen Fähigkeiten. Wie die Rückkehr den Akku belastet, steht im Beitrag über [mehr Flugzeit durch Reserve und ruhiges Fliegen](/de/guides/how-to-extend-drone-flight-time).
+**Wann kehrt das Gerät von selbst zurück?** Wenn du RTH auslöst, wenn der Akku niedrig ist und du nach dem Countdown nicht eingreifst, und bei Verlust des Steuersignals, je nach der von dir gewählten Aktion.
 
-## Häufige Fragen
+**Kann ich RTH abbrechen?** Bei vom Piloten ausgelöstem und bei Niedrig-Akku-RTH kannst du laut Handbuch mit der RTH- oder Pausentaste abbrechen. Die letzte automatische Landung lässt sich nicht abbrechen.
 
-### Wie hoch ist die standardmäßige RTH-Höhe?
-
-Die Handbuchstellen, die wir lesen konnten, nennen sie nicht. Sieh also in den Einstellungen deines eigenen Fluggeräts nach und lege den Wert selbst fest.
-
-### Wann kehrt das Fluggerät von selbst zurück?
-
-Wenn der Pilot RTH auslöst, wenn der Akku niedrig ist und nach dem Countdown nichts unternommen wird, und wenn das Steuersignal verloren geht – je nachdem, welche Aktion bei Signalverlust du eingestellt hast.
-
-### Kann ich RTH abbrechen?
-
-Bei vom Piloten ausgelöstem RTH und RTH wegen niedrigen Akkus kannst du laut Handbuch mit der RTH- oder der Pausetaste abbrechen. Die abschließende automatische Landung lässt sich nicht abbrechen.
-
-### Reicht RTH allein aus?
-
-Nein. Es ist eine Absicherung. Behalte das Fluggerät im Blick und plane eine manuelle Rückkehr.
+**Reicht RTH allein?** Nein. Es ist ein Backup. Behalte das Gerät im Blick und plane eine manuelle Rückkehr.
 
 ## Quellen und weiterführende Links
 
-- [DJI — Downloads und Handbücher zur Mini 4 Pro](https://www.dji.com/downloads/products/mini-4-pro)
-- [DJI — Benutzerhandbuch der Mini 4 Pro, niederländische Ausgabe (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_NL.pdf)
-- [DJI — Benutzerhandbuch der Mini 4 Pro, portugiesische Ausgabe (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_PT.pdf)
-- [Heliguy — So nutzt du Smart RTH bei der DJI Mini 4 Pro](https://www.heliguy.com/blogs/knowledge-base/how-to-use-smart-rth-on-the-dji-mini-4-pro-drone/)
-- Mehr auf dieser Seite: [Kompasskalibrierung und magnetische Störungen](/de/guides/compass-calibration-and-magnetic-interference) und [Was tun bei schwachem GPS-Signal der Drohne](/de/guides/what-to-do-when-drone-gps-signal-is-weak)
+- [DJI — Mini 4 Pro downloads and user manuals](https://www.dji.com/downloads/products/mini-4-pro)
+- [DJI — Mini 4 Pro user manual, Dutch edition (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_NL.pdf)
+- [DJI — Mini 4 Pro user manual, Portuguese edition (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_PT.pdf)
+- [Heliguy — How to use Smart RTH on the DJI Mini 4 Pro](https://www.heliguy.com/blogs/knowledge-base/how-to-use-smart-rth-on-the-dji-mini-4-pro-drone/)
+- Dazu auf dieser Seite: [Kompasskalibrierung und magnetische Störungen](/de/guides/compass-calibration-and-magnetic-interference) und [Was tun, wenn das GPS-Signal deiner Drohne schwach ist](/de/guides/what-to-do-when-drone-gps-signal-is-weak)

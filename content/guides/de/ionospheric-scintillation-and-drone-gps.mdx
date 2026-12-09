@@ -2,7 +2,7 @@
 title: "Ionosphärische Szintillation und Drohnen-GPS"
 description: "Warum GPS nach Sonnenuntergang am Äquator oder bei Stürmen in hohen Breiten die Fixierung verlieren kann und wie sich Szintillation von Störungen unterscheidet."
 publishedAt: "2026-09-07"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["ionosphere", "scintillation", "gps", "space-weather"]
 category: "space-weather-gps"
 image: "/guides/images/ionospheric-scintillation-and-drone-gps.webp"
@@ -10,76 +10,60 @@ imageCredit: "Kevin Stadnyk"
 imageCreditUrl: "https://unsplash.com/@obruta?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Stellen Sie sich vor, Sie fliegen eine Vermessungsmission in einem Land niedriger Breiten eine Stunde nach Sonnenuntergang, und das GPS Ihrer Drohne verliert alle paar Minuten die Verbindung, obwohl der Kp-Index des Tages nie über 3 stieg. Das könnte ionosphärische Szintillation sein: eine schnelle, kleinräumige Störung, die sich völlig anders verhält als die großräumigen, langsamen geomagnetischen Stürme, auf die sich die meisten Wetterhinweise für Drohnenpiloten stützen.
+Sie fliegen eine Vermessungsmission in einem Land niedriger Breiten, eine Stunde nach Sonnenuntergang, und das GPS Ihrer Drohne verliert alle paar Minuten die Fixierung, obwohl der Kp-Index des Tages nie über 3 stieg. Das kann ionosphärische Szintillation sein: eine schnelle, kleinräumige Störung, die sich völlig anders verhält als die breiten, langsamen geomagnetischen Stürme, auf denen die meisten Wetterhinweise für Drohnen beruhen.
 
-## Das Wichtigste in Kürze
+## Zuerst die Antworten
 
-- Szintillation ist eine schnelle Schwankung von Amplitude und Phase eines Funksignals, verursacht durch kleinräumige Strukturen in der Elektronendichte der Ionosphäre.
-- Sie tritt vor allem in niedrigen und hohen Breiten auf. Laut NOAA ist die äquatoriale Form unmittelbar nach Sonnenuntergang am stärksten und Teil des natürlichen Tag-Nacht-Zyklus der äquatorialen Ionosphäre, kein Sturmeffekt.
-- Ein Whitepaper der SBAS Ionospheric Working Group nennt, dass GPS-Szintillation in der Regel kurz nach Sonnenuntergang auftritt und bis kurz nach Mitternacht Ortszeit anhalten kann, am stärksten in den äquatorialen Anomaliegebieten etwa 15 Grad nördlich und südlich des magnetischen Äquators.
-- Starke Szintillation kann verhindern, dass ein Empfänger einrastet, und die Positionsberechnung unmöglich machen; mildere Fälle verringern Genauigkeit und Vertrauen.
-- Ein niedriger Kp-Index schließt sie nicht aus. Planen Sie nach Ort und Ortszeit und halten Sie ein Ausweichfenster oder einen Plan für manuelles Fliegen bereit.
+**Ist Szintillation von Sonnenstürmen verursacht?** Am Äquator nicht. Die NOAA stellt fest, dass äquatoriale Szintillation Teil des natürlichen Tag-Nacht-Zyklus der Ionosphäre ist und keinem Weltraumwettersturm zugeordnet wird. In hohen Breiten begleitet sie Polarlichter und geomagnetische Aktivität.
 
-## Was Szintillation tatsächlich ist
+**Verrät mir der Kp-Index, ob sie auftritt?** Nein. Kp beschreibt die globale geomagnetische Aktivität, äquatoriale Szintillation folgt dagegen Ortszeit und Standort. Ein niedriger Kp schließt sie nicht aus.
 
-Das Space Weather Prediction Center der NOAA definiert ionosphärische Szintillation als schnelle Veränderung von Funkwellen durch kleinräumige Strukturen in der Ionosphäre, mit Strukturgrößen von einigen zehn Metern bis zu einigen zehn Kilometern in der Elektronendichte. Die NOAA vergleicht den Effekt mit Wellen auf einer Wasseroberfläche, die Licht streuen. Zwei Indizes beschreiben ihn: S4 für die Amplitudenszintillation und Sigma-Phi für die Phasenszintillation; beide spiegeln wider, wie stark das Signal über einen Zeitraum, meist eine Minute, schwankt.
+**Wie lange hält sie an?** Das Weißbuch der SBAS sagt, sie tritt im Allgemeinen kurz nach Sonnenuntergang auf und kann in den äquatorialen Regionen bis kurz nach Ortsmitternacht andauern. Einzelne Ereignisse schwanken, nehmen Sie das als grobes Muster, nicht als Garantie.
 
-Sind die Amplitudeneinbrüche tief, kann der Signalpegel unter die Einrastschwelle des Empfängers fallen. Schnelle Phasenänderungen können außerdem Cycle Slips verursachen, die vor allem für hochpräzise Positionierung mit Trägerphase relevant sind. Das SBAS-Whitepaper ergänzt, dass unterbrochene Trägerphasenglättung die Entfernungsfehler um ein Mehrfaches erhöhen kann; wie sich das bei einer Consumer-Drohne zeigt, hängt vom Empfänger ab.
+**Soll ich aufhören zu fliegen?** Das entscheiden Sie als Pilot in Command. Meldet Ihre Drohne GPS-Probleme, folgen Sie dem Handbuch, landen Sie sicher und erwägen Sie, bei Tageslicht oder an einem anderen Tag zu fliegen. Starten Sie nicht mit einer GPS-Warnung auf dem Display.
+
+## Woran man es an der Drohne merkt
+
+Ihre GPS-Vertrauensanzeige, die Satellitenzahl oder der HDOP können in einem Moment gut aussehen und im nächsten kurz schlechter werden oder die Fixierung verlieren, ohne erkennbare äußere Ursache. Das Fluggerät kann unruhiger schweben oder in einen Modus wechseln, der keine Satellitenortung nutzt. Die genaue Reaktion hängt von Hersteller und Modell ab; das Handbuch der DJI Mini 4K etwa sagt, dass das Fluggerät bei schwachem GPS-Signal automatisch in den ATTI-Modus wechselt, in dem Wind seitliches Abdriften verursachen kann.
+
+## Was Szintillation eigentlich ist
+
+Das Space Weather Prediction Center der NOAA definiert ionosphärische Szintillation als schnelle Veränderung von Radiowellen durch kleinräumige Strukturen in der Ionosphäre, mit Strukturgrößen von einigen zehn Metern bis zu einigen zehn Kilometern in der Elektronendichte. Die NOAA vergleicht den Effekt mit Wellen auf einer Wasseroberfläche, die Licht streuen. Zwei Indizes beschreiben ihn: S4 für Amplitudenszintillation und Sigma-Phi für Phasenszintillation, beide geben an, wie stark das Signal über einen Zeitraum schwankt, meist eine Minute.
+
+Sind die Amplitudeneinbrüche tief, kann der Signalpegel unter die Einrastschwelle eines Empfängers fallen. Schnelle Phasenänderungen können außerdem Zyklussprünge (cycle slips) verursachen, die vor allem bei hochgenauer Trägerphasenortung zählen. Das SBAS-Weißbuch ergänzt, dass unterbrochene Trägerphasenglättung Entfernungsfehler um ein Mehrfaches erhöhen kann, wie sich das bei einer Consumer-Drohne zeigt, hängt jedoch vom Empfänger ab. Schwere Szintillation kann verhindern, dass ein Empfänger einrastet, und die Positionsberechnung unmöglich machen; mildere Fälle senken Genauigkeit und Vertrauen.
 
 ## Wo und wann sie auftritt
 
 | Region | Typischer Zeitpunkt | Ursache |
 |---|---|---|
-| Nahe dem magnetischen Äquator, etwa 15 Grad nördlich und südlich | Kurz nach lokalem Sonnenuntergang, teils bis kurz nach Mitternacht Ortszeit | Natürlicher Tag-Nacht-Zyklus der äquatorialen Ionosphäre (NOAA) |
-| Hohe Breiten, einschließlich Polarlichtregionen | Kann in allen Jahreszeiten auftreten | Begleitet Polarlichter und geomagnetische Aktivität (SBAS-Whitepaper) |
-| Mittlere Breiten wie die USA | Deutlich seltener | Vor allem extreme magnetische Stürme |
+| Nahe dem magnetischen Äquator, etwa 15 Grad nördlich und südlich | Kurz nach Ortssonnenuntergang, manchmal bis kurz nach Ortsmitternacht | Natürlicher Tag-Nacht-Zyklus der äquatorialen Ionosphäre (NOAA) |
+| Hohe Breiten, einschließlich Polarlichtregionen | Kann in allen Jahreszeiten auftreten | Begleitet Polarlicht und geomagnetische Aktivität (SBAS-Weißbuch) |
+| Mittlere Breiten wie die USA | Viel seltener | Vor allem extreme Magnetstürme |
 
-Das Whitepaper weist außerdem darauf hin, dass die Aktivität dem 11-jährigen Sonnenzyklus folgt und um das Sonnenmaximum stärker ist. Die NOAA nennt Ortszeit, Jahreszeit, geomagnetische Aktivität und Sonnenzyklus als Einflussfaktoren.
+Laut NOAA ist die äquatoriale Form direkt nach Sonnenuntergang am stärksten und gehört zum natürlichen Tag-Nacht-Zyklus der äquatorialen Ionosphäre, nicht zu einem Sturmeffekt. Das Weißbuch der SBAS Ionospheric Working Group sagt, GPS-Szintillation tritt im Allgemeinen kurz nach Sonnenuntergang auf und kann bis kurz nach Ortsmitternacht andauern, am stärksten in den Regionen der Äquatoranomalie, etwa 15 Grad nördlich und südlich des magnetischen Äquators. Es vermerkt auch, dass die Aktivität dem 11-jährigen Sonnenzyklus folgt und um das Sonnenmaximum stärker ist; die NOAA nennt Ortszeit, Jahreszeit, geomagnetische Aktivität und Sonnenzyklus als Einflussgrößen.
 
-## Warum ein niedriger Kp-Index keine Sicherheit bedeutet
+## Warum ein niedriger Kp-Index keine Sicherheit gibt
 
-Äquatoriale Szintillation folgt der lokalen Zeitstruktur der Ionosphäre in der Dämmerung, nicht der globalen geomagnetischen Aktivität. Die NOAA stellt fest, dass sie mit keinem Weltraumwettersturm zusammenhängt; sie kann also in einer Nacht auftreten, in der der Kp-Index bei 1 oder 2 liegt, einem Wert, den die meisten Piloten als ruhig lesen würden. Die NOAA merkt außerdem an, dass Zweifrequenz-GPS-Empfänger nahe dem Äquator wegen der Szintillation oft die Verbindung verlieren. In hohen Breiten begleitet Szintillation dagegen geomagnetische Aktivität, daher gelten dort die Hinweise für Polarlichtphasen; siehe dazu [Wie Sonneneruptionen die Drohnennavigation beeinflussen](/de/guides/how-solar-flares-affect-drone-navigation).
+Äquatoriale Szintillation folgt der Ortszeitstruktur der Ionosphäre in der Dämmerung, nicht der globalen geomagnetischen Aktivität. Die NOAA hält fest, dass sie mit keinem Weltraumwettersturm zusammenhängt, sie kann also in einer Nacht auftreten, in der der Kp-Index bei 1 oder 2 liegt, einem Wert, den die meisten Piloten für ruhig halten. Die NOAA vermerkt außerdem, dass in Äquatornähe GPS-Empfänger mit zwei Frequenzen wegen Szintillation oft die Fixierung verlieren. In hohen Breiten begleitet Szintillation dagegen geomagnetische Aktivität, dort gelten also die Hinweise zur Polarlichtsaison; für diesen Fall lesen Sie den Leitfaden zu [Polarlichtsaison und Navigationsanomalien in hohen Breiten](/de/guides/aurora-season-and-high-latitude-drone-navigation-anomalies) und dazu, [wie Sonneneruptionen die Drohnennavigation beeinflussen](/de/guides/how-solar-flares-affect-drone-navigation).
 
-Szintillation ist etwas anderes als die allgemeine ionosphärische Laufzeitverzögerung, die Stürme verursachen. Die NOAA erklärt, dass Einfrequenz-GPS-Systeme bei ruhigen Bedingungen Positionsgenauigkeiten von einem Meter oder weniger liefern können, während diese Fehler bei einem schweren Weltraumwettersturm auf Dutzende Meter oder mehr ansteigen können. Dieser langsame, großräumige Fehler ist das Thema der Kp-basierten Hinweise in [Was ist der Kp-Index](/de/guides/what-is-the-kp-index).
+Szintillation ist von der allgemeinen ionosphärischen Verzögerung zu trennen, die Stürme verursachen. Die NOAA erklärt, dass Einfrequenz-GPS-Systeme bei ruhigen Bedingungen eine Positionsgenauigkeit von einem Meter oder weniger liefern können, während diese Fehler bei einem schweren Weltraumwettersturm auf zehn Meter oder mehr steigen können. Dieser langsame, breite Fehler ist es, um den es in den Kp-basierten Hinweisen unter [Was ist der Kp-Index](/de/guides/what-is-the-kp-index) geht.
 
-## Wie es sich an einer Drohne zeigen kann
+## Vor dem Start
 
-Die GPS-Vertrauensanzeige, die Satellitenanzahl oder der HDOP können im einen Moment in Ordnung aussehen und im nächsten kurz schlechter werden oder die Position verlieren, ohne erkennbare äußere Ursache. Das Fluggerät schwebt womöglich weniger ruhig oder wechselt in einen Modus ohne Satellitenpositionierung. Die genaue Reaktion hängt von Hersteller und Modell ab; das Handbuch der DJI Mini 4K etwa sagt, dass das Fluggerät automatisch in den ATTI-Modus wechselt, wenn das GPS-Signal schwach ist, und dass Wind in diesem Modus zu horizontalem Versatz führen kann.
+- Fliegen Sie regelmäßig in Regionen niedriger Breiten nahe dem magnetischen Äquator, behandeln Sie die Stunden vom Sonnenuntergang bis etwa Ortsmitternacht als Zeitfenster mit höherem Risiko für GPS-Einrastprobleme, unabhängig vom Kp-Index des Tages.
+- In hohen Breiten gelten aktive Polarlichter und Phasen geomagnetischer Stürme als zusätzliches Risikofenster.
+- Behalten Sie den Flug in Sichtweite und seien Sie bereit, manuell zu übernehmen, wenn die Fixierung abreißt. Die Schritte stehen unter [Was tun, wenn das GPS-Signal schwach ist](/de/guides/what-to-do-when-drone-gps-signal-is-weak).
+- Bei hochgenauen Missionen in szintillationsanfälligen Regionen planen Sie, wenn der Auftrag es erlaubt, ein Ausweichfenster tagsüber ein.
+- Schauen Sie im [FlyDroneMap-Dashboard](/de) auf das aktuelle Weltraumwetterbild und bedenken Sie, dass es äquatoriale Szintillation nicht vorhersagt.
 
 ## Häufige Fehler
 
-- Szintillation als Hardwareproblem behandeln, etwa als defektes GPS-Modul, lose Antenne oder Motorstörung, weil der zeitweilige Verbindungsverlust einem Empfängerfehler gleicht. Prüfen Sie, ob Zeit und Ort zu Szintillation passen, bevor Sie etwas austauschen.
-- Präzisionsarbeiten im Zeitfenster nach Sonnenuntergang in äquatorialen Regionen ansetzen, nur weil Hitze oder Wind des Tages nachgelassen haben.
-- Die Drohne wiederholt aus- und einschalten, um einer schlechten Position hinterherzujagen, obwohl die Störung später in der Nacht vergehen kann.
-- Annehmen, ein ruhiger Kp-Index garantiere überall auf der Erde gutes GPS.
+- Szintillation für ein Hardwareproblem zu halten, etwa ein defektes GPS-Modul, eine lockere Antenne oder Motorstörungen, weil sich sporadischer Fixierungsverlust genau wie ein Empfängerfehler zeigt. Prüfen Sie, ob Zeitpunkt und Ort zu Szintillation passen, bevor Sie etwas austauschen.
+- Präzisionsarbeit in Äquatorregionen ins Fenster nach Sonnenuntergang zu legen, nur weil Hitze oder Wind des Tages nachgelassen haben.
+- Die Drohne wiederholt aus- und einzuschalten, um eine schlechte Fixierung zu jagen, obwohl die Störung später in der Nacht vorübergehen kann.
+- Anzunehmen, ein ruhiger Kp-Index garantiere überall auf der Erde gutes GPS.
 
-## Praktische Checkliste
-
-- Wenn Sie regelmäßig in niedrigen Breiten nahe dem magnetischen Äquator fliegen, betrachten Sie die Stunden von Sonnenuntergang bis etwa Mitternacht Ortszeit als Zeitfenster mit höherem Risiko für GPS-Einrastprobleme, unabhängig vom Kp-Wert des Tages.
-- In hohen Breiten betrachten Sie aktive Polarlicht- und geomagnetische Sturmphasen als zusätzliches Risikofenster.
-- Halten Sie das Fluggerät in Sichtweite und seien Sie bereit, manuell zu übernehmen, wenn die Verbindung abbricht. Die Schritte stehen in [Was tun, wenn das GPS-Signal schwach ist](/de/guides/what-to-do-when-drone-gps-signal-is-weak).
-- Planen Sie bei Hochpräzisionsmissionen in szintillationsanfälligen Regionen ein Ausweichfenster tagsüber ein, wenn der Auftrag es zulässt.
-- Das aktuelle Weltraumwetterbild zeigt das [FlyDroneMap-Dashboard](/de); beachten Sie, dass es äquatoriale Szintillation nicht vorhersagt.
-
-## Häufige Fragen
-
-### Wird Szintillation durch Sonnenstürme verursacht?
-
-Nicht am Äquator. Die NOAA erklärt, dass äquatoriale Szintillation Teil des natürlichen Tag-Nacht-Zyklus der Ionosphäre ist und mit keinem Weltraumwettersturm zusammenhängt. In hohen Breiten begleitet sie Polarlichter und geomagnetische Aktivität.
-
-### Sagt mir der Kp-Index, ob Szintillation auftritt?
-
-Nein. Der Kp-Index beschreibt die globale geomagnetische Aktivität, während äquatoriale Szintillation Ortszeit und Standort folgt. Ein niedriger Kp-Wert schließt sie nicht aus.
-
-### Wie lange dauert sie?
-
-Das SBAS-Whitepaper sagt, dass sie in äquatorialen Regionen in der Regel kurz nach Sonnenuntergang auftritt und bis kurz nach Mitternacht Ortszeit anhalten kann. Einzelne Ereignisse unterscheiden sich; verstehen Sie dies als grobes Muster, nicht als Garantie.
-
-### Sollte ich dann nicht fliegen?
-
-Das entscheiden Sie als verantwortlicher Pilot. Meldet Ihre Drohne GPS-Probleme, folgen Sie Ihrem Handbuch, landen Sie sicher und erwägen Sie, tagsüber oder an einem anderen Tag zu fliegen. Starten Sie nicht mit einer GPS-Warnung im Display.
-
-## Quellen und weiterführende Links
+## Weiterführende Links
 
 - [NOAA Space Weather Prediction Center — Ionospheric Scintillation](https://www.spaceweather.gov/phenomena/ionospheric-scintillation)
 - [NOAA Space Weather Prediction Center — Space Weather and GPS Systems](https://www.spaceweather.gov/impacts/space-weather-and-gps-systems)

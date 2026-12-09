@@ -2,7 +2,7 @@
 title: "Configuración de Return-to-Home (RTH) explicada"
 description: "Cómo funciona el Return-to-Home en aeronaves DJI como la Mini 4 Pro: tres activadores, altitud de RTH, punto de origen, batería baja, pérdida de señal y barcos."
 publishedAt: "2026-09-19"
-updatedAt: "2026-10-19"
+updatedAt: "2026-12-09"
 tags: ["return-to-home", "rth", "safety", "gps"]
 category: "gear-flight-tips"
 image: "/guides/images/return-to-home-settings-explained.webp"
@@ -10,71 +10,54 @@ imageCredit: "Erik Mclean"
 imageCreditUrl: "https://unsplash.com/@introspectivedsgn?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-El Return-to-Home, o RTH (retorno al punto de origen), no trae tu dron de vuelta por arte de magia. Lo trae de vuelta como lo hayas configurado. Si la altitud configurada es menor que un obstáculo del camino, o si el punto de origen es incorrecto, el RTH puede crear el problema que debía resolver. Esta guía usa el manual de usuario del DJI Mini 4 Pro como referencia principal e indica dónde el comportamiento es específico de esa aeronave. Otros modelos y marcas son distintos, así que lee tu propio manual.
+Imagina que el mando pierde la conexión con tu dron sobre un pinar, a doscientos metros de ti. Lo que ocurre a partir de ese instante lo has decidido tú, antes de despegar, con unos pocos ajustes. El Return-to-Home (RTH) no devuelve el dron por arte de magia: lo devuelve tal como lo configuraste. Si la altura configurada queda por debajo de un obstáculo del camino, o el punto de origen es erróneo, el RTH puede crear el problema que debía resolver. Esta guía usa el manual de usuario del DJI Mini 4 Pro como referencia principal y avisa cuando algo es específico de ese aparato. Otros modelos y marcas difieren, así que lee el manual del tuyo.
 
-## Puntos clave
+## Tres situaciones, un mismo regreso
 
-- En el Mini 4 Pro, el RTH puede empezar de tres maneras: lo activas tú, la batería está baja o se pierde la señal de control entre el control remoto y la aeronave.
-- El manual te indica que fijes una altitud máxima y una altitud de RTH adecuadas antes del despegue. La altitud de RTH debe ser mayor que todos los obstáculos de la zona de vuelo.
-- La primera posición en la que la aeronave obtiene una señal GNSS fuerte o moderada se guarda como punto de origen predeterminado. Una señal débil no actualiza el punto de origen.
-- Para la pérdida de señal puedes elegir RTH, aterrizar o mantenerte en vuelo estacionario en los ajustes de seguridad. El RTH de seguridad (failsafe) empieza cuando la señal lleva perdida más de seis segundos, si el punto de origen está registrado y la brújula funciona con normalidad.
-- El manual dice que no se debe despegar desde objetos en movimiento, como coches, barcos y aeronaves.
+En el Mini 4 Pro el RTH puede empezar de tres maneras: lo activas tú, la batería está baja o se pierde la señal de control entre el mando y la aeronave. Lo que cambia es cómo reacciona el aparato en cada caso.
 
-## Las tres formas en que empieza el RTH
+**Cuando lo activas tú.** Normalmente puedes cancelarlo con el botón de RTH o con el de pausa del mando.
 
-Según el manual, el RTH puede iniciarlo el piloto, una batería baja o la pérdida de la señal de control. Cuando lo activas tú mismo, normalmente puedes cancelarlo con el botón de RTH o con el botón de pausa del control remoto. Con la batería baja, la aeronave calcula si la carga restante basta para volver, según su posición, su entorno y su velocidad, y muestra un aviso en DJI Fly. Si no haces nada, regresa automáticamente tras una cuenta atrás. El manual advierte de que cancelar después del aviso puede dejar muy poca batería para un aterrizaje seguro. Cuando la batería solo alcanza para descender desde la altitud actual, la aeronave aterriza automáticamente, y ese aterrizaje no se puede cancelar, aunque todavía puedes dirigirla en horizontal y controlar la velocidad de descenso. Como el comportamiento cambia según el modelo, no des por hecho que tu aeronave funciona igual.
+**Con batería baja.** La aeronave estima, según su posición, el entorno y la velocidad, si la carga restante alcanza para llegar a casa, y muestra un aviso en DJI Fly. Si no haces nada, vuelve automáticamente tras una cuenta atrás. El manual advierte de que cancelar después del aviso puede dejar muy poca batería para un aterrizaje seguro. Cuando la carga solo da para descender desde la altura actual, el aparato aterriza solo y ese aterrizaje no se puede cancelar, aunque aún puedes dirigirlo en horizontal y controlar la velocidad de descenso. Como el comportamiento cambia según el modelo, no des por hecho que el tuyo funciona igual.
 
-## La altitud de RTH es un ajuste que tienes que elegir
+**Con pérdida de señal.** En los ajustes de seguridad eliges qué hace el aparato cuando se pierde la señal del mando: RTH, aterrizar o quedarse en estacionario. Si está en RTH, el punto de origen está registrado y la brújula funciona con normalidad, el RTH de seguridad empieza cuando la señal lleva más de seis segundos perdida. Según una guía de terceros para el mismo aparato (Heliguy), con poca luz, tras un RTH de seguridad la aeronave retrocede 50 metros y la detección de obstáculos no está disponible, así que la altura que fijaste importa todavía más. Piensa qué acción conviene a tu sitio antes de volar: sobre agua, bosque o zonas con gente, la elección correcta puede ser otra.
 
-El manual te indica que fijes una altitud de RTH adecuada antes del vuelo y la incluye en su lista de comprobación previa al vuelo. No indica un valor predeterminado en las partes que pudimos leer, y una guía de terceros para la misma aeronave dice solo que la altitud de RTH debe ser mayor que todos los obstáculos de la zona de vuelo. De ahí la regla práctica: localiza el obstáculo más alto de tu ruta, como árboles, edificios, torres o la cubierta de un puente, y fija la altitud de RTH por encima con un margen que decidas tú según el lugar. Comprueba ese valor antes de cada vuelo, porque es fácil dejar un ajuste de una ubicación anterior. No des por hecho que una cifra de esta página o de un foro sea correcta para tu aeronave.
+## La altura de RTH la eliges tú
 
-## Registro del punto de origen
+El manual indica fijar una altura de RTH adecuada antes del vuelo y la incluye en su lista previa. En los pasajes que pudimos leer no da un valor por defecto, y una guía de terceros para el mismo aparato dice solo que la altura de RTH debe ser mayor que todos los obstáculos de la zona de vuelo. De ahí sale la regla práctica: localiza el obstáculo más alto de tu ruta, sean árboles, edificios, torres o el tablero de un puente, y pon la altura de RTH por encima con un margen que decides según el lugar. Comprueba ese valor antes de cada vuelo, porque es fácil dejar un ajuste del sitio anterior. No des por bueno un número de esta página ni de un foro para tu aparato.
 
-El manual del Mini 4 Pro dice que el primer lugar en el que la aeronave recibe una señal GNSS fuerte o moderadamente fuerte, indicada por un icono blanco, se guarda como punto de origen predeterminado. Puede actualizarse antes del despegue si se recibe una nueva señal fuerte o moderada, y no se actualiza si la señal es débil. También puedes actualizarlo manualmente en los ajustes de seguridad. Espera a que la app muestre que el punto de origen se ha registrado antes de despegar y, si cambias de lugar de despegue, vuelve a comprobarlo. La guía de terceros señala que el piloto oye un aviso de voz cuando se actualiza el punto de origen.
+## El punto de origen
 
-## Pérdida de señal
-
-En los ajustes de seguridad puedes definir qué hace la aeronave cuando se pierde la señal del control remoto: RTH, aterrizar o mantenerse en vuelo estacionario. Si está configurado en RTH, el punto de origen está registrado y la brújula funciona con normalidad, el RTH de seguridad empieza cuando la señal lleva perdida más de seis segundos. Con poca luz, la misma guía de terceros dice que, tras el RTH de seguridad, la aeronave vuela hacia atrás 50 metros y no dispone de detección de obstáculos, así que la altitud que fijes importa todavía más. Piensa qué acción conviene a tu lugar antes de volar. Sobre el agua, en bosques o en zonas concurridas, la elección correcta puede ser otra.
+El manual del Mini 4 Pro explica que el primer lugar donde el aparato recibe una señal GNSS fuerte o moderadamente fuerte, indicada con un icono blanco, se guarda como punto de origen predeterminado. Se puede actualizar antes del despegue si llega una nueva señal fuerte o moderada, y no se actualiza si la señal es débil. También puedes actualizarlo a mano en los ajustes de seguridad. Espera a que la app muestre que el punto de origen está registrado antes de lanzar y, si cambias de punto de despegue, vuelve a comprobarlo. La guía de terceros añade que el piloto oye un aviso de voz cuando se actualiza el punto de origen.
 
 ## No despegues desde objetos en movimiento
 
-El manual dice que no se debe despegar desde objetos en movimiento, como coches, barcos y aeronaves. El motivo es fácil de entender: el RTH vuela hacia el punto registrado, y un barco o un vehículo ya se habrá movido cuando empiece el RTH. Si un vuelo desde una plataforma en movimiento es inevitable, consulta antes el manual de tu modelo y planifica un regreso manual.
+El manual dice que no se despegue desde objetos en movimiento como coches, barcos o aeronaves. El motivo se entiende pronto: el RTH vuela hasta el punto registrado, y un barco o un vehículo se habrá desplazado cuando el RTH empiece. Si un vuelo desde una plataforma móvil es inevitable, consulta antes el manual de tu modelo y planea un regreso manual.
 
-## Precisión del GPS y clima espacial
+## GPS y clima espacial
 
-El RTH depende del posicionamiento por satélite. Cuando la calidad del GNSS es mala, el punto de origen y la trayectoria de regreso son menos fiables. Comprueba el índice Kp y el estado de los satélites en la app antes del vuelo, como se explica en nuestra [guía del índice Kp](/es/guides/what-is-the-kp-index), y ten preparado un plan de regreso manual.
+El RTH depende del posicionamiento por satélite. Cuando la calidad GNSS es mala, el punto de origen y la trayectoria de vuelta son menos fiables. Mira el índice Kp y el estado de los satélites en la app antes del vuelo, como se explica en nuestra [guía del índice Kp](/es/guides/what-is-the-kp-index), y ten listo un plan de regreso manual.
 
-## Lista de comprobación práctica
+## Lista práctica
 
-- Fija la altitud máxima y la altitud de RTH para el lugar antes del despegue, pensando en el obstáculo más alto.
-- Espera a que se registre el punto de origen y confírmalo en la app.
-- Elige la acción ante la pérdida de señal de forma deliberada: RTH, aterrizar o vuelo estacionario.
-- Ten presente que un aviso de batería baja se puede cancelar, pero el aterrizaje automático final no.
-- No despegues desde vehículos, barcos o aeronaves en movimiento.
-- Lee el manual de tu propio modelo, porque el comportamiento varía, y mantén la línea de visión directa.
+1. Fija la altura máxima y la altura de RTH del lugar antes del despegue, pensando en el obstáculo más alto.
+2. Espera a que el punto de origen quede registrado y confírmalo en la app.
+3. Elige a propósito la acción ante pérdida de señal: RTH, aterrizar o estacionario.
+4. Ten presente que el aviso de batería baja se puede cancelar, pero el aterrizaje automático final no.
+5. No despegues desde vehículos, barcos o aeronaves en movimiento.
+6. Lee el manual de tu propio modelo, porque el comportamiento varía, y mantén la línea de vista.
 
-## Preguntas frecuentes
+## Preguntas que suelen surgir
 
-### ¿Cuál es la altitud de RTH predeterminada?
+- **¿Cuál es la altura de RTH por defecto?** Los pasajes del manual que pudimos leer no la indican, así que revisa los ajustes de tu aparato y fija tú el valor.
+- **¿Cuándo vuelve solo el aparato?** Cuando el piloto activa el RTH, cuando la batería está baja y no actúas tras la cuenta atrás, y cuando se pierde la señal de control, según la acción que hayas configurado.
+- **¿Puedo cancelar el RTH?** En el RTH activado por el piloto y en el de batería baja, el manual dice que se cancela con el botón de RTH o el de pausa. El aterrizaje automático final no se puede cancelar.
+- **¿Basta el RTH por sí solo?** No. Es un respaldo. Mantén el aparato a la vista y planea un regreso manual.
 
-Los pasajes del manual que pudimos leer no la indican, así que consulta los ajustes de tu propia aeronave y fija tú el valor.
+## Fuentes
 
-### ¿Cuándo vuelve la aeronave por sí sola?
-
-Cuando el piloto activa el RTH, cuando la batería está baja y no se hace nada tras la cuenta atrás, y cuando se pierde la señal de control, según la acción ante la pérdida de señal que hayas fijado.
-
-### ¿Puedo cancelar el RTH?
-
-En el RTH activado por el piloto y en el de batería baja, el manual dice que puedes cancelarlo con el botón de RTH o el de pausa. El aterrizaje automático final no se puede cancelar.
-
-### ¿Basta con el RTH por sí solo?
-
-No. Es un respaldo. Mantén la aeronave a la vista y planifica un regreso manual.
-
-## Fuentes y lecturas recomendadas
-
-- [DJI — Descargas y manuales de usuario del Mini 4 Pro](https://www.dji.com/downloads/products/mini-4-pro)
-- [DJI — Manual de usuario del Mini 4 Pro, edición neerlandesa (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_NL.pdf)
-- [DJI — Manual de usuario del Mini 4 Pro, edición portuguesa (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_PT.pdf)
-- [Heliguy — Cómo usar el Smart RTH en el DJI Mini 4 Pro](https://www.heliguy.com/blogs/knowledge-base/how-to-use-smart-rth-on-the-dji-mini-4-pro-drone/)
-- Relacionado en este sitio: [calibración de la brújula e interferencia magnética](/es/guides/compass-calibration-and-magnetic-interference) y [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak)
+- [DJI — Mini 4 Pro downloads and user manuals](https://www.dji.com/downloads/products/mini-4-pro)
+- [DJI — Mini 4 Pro user manual, Dutch edition (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_NL.pdf)
+- [DJI — Mini 4 Pro user manual, Portuguese edition (PDF)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_PT.pdf)
+- [Heliguy — How to use Smart RTH on the DJI Mini 4 Pro](https://www.heliguy.com/blogs/knowledge-base/how-to-use-smart-rth-on-the-dji-mini-4-pro-drone/)
+- Relacionado en este sitio: [Calibración de la brújula e interferencias magnéticas](/es/guides/compass-calibration-and-magnetic-interference) y [Qué hacer cuando la señal GPS de tu dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak)

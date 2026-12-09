@@ -2,7 +2,7 @@
 title: "Centelleo ionosférico y el GPS de los drones"
 description: "Por qué el GPS puede perder la señal o saltar tras el atardecer cerca del ecuador o en latitudes altas, y en qué se diferencia de una perturbación geomagnética."
 publishedAt: "2026-09-07"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["ionosphere", "scintillation", "gps", "space-weather"]
 category: "space-weather-gps"
 image: "/guides/images/ionospheric-scintillation-and-drone-gps.webp"
@@ -10,76 +10,54 @@ imageCredit: "Kevin Stadnyk"
 imageCreditUrl: "https://unsplash.com/@obruta?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Imagina que realizas un vuelo de cartografía en un país de baja latitud una hora después de la puesta de sol, y el GPS de tu dron empieza a perder el enlace cada pocos minutos aunque el índice Kp del día no haya superado el 3. Podría ser centelleo ionosférico: una perturbación rápida y de pequeña escala que se comporta de forma muy distinta a las tormentas geomagnéticas amplias y lentas en las que se basa la mayoría de los consejos meteorológicos para drones.
+Piensa en un piloto que cartografía una parcela cerca del ecuador, una hora después de la puesta de sol. De pronto el GPS de su dron pierde el enganche cada pocos minutos, aunque el índice Kp del día no haya pasado de 3. Puede tratarse del centelleo ionosférico: una perturbación rápida y de pequeña escala que no se parece en nada a las tormentas geomagnéticas amplias y lentas sobre las que se construye casi toda la orientación meteorológica para drones.
 
-## Puntos clave
+## Qué es el centelleo
 
-- El centelleo es una fluctuación rápida de la amplitud y la fase de una señal de radio, causada por estructuras de pequeña escala en la densidad de electrones de la ionosfera.
-- Es más frecuente en latitudes bajas y altas. NOAA indica que la forma ecuatorial es más intensa justo después de la puesta de sol y forma parte del ciclo natural día-noche de la ionosfera ecuatorial, no es un efecto de tormenta.
-- Un documento técnico del grupo de trabajo ionosférico de SBAS indica que el centelleo del GPS ocurre por lo general poco después de la puesta de sol y puede persistir hasta poco después de la medianoche local, con mayor intensidad en las regiones de anomalía ecuatorial, a unos 15 grados al norte y al sur del ecuador magnético.
-- El centelleo intenso puede impedir que el receptor se enganche y hacer imposible calcular la posición; los casos leves reducen la precisión y la confianza.
-- Un Kp bajo no lo descarta. Planifícalo según el lugar y la hora local, y ten una ventana alternativa o un plan de pilotaje manual.
+El Centro de Predicción del Clima Espacial de la NOAA define el centelleo ionosférico como la modificación rápida de las ondas de radio causada por estructuras de pequeña escala en la ionosfera, con tamaños de decenas de metros a decenas de kilómetros en la densidad de electrones. La NOAA compara el efecto con las olas en la superficie del agua que dispersan la luz. Se describe con dos índices: S4 para el centelleo de amplitud y sigma-phi para el de fase, que reflejan cuánto varía la señal durante un periodo, normalmente un minuto.
 
-## Qué es realmente el centelleo
-
-El Centro de Predicción del Clima Espacial de NOAA define el centelleo ionosférico como la modificación rápida de las ondas de radio causada por estructuras de pequeña escala en la ionosfera, con tamaños de decenas de metros a decenas de kilómetros en la densidad de electrones. NOAA compara el efecto con las olas en la superficie del agua que dispersan la luz. Dos índices lo describen: S4 para el centelleo de amplitud y sigma-phi para el de fase, ambos reflejo de cuánto varía la señal durante un periodo de tiempo, normalmente un minuto.
-
-Cuando los desvanecimientos de amplitud son profundos, el nivel de señal puede caer por debajo del umbral de enganche del receptor. Los cambios rápidos de fase también pueden provocar saltos de ciclo, relevantes sobre todo para el posicionamiento de alta precisión con fase de portadora. El documento de SBAS añade que la interrupción del suavizado con la fase de portadora puede multiplicar varias veces los errores de medición de distancia, aunque cómo se ve esto en un dron de consumo depende del receptor.
+Cuando los desvanecimientos de amplitud son profundos, el nivel de señal puede caer por debajo del umbral de enganche de un receptor. Los cambios rápidos de fase pueden provocar además saltos de ciclo (cycle slips), que importan sobre todo en el posicionamiento de alta precisión por fase de portadora. El libro blanco de la SBAS añade que la interrupción del suavizado por fase de portadora puede multiplicar varias veces los errores de medición de distancia, aunque cómo se vea eso en un dron de consumo depende del receptor. Un centelleo intenso puede impedir que el receptor enganche y hacer imposible calcular la posición; los casos más suaves reducen la precisión y la confianza.
 
 ## Dónde y cuándo ocurre
 
 | Región | Momento típico | Causa |
 |---|---|---|
-| Cerca del ecuador magnético, a unos 15 grados al norte y al sur | Poco después de la puesta de sol local, a veces hasta poco después de la medianoche local | Ciclo natural día-noche de la ionosfera ecuatorial (NOAA) |
-| Latitudes altas, incluidas las regiones auroreales | Puede darse en todas las estaciones | Acompaña a las auroras y a la actividad geomagnética (documento de SBAS) |
-| Latitudes medias, como Estados Unidos | Mucho menos a menudo | Sobre todo tormentas magnéticas extremas |
+| Cerca del ecuador magnético, unos 15 grados al norte y al sur | Poco después de la puesta de sol local, a veces hasta justo pasada la medianoche local | Ciclo natural día-noche de la ionosfera ecuatorial (NOAA) |
+| Latitudes altas, incluidas las regiones aurorales | Puede darse en todas las estaciones | Acompaña a la aurora y a la actividad geomagnética (libro blanco de la SBAS) |
+| Latitudes medias, como EE. UU. | Mucho menos a menudo | Sobre todo tormentas magnéticas extremas |
 
-El documento también señala que la actividad sigue el ciclo solar de 11 años y es más intensa hacia el máximo solar. NOAA enumera la hora local, la estación, la actividad geomagnética y el ciclo solar como factores de influencia.
+Según la NOAA, la forma ecuatorial es más intensa justo después de la puesta de sol y forma parte del ciclo natural día-noche de la ionosfera ecuatorial, no de un efecto de tormenta. El libro blanco del Grupo de Trabajo Ionosférico de la SBAS dice que el centelleo del GPS suele aparecer poco después del atardecer y puede persistir hasta justo después de la medianoche local, con la máxima intensidad en las regiones de anomalía ecuatorial, a unos 15 grados al norte y al sur del ecuador magnético. Ese libro blanco señala también que la actividad sigue el ciclo solar de 11 años y es más fuerte hacia el máximo solar; la NOAA enumera como influencias la hora local, la estación, la actividad geomagnética y el ciclo solar.
 
 ## Por qué un Kp bajo no te deja tranquilo
 
-El centelleo ecuatorial sigue la estructura horaria local de la ionosfera al anochecer, no la actividad geomagnética global. NOAA afirma que no está asociado a ninguna tormenta de clima espacial, así que puede darse en una noche con Kp 1 o 2, una lectura que la mayoría de los pilotos interpretaría como calma. NOAA también señala que cerca del ecuador los receptores GPS de doble frecuencia suelen perder el enlace por el centelleo. En latitudes altas el centelleo sí acompaña a la actividad geomagnética, así que valen los consejos de temporada de auroras; para ese caso consulta la guía sobre las [auroras y las anomalías de navegación en latitudes altas](/es/guides/aurora-season-and-high-latitude-drone-navigation-anomalies).
+El centelleo ecuatorial sigue la estructura horaria local de la ionosfera al anochecer, no la actividad geomagnética global. La NOAA afirma que no está asociado a ninguna tormenta de clima espacial, así que puede haber centelleo en una noche con el Kp en 1 o 2, una lectura que la mayoría de los pilotos tomaría por tranquila. La NOAA indica además que, cerca del ecuador, los receptores GPS de doble frecuencia pierden a menudo el enganche por culpa del centelleo. En latitudes altas, en cambio, el centelleo sí acompaña a la actividad geomagnética, de modo que valen los consejos de temporada de auroras; para ese caso, mira la guía sobre [temporada de auroras y anomalías de navegación en latitudes altas](/es/guides/aurora-season-and-high-latitude-drone-navigation-anomalies).
 
-El centelleo es distinto del retardo ionosférico general que causan las tormentas. NOAA explica que en condiciones de calma los sistemas GPS de una sola frecuencia pueden dar una precisión de un metro o menos, mientras que durante una tormenta de clima espacial intensa esos errores pueden aumentar hasta decenas de metros o más. Ese error lento y amplio es de lo que trata la orientación basada en Kp de [qué es el índice Kp](/es/guides/what-is-the-kp-index).
+Y es algo distinto del retardo ionosférico general que provocan las tormentas. La NOAA explica que en calma los sistemas GPS de una sola frecuencia pueden dar una precisión de posición de un metro o menos, mientras que durante una tormenta severa de clima espacial esos errores pueden aumentar a decenas de metros o más. Ese error lento y amplio es de lo que trata la orientación basada en Kp de [qué es el índice Kp](/es/guides/what-is-the-kp-index).
 
-## Cómo puede verse en un dron
+## Cómo se ve en un dron
 
-La indicación de confianza del GPS, el recuento de satélites o el HDOP pueden parecer bien en un momento y degradarse brevemente o perder la posición al siguiente, sin una causa externa evidente. La aeronave puede mantener la posición con menos estabilidad o pasar a un modo que no usa el posicionamiento por satélite. La reacción exacta depende del fabricante y del modelo; el manual del DJI Mini 4K, por ejemplo, dice que la aeronave cambia automáticamente a modo ATTI cuando la señal GPS es débil, y que en ese modo el viento puede provocar desplazamientos horizontales.
+Tu indicador de confianza GPS, el número de satélites o el HDOP pueden verse bien un momento y degradarse o perder el fijo al siguiente, sin causa externa evidente. El aparato puede mantenerse menos estable en estacionario o pasar a un modo que no usa el posicionamiento por satélite. La reacción exacta depende del fabricante y del modelo: el manual del DJI Mini 4K, por ejemplo, dice que la aeronave cambia automáticamente a modo ATTI cuando la señal GPS es débil, y en ese modo el viento puede provocar desplazamientos horizontales.
 
-## Errores comunes
+## Antes de despegar
 
-- Tratar el centelleo como un problema de hardware, como un módulo GPS defectuoso, una antena suelta o interferencia de los motores, porque la pérdida intermitente del enlace es idéntica a un fallo del receptor. Comprueba si la hora y el lugar encajan con el centelleo antes de sustituir nada.
-- Programar trabajos de precisión en la ventana posterior a la puesta de sol en regiones ecuatoriales solo porque el calor o el viento del día han disminuido.
-- Apagar y encender el dron una y otra vez para perseguir una mala posición, cuando la perturbación puede pasar más avanzada la noche.
-- Suponer que un Kp tranquilo garantiza un buen GPS en cualquier parte de la Tierra.
+1. Si vuelas con regularidad en regiones de baja latitud, cerca del ecuador magnético, trata las horas entre el atardecer y alrededor de la medianoche local como una ventana de mayor riesgo para problemas de enganche GPS, con independencia del Kp del día.
+2. En latitudes altas, considera las auroras activas y los periodos de tormenta geomagnética como una ventana de riesgo extra; mira cómo afectan las erupciones solares a la navegación de los drones.
+3. Mantén el vuelo a la vista y prepárate para tomar el control manual si se pierde el enganche. Los pasos están en [qué hacer cuando la señal GPS es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak).
+4. En misiones de alta precisión en regiones propensas al centelleo, programa una ventana de reserva en horas diurnas si el trabajo lo permite.
+5. Consulta el [panel de FlyDroneMap](/es) para ver el panorama actual del clima espacial, recordando que no predice el centelleo ecuatorial.
 
-## Lista práctica
+## Errores que conviene evitar
 
-- Si vuelas con regularidad en regiones de baja latitud cerca del ecuador magnético, considera las horas desde la puesta de sol hasta alrededor de la medianoche local como una ventana de mayor riesgo para problemas de enganche del GPS, con independencia del Kp del día.
-- En latitudes altas, considera los periodos de aurora y tormenta geomagnética activa como una ventana de riesgo adicional; consulta cómo afectan las erupciones solares a la navegación del dron.
-- Mantén el vuelo a la vista y prepárate para tomar el control manual si se pierde el enlace. Los pasos están en [qué hacer cuando la señal GPS es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak).
-- En misiones de alta precisión en regiones propensas al centelleo, programa una ventana alternativa en horas de luz diurna si el trabajo lo permite.
-- Consulta el [panel de FlyDroneMap](/es) para ver la situación actual del clima espacial, recordando que no predice el centelleo ecuatorial.
+Tratarlo como un problema de hardware (módulo GPS defectuoso, antena floja, interferencia de motores), porque una pérdida intermitente de enganche se ve idéntica a un fallo del receptor: comprueba si el momento y el lugar encajan con el centelleo antes de cambiar nada. Programar trabajo de precisión en la ventana posterior al atardecer en regiones ecuatoriales solo porque el calor o el viento del día han bajado. Apagar y encender el dron una y otra vez persiguiendo un fijo, cuando la perturbación puede pasar más tarde esa noche. Y dar por hecho que un Kp tranquilo garantiza buen GPS en cualquier punto de la Tierra.
 
-## Preguntas frecuentes
+## Preguntas rápidas
 
-### ¿Lo causan las tormentas solares?
+- **¿Lo causan las tormentas solares?** No en el ecuador. La NOAA afirma que el centelleo ecuatorial es parte del ciclo natural día-noche de la ionosfera y no se asocia a ninguna tormenta de clima espacial. En latitudes altas sí acompaña a la aurora y a la actividad geomagnética.
+- **¿Me dice el Kp si hay centelleo?** No. El Kp describe la actividad geomagnética global, mientras que el centelleo ecuatorial sigue la hora local y la ubicación. Un Kp bajo no lo descarta.
+- **¿Cuánto dura?** El libro blanco de la SBAS dice que suele darse poco después del atardecer y puede persistir hasta justo después de la medianoche local en las regiones ecuatoriales. Cada episodio varía, así que tómalo como un patrón aproximado, no como una garantía.
+- **¿Debo dejar de volar?** Es decisión tuya como piloto al mando. Si tu dron avisa de problemas de GPS, sigue tu manual, aterriza con seguridad y valora volar de día u otro día. No despegues con un aviso de GPS en pantalla.
 
-No en el ecuador. NOAA afirma que el centelleo ecuatorial forma parte del ciclo natural día-noche de la ionosfera y no está asociado a ninguna tormenta de clima espacial. En latitudes altas sí acompaña a las auroras y a la actividad geomagnética.
-
-### ¿Me dice el índice Kp si hay centelleo?
-
-No. El Kp describe la actividad geomagnética global, mientras que el centelleo ecuatorial sigue la hora local y la ubicación. Un Kp bajo no lo descarta.
-
-### ¿Cuánto dura?
-
-El documento de SBAS dice que por lo general ocurre poco después de la puesta de sol y puede persistir hasta poco después de la medianoche local en las regiones ecuatoriales. Cada episodio varía, así que úsalo como patrón aproximado, no como garantía.
-
-### ¿Debo dejar de volar?
-
-Es tu decisión como piloto al mando. Si tu dron informa de problemas de GPS, sigue tu manual, aterriza con seguridad y valora volar en horas de luz o en otro día. No despegues con un aviso de GPS en pantalla.
-
-## Fuentes y lecturas recomendadas
+## Para seguir leyendo
 
 - [NOAA Space Weather Prediction Center — Ionospheric Scintillation](https://www.spaceweather.gov/phenomena/ionospheric-scintillation)
 - [NOAA Space Weather Prediction Center — Space Weather and GPS Systems](https://www.spaceweather.gov/impacts/space-weather-and-gps-systems)

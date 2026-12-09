@@ -3,7 +3,7 @@ title: "DJI Air 3 Windresistenz: Offizielles Limit und reale Bedingungen"
 metaTitle: "DJI Air 3 Windresistenz: Limit und Praxis"
 description: "DJI gibt für die Air 3 eine maximale Windresistenz von 12 m/s (43,2 km/h) an. Datentabelle, FlyDroneMap-Schwellen und wie Sie echten Wind und Böen einschätzen."
 publishedAt: "2026-10-17"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 tags: ["wind", "dji", "air-3", "gusts", "preflight"]
 category: "weather-safety"
 image: "/guides/images/dji-air-3-wind-resistance.webp"
@@ -11,83 +11,73 @@ imageCredit: "Spruce"
 imageCreditUrl: "https://unsplash.com/@sprucejpg?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-DJI gibt für die Air 3 eine maximale Windgeschwindigkeits-Resistenz (Max Wind Speed Resistance) von 12 m/s an, also 43,2 km/h. Diese Zahl ist eine Obergrenze des Herstellers und keine Windgeschwindigkeit, bei der man entspannt fliegt. Diese Seite stellt den offiziellen Wert neben die übrigen technischen Daten, zeigt, wie FlyDroneMap ihn in die Stufen gut, Vorsicht und nicht empfohlen übersetzt, und nennt, was Sie vor dem Start prüfen sollten.
+DJI nennt für die Air 3 eine maximale Windwiderstandsfähigkeit von 12 m/s, das sind 43,2 km/h. Diese Zahl ist eine Obergrenze des Herstellers, kein bequemes Alltagslimit. Hier steht der offizielle Wert neben den übrigen Daten, dazu wie FlyDroneMap ihn in die Bereiche gut, Vorsicht und nicht empfohlen übersetzt und was Sie vor dem Start prüfen sollten.
 
-## Das Wichtigste in Kürze
+## Zahlen im Überblick
 
-- Die Spezifikationsseite von DJI nennt für die Air 3 eine maximale Windresistenz von 12 m/s (43,2 km/h).
-- Das Handbuch der Air 3 rät davon ab, das Fluggerät bei schwerem Wetter zu betreiben, darunter Windgeschwindigkeiten über 12 m/s, und warnt, dass es bei zu starkem Wind womöglich nicht zum Startpunkt zurückkehren kann.
-- Bei FlyDroneMap gelten für dieses Modell Böen unter 21,6 km/h als gut, ab 21,6 km/h als Vorsicht und ab 30,2 km/h als nicht empfohlen. Das sind eigene Schwellen der Seite, kein offizieller Standard.
-- Der Wind in Flughöhe ist oft stärker als die Vorhersage für 10 m Höhe, planen Sie daher für den Rückflug einen Puffer ein.
-
-## Offizielle technische Daten
-
-Die Werte stammen von der Air-3-Spezifikationsseite von DJI, die Hinweise zum Wind aus dem Air 3 User Manual v1.6.
+Die Werte stammen von DJIs Spezifikationsseite zur Air 3, die Hinweise zum Wind aus dem Air-3-Handbuch v1.6.
 
 | Merkmal | Wert |
 |---|---|
-| Maximale Windresistenz | 12 m/s (43,2 km/h) |
+| Max. Windwiderstand | 12 m/s (43,2 km/h) |
 | Startgewicht | 720 g |
-| Maximale Horizontalgeschwindigkeit | 21 m/s (75,6 km/h), in der EU 19 m/s (68,4 km/h); auf Meereshöhe und ohne Wind |
-| Maximale Flugzeit | 46 Minuten, gemessen bei konstant 28,8 km/h in ruhiger Luft auf Meereshöhe |
-| Maximale Schwebezeit | 42 Minuten, gemessen in ruhiger Luft auf Meereshöhe |
-| Maximale Starthöhe | 6000 m |
+| Max. Horizontalgeschwindigkeit | 21 m/s (75,6 km/h), 19 m/s (68,4 km/h) in EU-Regionen; auf Meereshöhe ohne Wind gemessen |
+| Max. Flugzeit | 46 Minuten, bei konstant 28,8 km/h in ruhiger Luft auf Meereshöhe gemessen |
+| Max. Schwebezeit | 42 Minuten, in ruhiger Luft auf Meereshöhe gemessen |
+| Max. Starthöhe | 6000 m |
 | Betriebstemperatur | -10 bis 40 °C |
 | Satellitennavigation | GPS + Galileo + BeiDou |
-| Hinderniserkennung | Omnidirektionales binokulares Sichtsystem, ergänzt durch einen Infrarotsensor an der Unterseite des Fluggeräts |
+| Hinderniserkennung | omnidirektionales binokulares Sichtsystem, ergänzt durch einen Infrarotsensor an der Unterseite |
 
-Die Spezifikationsseite nennt nicht, unter welchen Testbedingungen der Wert von 12 m/s ermittelt wurde. Flugzeit und Geschwindigkeit wurden zudem ohne Wind gemessen und lassen sich an windigen Tagen nicht erreichen.
+Die Spezifikationsseite beschreibt nicht, unter welchen Testbedingungen die 12 m/s zustande kamen. Beachten Sie auch: Flugzeit und Geschwindigkeit gelten für Windstille, reale Flüge bei Wind erreichen sie nicht.
 
 ## Was das Handbuch zum Wind sagt
 
-Das Handbuch der Air 3 zählt Windgeschwindigkeiten über 12 m/s zu den schweren Wetterbedingungen, bei denen das Fluggerät nicht betrieben werden soll. Es weist außerdem darauf hin, dass das Fluggerät bei der automatischen Rückkehr (RTH) bei zu hoher Windgeschwindigkeit womöglich nicht zum Startpunkt zurückkehren kann und dass der Akkubedarf für den Rückweg nicht genau berechnet werden kann, weil die Windgeschwindigkeit in verschiedenen Höhen unterschiedlich ist. Im ATTI-Modus kann Wind das Fluggerät seitlich versetzen, und es kann weder automatisch schweben noch bremsen. Handbücher werden überarbeitet, prüfen Sie daher die aktuelle Fassung für Ihr Gerät.
+Das Handbuch zählt Windgeschwindigkeiten über 12 m/s zu den schweren Wetterbedingungen, bei denen das Fluggerät nicht betrieben werden soll. Zudem steht dort, dass die Air 3 bei der automatischen Rückkehr (Return to Home) den Startpunkt womöglich nicht erreicht, wenn der Wind zu stark ist, und dass sich der für den Rückweg nötige Akku nicht genau berechnen lässt, weil der Wind in verschiedenen Höhen unterschiedlich weht. Im ATTI-Modus, so die Warnung, kann Wind seitliches Abdriften verursachen, und das Gerät kann nicht automatisch schweben oder bremsen. Lesen Sie das aktuelle Handbuch Ihres Geräts, denn DJI aktualisiert Dokumente laufend.
 
-## Wie FlyDroneMap dieses Modell bewertet
+## Die FlyDroneMap-Schwellen
 
-FlyDroneMap vergleicht die vorhergesagte Böe mit dem offiziellen Maximum. Gut bedeutet, dass der aktuelle Wind oder die Böe unter 50 % des Maximums liegt, Vorsicht gilt ab 50 % und nicht empfohlen ab 70 %. Für die Air 3 ergibt das:
+FlyDroneMap vergleicht die vorhergesagte Böe mit dem offiziellen Maximum: Gut heißt, aktueller Wind oder Böe liegen unter 50 % des Maximums, Vorsicht beginnt bei 50 %, nicht empfohlen bei 70 %. Das sind eigene Grenzen der Seite, kein offizieller Standard. Für die Air 3 ergibt sich:
 
-| Stufe | Anteil von 43,2 km/h | Böengeschwindigkeit |
+| Stufe | Anteil an 43,2 km/h | Böe |
 |---|---|---|
 | Gut | unter 50 % | unter 21,6 km/h |
 | Vorsicht | 50 % bis unter 70 % | 21,6 bis unter 30,2 km/h |
-| Nicht empfohlen | 70 % oder mehr | 30,2 km/h und mehr |
+| Nicht empfohlen | 70 % und mehr | ab 30,2 km/h |
 
-Das Dashboard bewertet Böen außerdem für sich: geringes Risiko unter 20 km/h, mäßig von 20 bis unter 35 km/h, hoch ab 35 km/h. Weichen beide Bewertungen voneinander ab, richten Sie sich nach der vorsichtigeren.
+Das Dashboard bewertet Böen außerdem einzeln: geringes Risiko unter 20 km/h, mäßiges von 20 bis unter 35 km/h, hohes ab 35 km/h. Beide Sichten sind Anhaltspunkte; richten Sie sich nach der mit dem höheren Risiko.
 
-## Den Rückflug gegen den Wind durchrechnen
+## Rückflug gegen den Wind durchrechnen
 
-Die 12 m/s sagen, was die Zelle aushält; für die Planung zählt, wie schnell sie gegen den Wind noch nach Hause kommt. Zieht man den Gegenwind von der Höchstgeschwindigkeit der Air 3 von 21 m/s (Wert bei Windstille) ab, ergibt sich eine Obergrenze für die Geschwindigkeit über Grund: 15 m/s bei 6,0 m/s, wo bei FlyDroneMap Vorsicht beginnt; 12,6 m/s bei 8,4 m/s, wo „nicht empfohlen“ beginnt; und 9 m/s bei den offiziellen 12 m/s.
+Die 12 m/s sagen, was die Zelle übersteht; für die Planung zählt, wie schnell das Gerät gegen den Wind noch nach Hause kommt. Ziehen Sie den Gegenwind von der Höchstgeschwindigkeit der Air 3 ab (21 m/s, ein Wert für ruhige Luft), erhalten Sie eine Obergrenze für die Geschwindigkeit über Grund: 15 m/s bei 6,0 m/s Gegenwind, wo bei FlyDroneMap die Vorsicht beginnt; 12,6 m/s bei 8,4 m/s, wo „nicht empfohlen“ beginnt; und 9 m/s bei den offiziellen 12 m/s.
 
-Aufschlussreicher ist die Geschwindigkeit, mit der DJI die 46 Minuten Flugzeit gemessen hat: konstant 28,8 km/h, also 8 m/s. Ein Fluggerät, das mit diesem Tempo in 6 m/s Gegenwind fliegt, macht nur etwa 2 m/s über Grund gut; ein Kilometer zurück dauert dann über acht statt zwei Minuten, und bei 8,4 m/s kommt es kaum noch voran. Schneller zu fliegen hilft, kostet aber mehr Akku. Das ist einfache Arithmetik mit veröffentlichten Werten; die Praxis weicht je nach Höhe und Böen ab.
+Aufschlussreicher ist die Geschwindigkeit, bei der DJI die 46 Minuten Flugzeit gemessen hat: konstant 28,8 km/h, also 8 m/s. Ein Fluggerät, das mit diesem Tempo gegen 6 m/s Gegenwind reist, macht nur etwa 2 m/s gut. Ein Kilometer Rückweg dauert dann über acht Minuten statt zwei, und gegen 8,4 m/s kommt es kaum noch voran. Schneller fliegen hilft, kostet aber Akku. Das ist schlichte Arithmetik mit veröffentlichten Zahlen; reale Ergebnisse schwanken mit Höhe und Böen.
 
-## Den Flug vom Rückweg her planen
+## Von hinten planen
 
-- Öffnen Sie das [FlyDroneMap-Dashboard](/de) und notieren Sie die stärkste Böe und die Windrichtung für Ihre Uhrzeit.
-- Liegt der Heimweg im Gegenwind, ziehen Sie ihn von 21 m/s und von 8 m/s ab und schreiben Sie beide Ergebnisse auf. Liegt das zweite unter 2 m/s, fliegen Sie in diese Richtung nicht weit hinaus.
-- Wenn möglich, fliegen Sie zuerst gegen den Wind hinaus und kehren mit Rückenwind zurück, denn am Anfang ist der Akku voll und am Ende am leersten.
-- Sobald Böen über 21,6 km/h liegen, gehen Sie die [Checkliste für Wind und Böen](/de/guides/wind-gust-checklist-before-drone-flight) noch einmal von vorn durch.
-- Vergleiche mit anderen Fluggeräten finden Sie unter [Windresistenz nach Modell](/de/guides/drone-wind-resistance-by-model).
+1. Öffnen Sie das [FlyDroneMap-Dashboard](/de) und notieren Sie Spitzenböe und Windrichtung für Ihre Stunde.
+2. Liegt der Rückweg gegen den Wind, ziehen Sie ihn von 21 m/s und von 8 m/s ab und schreiben beide Zahlen auf. Liegt die zweite unter 2 m/s, entfernen Sie sich in dieser Richtung nicht weit.
+3. Wo möglich, fliegen Sie gegen den Wind hinaus und mit Rückenwind zurück. Zu Beginn ist am meisten Akku da, am Ende am wenigsten.
+4. Sobald Böen 21,6 km/h überschreiten, beginnen Sie die [Wind- und Böen-Checkliste](/de/guides/wind-gust-checklist-before-drone-flight) noch einmal von vorn.
+5. Wie andere Fluggeräte abschneiden, zeigt der Leitfaden [Windresistenz nach Modell](/de/guides/drone-wind-resistance-by-model).
 
-## Häufige Fehler
+## Stolperfallen
 
-- 43,2 km/h als Ziel statt als Obergrenze zu verstehen.
-- Nur den Durchschnittswind anzusehen und Böen zu ignorieren.
-- Nur die Bedingungen am Boden zu beurteilen, obwohl in 100 m Höhe geflogen wird.
+- 43,2 km/h als Ziel statt als Obergrenze zu behandeln.
+- Nur den mittleren Wind anzusehen und Böen zu übergehen.
+- Nur nach den Bedingungen am Boden zu urteilen, obwohl das Gerät in 100 m fliegt.
 - Die 46 Minuten Flugzeit für einen windigen Tag einzuplanen.
 
-## Häufige Fragen
+## Fragen und Antworten
 
-### Wie hoch ist das Windlimit der DJI Air 3?
+**Wie hoch ist das Windlimit der DJI Air 3?**
+DJI nennt 12 m/s (43,2 km/h); das Handbuch rät zusätzlich, bei Wind über 12 m/s nicht zu fliegen.
 
-DJI gibt 12 m/s (43,2 km/h) an; das Handbuch rät zudem vom Betrieb bei Wind über 12 m/s ab.
+**Kann ich die Air 3 bei 30 km/h Wind fliegen?**
+30 km/h sind etwa 8,3 m/s, rund 69 % des offiziellen Maximums. Das entspricht fast genau der Reisegeschwindigkeit, mit der DJI die 46 Minuten gemessen hat (8 m/s); gegen Gegenwind dieser Stärke käme das Gerät bei dem Tempo kaum voran. Bleiben Sie bei kurzen Flügen mit Rückenwind auf dem Heimweg.
 
-### Kann ich die Air 3 bei 30 km/h Wind fliegen?
-
-30 km/h sind etwa 8,3 m/s, rund 69 % des offiziellen Maximums. Das entspricht fast genau der Reisegeschwindigkeit (8 m/s), mit der DJI die 46 Minuten Flugzeit gemessen hat; im Gegenwind dieser Stärke käme das Gerät mit diesem Tempo kaum über Grund voran. Beschränken Sie sich auf kurze Flüge mit Rückenwind auf dem Heimweg.
-
-### Warum ist die Reisegeschwindigkeit von 8 m/s wichtig?
-
-Weil DJI angibt, die 46 Minuten bei konstant 28,8 km/h (8 m/s) gemessen zu haben. Nähert sich der Gegenwind diesem Wert, lässt sich die Flugzeit aus dem Datenblatt nicht mehr zur Planung verwenden.
+**Warum zählt die Reisegeschwindigkeit von 8 m/s?**
+DJI gibt an, dass die 46 Minuten bei konstant 28,8 km/h (8 m/s) gemessen wurden. Sobald Gegenwind diesen Wert erreicht, taugt die Flugzeit aus dem Datenblatt nicht mehr zur Planung.
 
 ## Quellen und weiterführende Links
 
