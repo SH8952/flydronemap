@@ -3,7 +3,7 @@ title: "Kp-Index: Auswirkungen auf GPS- und Kompasszuverlässigkeit"
 metaTitle: "Kp-Index: Einfluss auf GPS und Kompass"
 description: "Die physikalische Verbindung zwischen geomagnetischer Aktivität und verringerter GPS-/Kompassgenauigkeit bei Drohnen."
 publishedAt: "2026-08-26"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["kp-index", "gps", "compass"]
 category: "space-weather-gps"
 image: "/guides/images/kp-index-effect-on-gps-compass-reliability.webp"
@@ -11,93 +11,56 @@ imageCredit: "William Bayreuther"
 imageCreditUrl: "https://unsplash.com/@wbayreuther?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Drohnen sind für die Positionshaltung auf GPS und für die Ausrichtung auf ein Magnetometer (elektronischer Kompass) angewiesen. Beide können beeinträchtigt werden, wenn die geomagnetische Aktivität steigt.
+Die Drohne schiebt sich seitlich weg, obwohl die Knüppel mittig stehen, und die App zeigt Kp 5. Dann liegt der Gedanke an den Sturm nahe. Manchmal stimmt er. Häufiger steckt etwas Bodennäheres dahinter, und die eigentliche Fähigkeit besteht darin, beides auseinanderzuhalten.
 
-## Das Wichtigste in Kürze
+Kurz gesagt: Ein geomagnetischer Sturm kann auf zwei verschiedenen Wegen an Ihre Drohne gelangen, er tut das bei niedrigen Kp-Werten selten, und die Kp-Zahl verrät nicht, über welchen Weg.
 
-- Der Kp-Index misst die magnetische Störung am Boden. GPS-Fehler entstehen vor allem in der Ionosphäre, daher ist Kp ein nützliches, aber indirektes Warnsignal.
-- Die Sturmskala der NOAA führt bei Kp 5–6 keine Wirkung auf die Satellitennavigation auf, bei Kp 7 zeitweilige Probleme, bei Kp 8 stundenlange Beeinträchtigung und bei Kp 9 möglicherweise tagelange.
-- Laut NOAA können GPS-Fehler von Einfrequenzempfängern, die normalerweise etwa einen Meter betragen, in einem schweren Sturm auf zehn Meter oder mehr anwachsen.
-- Der Kompass ist auf anderem Weg betroffen: Das GFZ nennt bei starken Stürmen in hohen Breiten Abweichungen der Kompassnadel von einigen Grad.
-- Drift, Kreisen oder Kompasswarnungen haben viele alltägliche Ursachen. Schließen Sie diese aus, bevor Sie das Weltraumwetter verantwortlich machen.
+## Erst der Boden, dann der Himmel
 
-## Warum sich GPS während geomagnetischer Stürme verschlechtert
+Gehen Sie bei Auffälligkeiten in dieser Reihenfolge vor, bevor Sie auf Kp schauen:
 
-Geomagnetische Stürme stören die Ionosphäre, die geladene Schicht der oberen Atmosphäre, die GPS-Signale auf ihrem Weg von den Satelliten zu Ihrer Drohne durchqueren. Erhöhte ionosphärische Störung führt zu zusätzlicher Signalverzögerung und Szintillation (schneller Signalschwankung), was die Genauigkeit der Positionsbestimmung verringert und in schwereren Fällen zu vorübergehendem Verlust der GPS-Fixierung führen kann.
+1. **Kompasskalibrierung:** Wann zuletzt, und fern von Metall, Fahrzeugen und Bewehrungsstahl? Mehr dazu im [Leitfaden zu Kompasskalibrierung und magnetischen Störungen](/de/guides/compass-calibration-and-magnetic-interference).
+2. **Satellitenanzahl und Fix-Qualität:** Ein schwacher Fix zwischen Gebäuden oder Bäumen erzeugt Drift und Kreisen, das von einem Sturmeffekt nicht zu unterscheiden ist. Siehe [GPS-Mehrwegefehler](/de/guides/gps-multipath-error-explained-for-drone-pilots).
+3. **Absichtliche Störung:** Jamming und Spoofing verursachen eigene Positionsprobleme, nachzulesen unter [GPS-Jamming und Spoofing](/de/guides/gps-jamming-and-spoofing-explained-for-drone-pilots).
+4. **Dann erst der Sturm:** Liegt Kp auf Sturmniveau und sind die ersten drei Punkte unauffällig, wird Weltraumwetter zum plausiblen Verdächtigen.
 
-Die NOAA beschreibt den Mechanismus so: Die Ionosphäre lenkt den Weg des GPS-Funksignals ab, ähnlich wie eine Linse Licht bricht. Bei ruhigen Bedingungen gleichen die Modelle im Empfänger den mittleren Effekt aus, doch Weltraumwetterereignisse machen diese Modelle ungenau. Stürme können die Elektronendichte erhöhen, was sich als Anstieg des Gesamtelektronengehalts (TEC) zeigt. Laut NOAA geschieht das vor allem in hohen Breiten, große Stürme können aber auch in mittleren Breiten starke Zunahmen verursachen.
+## Zwei Sensoren, zwei Eintrittswege
 
-| Effekt | Was passiert | Wo und wann er am stärksten ist |
+Eine Drohne hält ihre Position per GPS und ihren Kurs mit einem Magnetometer. Der Sturm trifft beide auf unterschiedliche Weise:
+
+| | GPS | Kompass (Magnetometer) |
 |---|---|---|
-| Ionosphärische Verzögerung | Geladene Teilchen verzögern das Signal, die berechnete Entfernung zu jedem Satelliten stimmt nicht | Abhängig von Breite, Tageszeit, Jahreszeit und Sonnenaktivität |
-| Szintillation | Schnelle Schwankung von Amplitude und Phase des Signals, die das Tracking verhindern kann | Am stärksten innerhalb von etwa 20 Grad um den geomagnetischen Äquator und, weniger stark, in Polarlichtregionen; meist nach Ortssonnenuntergang bis Mitternacht |
-| Verlust der Fixierung | Der Empfänger kann einen Satelliten nicht mehr verfolgen, es sind weniger Satelliten nutzbar | Am wahrscheinlichsten bei starker Szintillation oder sehr gestörten Bedingungen |
+| Wovon er abhängt | Funksignale, die die Ionosphäre durchqueren | Dem Magnetfeld am Fluggerät |
+| Wie der Sturm einwirkt | Die Ionosphäre wird gestört, Signale verzögern oder flackern | Das Feld, das der Kompass misst, wird selbst verschoben |
+| Was NOAA und GFZ sagen | Bei G1 und G2 (Kp 5 und 6) keine Navigationswirkung gelistet, bei G3 (Kp 7) gelegentliche Probleme, bei G4 (Kp 8) stundenlang beeinträchtigt, bei G5 (Kp 9) womöglich tagelang | Starke Stürme können die Kompassnadel in hohen Breiten um wenige Grad bewegen |
+| Wie gut Kp das abbildet | Nur grob, denn Kp wird am Boden gemessen, nicht in der Ionosphäre | Näher dran, da Kp aus magnetischen Bodenmessungen entsteht |
 
-Der Empfängertyp spielt eine Rolle. Die NOAA gibt an, dass Einfrequenzempfänger normalerweise meter-genau sind, die Fehler bei einem schweren Sturm aber auf zehn Meter oder mehr steigen können, während Zweifrequenzempfänger normalerweise Zentimeter-Genauigkeit erreichen, aber ausfallen können, wenn sie das Signal nicht aufschalten können. Welche Variante ein bestimmtes Drohnenmodell nutzt, kann dieser Leitfaden nicht beurteilen; schauen Sie in die Herstellerangaben.
+### Der GPS-Weg
 
-### Was das für die Kp-Zahl bedeutet
+Den Mechanismus beschreibt der Beitrag zur [ionosphärischen Szintillation und Drohnen-GPS](/de/guides/ionospheric-scintillation-and-drone-gps), samt der Erklärung, warum ein Äquatorabend den Fix schon bei niedrigem Kp stören kann. Die NOAA fasst zusammen: Einfrequenzempfänger, normalerweise auf etwa einen Meter genau, können in einem schweren Sturm um Dutzende Meter oder mehr abweichen; Zweifrequenzempfänger, normal auf Zentimeter genau, können komplett ausfallen, wenn sie den Satelliten nicht mehr halten. Außerdem können große Stürme ionosphärische Effekte auch in mittleren Breiten verstärken, nicht nur nahe den Polen. Welchen Empfängertyp Ihre Drohne nutzt, steht nur in den Herstellerangaben.
 
-Kp misst keinen dieser Effekte direkt. Die Skala der NOAA verknüpft Kp-Stufen mit erwarteten Folgen für Technik: Bei G1 und G2 (Kp 5–6) ist keine Wirkung auf die Satellitennavigation aufgeführt, bei G3 (Kp 7) können zeitweilige Probleme auftreten, bei G4 (Kp 8) ist die Navigation stundenlang beeinträchtigt, und bei G5 (Kp 9) möglicherweise tagelang. Szintillation in Äquatornähe folgt dem Tag-Nacht-Rhythmus und wartet nicht auf einen hohen Kp-Wert; ein ruhiger Kp-Wert garantiert daher an einem Äquatorial-Abend kein sauberes GPS. Details finden Sie im Leitfaden zu [ionosphärischer Szintillation und Drohnen-GPS](/de/guides/ionospheric-scintillation-and-drone-gps).
+### Der Kompass-Weg
 
-## Warum der Kompass separat beeinflusst wird
+Das Erdfeld an der Oberfläche liegt je nach Standort zwischen etwa 22.000 und 67.000 nT. Den äußeren Anteil beziffert das GFZ im Allgemeinen auf bis zu rund 100 nT und in starken Stürmen auf einige tausend nT. Gegenüber einem so großen Feld ist ein Sturm ein mäßiger Stups, was zur Aussage des GFZ passt, die Nadel ändere sich um wenige Grad, und nur in hohen Breiten bei starken Stürmen. Wie der Flugcontroller damit umgeht, hängt von der Firmware ab; öffentlich lässt sich das für kein Modell sagen, maßgeblich ist Ihr Handbuch. Praktisch zählt die Größenordnung: Stahlbeton, ein geparktes Auto oder ein Metallzaun neben dem Startplatz sind die üblichen lokalen Störquellen. Eine Kompasswarnung an einem ruhigen Tag verweist daher zuerst auf den Boden und erst danach auf den Himmel.
 
-Das Magnetometer einer Drohne misst das lokale Magnetfeld direkt, um die Ausrichtung zu bestimmen. Ein gestörtes geomagnetisches Feld ist per Definition eine weniger stabile Referenz — dasselbe physikalische Phänomen, das der Kp-Index quantifiziert. Eine Kompassmessung kann während eines Sturms unerwartet driften oder „gieren", selbst wenn sich die Drohne physisch nicht gedreht hat.
+## Fragen aus der Praxis
 
-Die Größenordnung sollte man im Blick behalten. Das Erdfeld an der Oberfläche liegt je nach Ort bei etwa 22.000 bis 67.000 nT. Das GFZ nennt äußere Feldschwankungen von bis zu etwa 100 nT im Allgemeinen und einigen tausend nT bei starken Stürmen und gibt an, dass bei starken Stürmen in hohen Breiten Abweichungen der Kompassnadel in der Größenordnung von einigen Grad beobachtet werden können. Wie Ihr Flugcontroller auf eine solche Änderung reagiert, hängt von der Firmware ab, die dieser Leitfaden nicht beurteilen kann; folgen Sie dem Handbuch.
+- **Heißt niedriges Kp, dass mein GPS in Ordnung ist?** Nein. Kp beschreibt die am Boden gemessene Störung. Szintillation in Äquatornähe kann das GPS nach Sonnenuntergang unabhängig vom Kp-Wert stören.
+- **Fällt mein Kompass bei Kp 5 aus?** Einen offiziellen Schwellenwert dafür gibt es nicht. Das GFZ nennt wenige Grad in hohen Breiten bei starken Stürmen, daher ist lokale magnetische Störung der erste Prüfpunkt.
+- **Ist Zweifrequenz-GPS gegen Stürme gefeit?** Nein. Laut NOAA sind solche Empfänger normal zentimetergenau, können aber unzuverlässig werden, wenn sie das Satellitensignal nicht halten.
+- **Soll ich landen, wenn die Drohne zu driften beginnt?** Wenn sich die Position nach dem Wechsel in den manuellen oder Attitude-Modus laut Handbuch nicht fängt, landen Sie früh. Warten Sie nicht darauf, dass Return-to-Home das Problem löst.
 
-## Wie sich das für einen Piloten zeigt
+## Wenn es wohl doch der Sturm war
 
-Bei erhöhtem Kp-Wert gemeldete Symptome umfassen: eine leicht driftende Position im GPS-Modus ohne Steuereingabe, ein „Toilettenschüssel"-Kreisen bei der automatischen Rückkehr, oder eine Kompasskalibrierungswarnung, die am Vortag am selben Ort noch nicht auftrat.
+Nehmen Sie es als Anlass, den Flug zu verkürzen, nicht ihn durchzuziehen. Halten Sie das Fluggerät nah und in Sicht, wissen Sie, wie Sie in den manuellen oder Attitude-Modus wechseln (Ihr Handbuch beschreibt das), und landen Sie früh, wenn die Positionshaltung nicht zur Ruhe kommt. Return-to-Home greift auf dieselben GPS- und Kompassdaten zurück und taugt deshalb als Notausgang schlecht, solange diese Daten fraglich sind.
 
-Keines dieser Symptome ist spezifisch für Weltraumwetter. Schließen Sie vor dem Schuldspruch für Kp die häufigeren Ursachen aus:
+Prüfen Sie vor dem nächsten Flug im [Dashboard](/de) den aktuellen Kp und die 3-Tage-Vorhersage der NOAA, und warten Sie am Startplatz auf einen stabilen Fix mit gesunder Satellitenzahl. Verlassen Sie sich bei längerem Flug nicht auf eine einzelne Prüfung beim Start, denn Kp wird in Dreistundenfenstern gemeldet und kann sich dazwischen ändern.
 
-- Ein nicht kalibrierter Kompass oder einer, der neben Metall, einem Fahrzeug oder Stahlbeton kalibriert wurde (siehe [Kompasskalibrierung und magnetische Störungen](/de/guides/compass-calibration-and-magnetic-interference)).
-- Wenige Satelliten oder ein schlechter Fix, etwa in der Nähe von Gebäuden oder Bäumen (siehe [GPS-Mehrwegefehler](/de/guides/gps-multipath-error-explained-for-drone-pilots)).
-- Absichtliche Störung des GPS-Signals (siehe [GPS-Jamming und Spoofing](/de/guides/gps-jamming-and-spoofing-explained-for-drone-pilots)).
-
-Liegt der aktuelle Kp-Wert auf Sturmniveau und sind die anderen Ursachen ausgeschlossen, wird das Weltraumwetter zu einem plausiblen Faktor.
-
-## Praktisches Fazit
-
-Behandeln Sie GPS-gestützte Flugmodi bei Kp 5 und höher mit zusätzlicher Vorsicht — halten Sie die Drohne näher bei sich und in Sichtweite, und seien Sie bereit, in den manuellen/Attitude-Modus zu wechseln, falls die Positionshaltung unzuverlässig wird. Genau deshalb gehört die Prüfung eines aktuellen Kp-Werts vor dem Flug, nicht nur Wind und Regen, zu einer vollständigen Vorflugkontrolle.
-
-Eine kurze Routine:
-
-1. Prüfen Sie vor dem Losgehen den aktuellen Kp-Wert und die 3-Tage-Vorhersage der NOAA im [Dashboard](/de).
-2. Warten Sie am Startplatz auf einen stabilen GPS-Fix mit gesunder Satellitenzahl, bevor Sie starten.
-3. Halten Sie das Fluggerät in Sichtweite, wenn Kp auf G1 oder höher liegt, und klären Sie im Handbuch Ihrer Drohne, wie Sie in den manuellen oder Attitude-Modus wechseln.
-4. Achten Sie auf Positionsdrift und seien Sie bereit, früher zu landen, statt sich auf die automatische Rückkehr zu verlassen.
-
-## Häufige Fehler
-
-- Kp als direkten GPS-Genauigkeitswert lesen. Es ist ein indirekter Indikator, und die äquatoriale Abend-Ionosphäre kann GPS auch bei niedrigem Kp stören.
-- Jede Drift oder Kompasswarnung einem Sturm zuschreiben, ohne lokale magnetische Störungen und Satellitenzahl zu prüfen.
-- Bei einem langen Flug nur beim Start prüfen. Die Bedingungen können sich zwischen 3-Stunden-Fenstern ändern.
-- Annehmen, Entfernung von den Polen bedeute keinen Effekt. Laut NOAA können große Stürme starke TEC-Zunahmen auch in mittleren Breiten verursachen.
-
-## Häufige Fragen
-
-### Garantiert Kp 3 gutes GPS?
-
-Nein. Kp beschreibt die magnetische Störung am Boden, und ionosphärische Szintillation nahe dem geomagnetischen Äquator kann GPS nach Sonnenuntergang unabhängig vom Kp-Wert beeinträchtigen.
-
-### Fällt mein Kompass bei Kp 5 aus?
-
-Dafür gibt es keinen offiziellen Schwellenwert. Das GFZ nennt Abweichungen von einigen Grad in hohen Breiten bei starken Stürmen; zuerst sollten Sie daher lokale magnetische Störungen prüfen.
-
-### Ist Zweifrequenz-GPS gegen Stürme immun?
-
-Nein. Laut NOAA sind Zweifrequenzempfänger normalerweise zentimetergenau, können aber unzuverlässig werden, wenn sie das Satellitensignal nicht aufschalten können.
-
-### Soll ich landen, wenn meine Drohne bei einem Sturm zu driften beginnt?
-
-Wechseln Sie wie im Handbuch beschrieben in die manuelle oder Attitude-Steuerung und landen Sie früher, wenn sich die Positionshaltung nicht erholt. Die automatische Rückkehr nutzt dieselben GPS- und Kompassdaten.
-
-## Quellen und weiterführende Links
+## Weiterführende Fachquellen
 
 - [NOAA SWPC — Space Weather and GPS Systems](https://www.spaceweather.gov/impacts/space-weather-and-gps-systems)
 - [NOAA SWPC — NOAA Space Weather Scales](https://www.spaceweather.gov/noaa-scales-explanation)
 - [NOAA SWPC — Geomagnetic Storms](https://www.spaceweather.gov/phenomena/geomagnetic-storms)
-- [GFZ Helmholtz-Zentrum Potsdam — Frequently asked questions regarding geomagnetism](https://www.gfz.de/en/section/geomagnetism/data-products-services/frequently-asked-questions-regarding-geomagnetism)
+- [GFZ Helmholtz Centre Potsdam — Frequently asked questions regarding geomagnetism](https://www.gfz.de/en/section/geomagnetism/data-products-services/frequently-asked-questions-regarding-geomagnetism)
 - [British Geological Survey — An Overview of the Earth's Magnetic Field](https://geomag.bgs.ac.uk/education/earthmag.html)
 - [NovAtel — What is ionospheric activity and how do I mitigate against the impact on GNSS?](https://novatel.com/tech-talk/ionospheric-activity)

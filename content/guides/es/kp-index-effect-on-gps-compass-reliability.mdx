@@ -3,7 +3,7 @@ title: "Cómo afecta el índice Kp a la fiabilidad del GPS y la brújula"
 metaTitle: "Índice Kp: efecto en el GPS y la brújula"
 description: "El vínculo físico entre la actividad geomagnética y la menor precisión del GPS/brújula en los drones."
 publishedAt: "2026-08-26"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["kp-index", "gps", "compass"]
 category: "space-weather-gps"
 image: "/guides/images/kp-index-effect-on-gps-compass-reliability.webp"
@@ -11,89 +11,54 @@ imageCredit: "William Bayreuther"
 imageCreditUrl: "https://unsplash.com/@wbayreuther?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Los drones dependen del GPS para mantener la posición y de un magnetómetro (brújula electrónica) para el rumbo. Ambos pueden verse afectados cuando aumenta la actividad geomagnética.
+El dron se desliza hacia un lado con las palancas centradas y el Kp marca 5. Es fácil echarle la culpa a la tormenta y seguir adelante. A veces acertarás; muchas más veces el problema está más cerca del suelo, y la habilidad útil es distinguir una cosa de otra.
 
-## Puntos clave
+La idea de fondo cabe en tres líneas: una tormenta geomagnética puede llegar al dron por dos caminos distintos, en los niveles bajos de Kp casi nunca lo hace, y la cifra de Kp no te dice por cuál de los dos caminos viene el problema.
 
-- El índice Kp mide la perturbación magnética en la superficie. Los errores del GPS provienen sobre todo de la ionosfera, así que el Kp es una señal de aviso útil pero indirecta.
-- La escala de tormentas de la NOAA no lista efectos en la navegación por satélite en Kp 5-6, indica problemas intermitentes en Kp 7, degradación durante horas en Kp 8 y posiblemente durante días en Kp 9.
-- La NOAA señala que los errores del GPS de una sola frecuencia, normalmente de alrededor de un metro, pueden crecer hasta decenas de metros o más en una tormenta severa.
-- La brújula se ve afectada por otra vía: el GFZ indica desviaciones de la aguja de unos pocos grados en latitudes altas durante tormentas fuertes.
-- La deriva, los giros en círculo o los avisos de brújula tienen muchas causas cotidianas, así que descártalas antes de culpar al clima espacial.
+## Primero, lo que ves en la pantalla
 
-## Por qué el GPS empeora durante las tormentas geomagnéticas
+Antes de entrar en la física, esta tabla resume cómo conviene leer cada síntoma según el Kp del momento:
 
-Las tormentas geomagnéticas perturban la ionosfera, la capa cargada de la atmósfera superior que atraviesan las señales GPS en su camino desde los satélites hasta tu dron. Una mayor perturbación ionosférica introduce retraso adicional de la señal y centelleo (fluctuación rápida de la señal), lo que reduce la precisión de la posición y, en casos más graves, puede causar la pérdida temporal de la señal GPS.
-
-La NOAA describe el mecanismo así: la ionosfera desvía la trayectoria de la señal de radio del GPS, igual que una lente desvía la luz. En condiciones tranquilas, los modelos integrados en el receptor compensan el efecto medio, pero los eventos de clima espacial hacen que esos modelos sean inexactos. Las tormentas pueden aumentar la densidad de electrones, lo que se refleja en un aumento del contenido total de electrones (TEC). La NOAA indica que esto ocurre sobre todo en latitudes altas, aunque las tormentas mayores pueden producir aumentos importantes también en latitudes medias.
-
-| Efecto | Qué ocurre | Dónde y cuándo es más intenso |
+| Lo que observas | Kp tranquilo | Kp de 5 o más |
 |---|---|---|
-| Retraso ionosférico | Las partículas cargadas retrasan la señal y la distancia calculada a cada satélite es errónea | Varía con la latitud, la hora del día, la estación y la actividad solar |
-| Centelleo | Fluctuación rápida de la amplitud y la fase de la señal, que puede impedir el seguimiento | Más intenso a unos 20 grados del ecuador geomagnético y, con menos severidad, en regiones aurorales; sobre todo desde el atardecer local hasta la medianoche |
-| Pérdida de enganche | El receptor no consigue seguir un satélite, así que hay menos satélites utilizables | Más probable con centelleo fuerte o condiciones muy perturbadas |
+| Deriva lenta con GPS activo | Revisa satélites, entorno y calibración | Revisa lo mismo y luego considera la tormenta |
+| Aviso de brújula que ayer no salía en el mismo sitio | Busca metal nuevo cerca y recalibra lejos de él | La tormenta es posible, aunque las fuentes solo hablan de unos pocos grados en latitudes altas |
+| El dron da vueltas al volver a casa (RTH) | Suele ser fijo de GPS o brújula | Igual, con más motivos para aterrizar a mano |
 
-El tipo de receptor importa. La NOAA indica que los receptores de una sola frecuencia dan normalmente precisión de metros, pero que los errores pueden aumentar hasta decenas de metros o más durante una tormenta severa, mientras que los de doble frecuencia suelen alcanzar el nivel de centímetros pero pueden fallar cuando no logran enganchar la señal. Esta guía no tiene datos sobre qué usa cada modelo de dron, así que consulta las especificaciones del fabricante.
+## Dos instrumentos, dos caminos
 
-### Qué significa esto para el número de Kp
+Un dron mantiene la posición con el GPS y el rumbo con un magnetómetro, y la tormenta toca a cada uno de manera diferente.
 
-El Kp no mide ninguno de estos efectos directamente. La escala de la NOAA vincula los niveles de Kp con impactos esperados en la tecnología: no se lista efecto en la navegación por satélite en G1 ni G2 (Kp 5-6), pueden darse problemas intermitentes en G3 (Kp 7), la navegación se degrada durante horas en G4 (Kp 8) y puede degradarse durante días en G5 (Kp 9). El centelleo cerca del ecuador sigue el ciclo día-noche y no espera a que el Kp sea alto, así que un Kp tranquilo no garantiza una buena señal GPS en una tarde-noche ecuatorial. Para más detalle, consulta la guía sobre el [centelleo ionosférico y el GPS del dron](/es/guides/ionospheric-scintillation-and-drone-gps).
+**El GPS** depende de señales de radio que cruzan la ionosfera. Si la ionosfera se perturba, las señales se retrasan o parpadean. La escala de la NOAA no lista efectos en la navegación por satélite en G1 y G2 (Kp 5 y 6), apunta problemas intermitentes en G3 (Kp 7), degradación durante horas en G4 (Kp 8) y posiblemente durante días en G5 (Kp 9). El Kp solo lo sigue de lejos, porque se mide en tierra y no en la ionosfera. El mecanismo está explicado en la guía sobre el [centelleo ionosférico y el GPS de los drones](/es/guides/ionospheric-scintillation-and-drone-gps), con la razón por la que una noche ecuatorial puede estropear un fijo incluso con Kp bajo. La NOAA resume que los receptores de una sola frecuencia, normalmente precisos hasta un metro, pueden derivar decenas de metros o más en una tormenta severa, y que los de doble frecuencia, precisos hasta centímetros, pueden fallar del todo cuando pierden el enganche. Añade que las tormentas grandes pueden reforzar los efectos ionosféricos también en latitudes medias, no solo cerca de los polos. Qué tipo de receptor lleva tu dron solo lo dicen las especificaciones del fabricante.
 
-## Por qué la brújula se ve afectada por separado
+**La brújula** lee el campo magnético local en el aparato, y ahí la tormenta empuja el propio campo. El campo terrestre en la superficie oscila entre unos 22.000 y 67.000 nT según dónde estés; el GFZ cifra la contribución exterior en hasta unos 100 nT en general y unos pocos miles de nT en tormentas fuertes. Frente a un campo tan grande, una tormenta es un empujón modesto, coherente con que el GFZ hable de cambios de la aguja de unos pocos grados y solo en latitudes altas con tormentas fuertes. Cómo reacciona el controlador de vuelo a ese empujón depende de su firmware, y no hay datos públicos para decir qué hará un modelo concreto: la referencia es tu manual. Lo práctico es la escala: el hormigón armado, un coche aparcado o una valla metálica junto al despegue son las fuentes locales de interferencia habituales, de modo que un aviso de brújula en un día tranquilo apunta primero al suelo y después al cielo.
 
-El magnetómetro de un dron mide directamente el campo magnético local para determinar el rumbo. Un campo geomagnético perturbado es, por definición, una referencia menos estable — este es exactamente el fenómeno físico que cuantifica el índice Kp. Una lectura de la brújula durante una tormenta puede desviarse o "guiñar" de forma inesperada aunque el dron no haya girado físicamente.
+## Descarta primero lo aburrido
 
-Conviene poner el tamaño del efecto en perspectiva. El campo terrestre en la superficie va de unos 22.000 a 67.000 nT según el lugar. El GFZ cita variaciones del campo externo de hasta unos 100 nT en general y de unos pocos miles de nT en tormentas fuertes, e indica que en latitudes altas pueden observarse desviaciones de la aguja del orden de unos pocos grados en tormentas fuertes. Cómo reacciona tu controlador de vuelo ante un cambio así depende de su firmware, algo que esta guía no puede evaluar, así que sigue el manual.
+Cuando pase algo raro, recorre esta lista antes de mirar el Kp:
 
-## Cómo se manifiesta esto para un piloto
+1. **Calibración de la brújula.** ¿La hiciste hace poco y lejos de metal, vehículos y armaduras? Lo cuenta la [guía de calibración y de interferencias magnéticas](/es/guides/compass-calibration-and-magnetic-interference).
+2. **Número de satélites y calidad del fijo.** Un fijo débil entre edificios o árboles produce derivas y círculos idénticos a los de una tormenta; mira el [error de multitrayecto del GPS](/es/guides/gps-multipath-error-explained-for-drone-pilots).
+3. **Interferencia deliberada.** El inhibidor y el engaño de señal causan problemas de posición propios; consulta la guía sobre [jamming y spoofing](/es/guides/gps-jamming-and-spoofing-explained-for-drone-pilots).
+4. **Ahora sí, la tormenta.** Si el Kp está en nivel de tormenta y los tres puntos anteriores salen limpios, el clima espacial pasa a ser un sospechoso razonable.
 
-Entre los síntomas reportados durante un Kp elevado están: la posición del dron desviándose ligeramente en modo GPS sin entrada de los mandos, un comportamiento de giro en círculo ("toilet bowl") durante el retorno a casa, o una advertencia de calibración de la brújula que no aparecía el día anterior en el mismo lugar.
+## Preguntas que suelen llegar
 
-Ninguno de estos síntomas es específico del clima espacial. Antes de culpar al Kp, descarta las causas más comunes:
+**¿Un Kp bajo significa que mi GPS va bien?** No. El Kp describe la perturbación medida en tierra. El centelleo cerca del ecuador geomagnético puede estropear el GPS tras la puesta de sol sea cual sea el Kp.
 
-- Una brújula sin calibrar, o calibrada junto a metal, un vehículo u hormigón armado (consulta [calibración de la brújula e interferencias magnéticas](/es/guides/compass-calibration-and-magnetic-interference)).
-- Pocos satélites o una señal pobre, por ejemplo cerca de edificios o árboles (consulta [error por multitrayecto del GPS](/es/guides/gps-multipath-error-explained-for-drone-pilots)).
-- Interferencia deliberada de la señal GPS (consulta [inhibición y suplantación del GPS](/es/guides/gps-jamming-and-spoofing-explained-for-drone-pilots)).
+**¿Mi brújula fallará con Kp 5?** No hay ningún umbral oficial que lo diga. La cifra del GFZ son unos pocos grados en latitudes altas con tormentas fuertes; lo primero que hay que revisar es la interferencia magnética local.
 
-Si el Kp en tiempo real está en nivel de tormenta y se han descartado las demás causas, el clima espacial pasa a ser un factor plausible.
+**¿El GPS de doble frecuencia es inmune a las tormentas?** No. Según la NOAA, estos receptores suelen ser precisos al centímetro, pero pueden volverse poco fiables cuando no consiguen engancharse a la señal del satélite.
 
-## Conclusión práctica
+**¿Aterrizo si el dron empieza a derivar?** Si la posición no se recupera cuando pasas a control manual o actitud como indica tu manual, aterriza pronto y no esperes a que el RTH lo arregle.
 
-Con Kp 5 o superior, trata los modos de vuelo asistidos por GPS con precaución adicional: mantén el dron más cerca y a la vista y prepárate para cambiar a modo manual/de actitud si el mantenimiento de posición se vuelve poco fiable. Por esto, comprobar una lectura de Kp en tiempo real antes de volar —no solo el viento y la lluvia— forma parte de una revisión previa al vuelo completa.
+## Si concluyes que probablemente fue la tormenta
 
-Una rutina breve:
+Tómalo como motivo para acortar el vuelo, no para insistir. Mantén el aparato cerca y a la vista, sabe cómo pasar a modo manual o de actitud (lo describe tu manual) y aterriza pronto si la posición no se estabiliza. El regreso a casa usa los mismos datos de GPS y brújula, así que es una mala salida de emergencia mientras esos datos estén en duda.
 
-1. Consulta el Kp en tiempo real y el pronóstico de 3 días de la NOAA en el [panel](/es) antes de salir de casa.
-2. En el lugar, espera una señal GPS estable con un número de satélites sano antes de despegar.
-3. Mantén la aeronave al alcance de la vista cuando el Kp esté en G1 o superior y confirma en el manual de tu dron cómo pasar a modo manual o de actitud.
-4. Vigila la deriva de posición y prepárate para aterrizar antes en lugar de confiar en el retorno a casa.
+Antes del siguiente vuelo, consulta en el [panel](/es) el Kp en vivo y el pronóstico a tres días de la NOAA, y espera en el sitio a tener un fijo estable con buen número de satélites. No te quedes con una única comprobación al despegar si vas a estar fuera un rato, porque el Kp se informa por tramos de tres horas y puede cambiar entre medias.
 
-## Errores comunes
-
-- Leer el Kp como un valor directo de precisión del GPS. Es un indicador indirecto, y la ionosfera ecuatorial al anochecer puede perturbar el GPS con un Kp bajo.
-- Culpar a una tormenta de toda deriva o aviso de brújula sin revisar la interferencia magnética local y el número de satélites.
-- Comprobar solo al despegar en un vuelo largo. Las condiciones pueden cambiar entre períodos de 3 horas.
-- Suponer que estar lejos de los polos significa que no hay efecto. La NOAA señala que las tormentas mayores pueden producir aumentos importantes del TEC en latitudes medias.
-
-## Preguntas frecuentes
-
-### ¿Un Kp de 3 garantiza un buen GPS?
-
-No. El Kp describe la perturbación magnética en tierra, y el centelleo ionosférico cerca del ecuador geomagnético puede afectar al GPS después del atardecer sea cual sea el valor de Kp.
-
-### ¿Fallará mi brújula con Kp 5?
-
-No hay un umbral oficial para eso. El GFZ indica desviaciones de unos pocos grados en latitudes altas en tormentas fuertes, así que lo primero que conviene revisar suele ser la interferencia magnética local.
-
-### ¿El GPS de doble frecuencia es inmune a las tormentas?
-
-No. La NOAA indica que los receptores de doble frecuencia suelen tener precisión de centímetros pero pueden dejar de ser fiables cuando no logran enganchar la señal del satélite.
-
-### ¿Debo aterrizar si mi dron empieza a derivar durante una tormenta?
-
-Pasa a control manual o de actitud como indica tu manual y aterriza antes si el mantenimiento de posición no se recupera. El retorno a casa usa los mismos datos de GPS y brújula.
-
-## Fuentes y lecturas recomendadas
+## Material consultado
 
 - [NOAA SWPC — Space Weather and GPS Systems](https://www.spaceweather.gov/impacts/space-weather-and-gps-systems)
 - [NOAA SWPC — NOAA Space Weather Scales](https://www.spaceweather.gov/noaa-scales-explanation)

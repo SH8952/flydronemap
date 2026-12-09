@@ -3,7 +3,7 @@ title: "Escalas de clima espacial de la NOAA: G, S y R explicadas"
 metaTitle: "Escalas de clima espacial NOAA: G, S y R"
 description: "Por qué las tres escalas de clima espacial de la NOAA abarcan más que el índice Kp por sí solo, y cuál realmente importa para tu próximo vuelo con drone."
 publishedAt: "2026-09-02"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["noaa", "space-weather", "kp-index", "radio-blackout"]
 category: "space-weather-gps"
 image: "/guides/images/understanding-noaa-space-weather-scales.webp"
@@ -11,95 +11,84 @@ imageCredit: "NASA"
 imageCreditUrl: "https://unsplash.com/@nasa?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Si hasta ahora solo has revisado el índice Kp antes de volar, estás siguiendo una de las tres escalas que publica el Centro de Predicción del Clima Espacial (SWPC) de la NOAA. La NOAA mantiene tres escalas independientes de 1 a 5 — G, S y R — y una lectura de Kp tranquila no te dice si las otras dos también lo están.
+Si antes de volar solo has mirado el índice Kp, estás siguiendo una de las tres escalas que publica el Space Weather Prediction Center de la NOAA. La NOAA mantiene tres escalas distintas, cada una de 1 a 5 (G, S y R), y un Kp tranquilo no te dice si las otras dos también lo están.
 
-## Puntos clave
+## Las tres escalas en una tabla
 
-- Las escalas G, S y R de la NOAA miden tres cosas distintas: tormentas geomagnéticas (Kp), tormentas de radiación solar (protones de alta energía) y apagones de radio (fulguraciones solares de rayos X).
-- Solo la escala G se corresponde con el Kp: G1 equivale a Kp 5 y G5 a Kp 9.
-- La escala R reacciona en el momento en que se observa la fulguración, porque su radiación viaja a la velocidad de la luz, mientras que una tormenta geomagnética suele llegar después de una eyección de masa coronal (de 15 horas a varios días) o de una corriente de viento solar rápido.
-- Las tablas de la NOAA describen efectos sobre la radio HF, la navegación de baja frecuencia, los satélites y las redes eléctricas. No mencionan los enlaces de 2.4 GHz y 5.8 GHz que usan la mayoría de los drones de consumo.
-- Ninguna de las tres escalas es un número de "vuela o no vuela" específico para drones; úsalas como contexto junto con el [panel de FlyDroneMap](/es) y los avisos de tu propio dron.
-
-## Las tres escalas de un vistazo
-
-| Escala | Qué mide | Niveles | Efectos típicos según la NOAA |
+| Escala | Qué mide | Niveles | Efectos típicos que lista la NOAA |
 |---|---|---|---|
-| G (Tormentas Geomagnéticas) | Perturbación geomagnética, ligada al Kp | G1 (Kp 5) a G5 (Kp 9) | Red eléctrica, naves espaciales, navegación por satélite, radio HF en latitudes altas |
-| S (Tormentas de Radiación Solar) | Flujo de protones de alta energía | S1 a S5 | Satélites, radio HF polar, exposición a la radiación |
-| R (Apagones de Radio) | Intensidad de la fulguración solar de rayos X | R1 (fulguración M1) a R5 (X20) | Radio HF en el lado iluminado, señales de navegación de baja frecuencia |
+| G (tormentas geomagnéticas) | Perturbación geomagnética, ligada al Kp | De G1 (Kp 5) a G5 (Kp 9) | Red eléctrica, naves espaciales, navegación por satélite, radio HF en latitudes altas |
+| S (tormentas de radiación solar) | Flujo de protones de alta energía | De S1 a S5 | Satélites, radio HF polar, exposición a radiación |
+| R (apagones de radio) | Intensidad de las llamaradas de rayos X | De R1 (llamarada M1) a R5 (X20) | Radio HF en el lado iluminado, señales de navegación de baja frecuencia |
 
-## La escala G: tormentas geomagnéticas y Kp
+Lo esencial en cuatro ideas:
 
-La escala G es la que se conecta directamente con el [índice Kp](/es/guides/what-is-the-kp-index): G1 es Kp 5, G2 es Kp 6, G3 es Kp 7, G4 es Kp 8 (incluido 9 menos) y G5 es Kp 9. La NOAA indica que el índice Kp se obtiene a partir de mediciones de magnetómetros en tierra, y en su página del índice señala que un valor de 5 o más indica una tormenta geomagnética.
+- Solo la escala G se corresponde con el Kp: G1 es Kp 5 y G5 es Kp 9.
+- La escala R reacciona en el momento en que se observa una llamarada, porque su luz llega a la velocidad de la luz; una tormenta geomagnética suele seguir a una eyección de masa coronal (de 15 horas a varios días) o a una corriente de viento solar rápido.
+- Las tablas de la NOAA describen efectos en radio HF, navegación de baja frecuencia, satélites y redes eléctricas, y no mencionan los enlaces de 2,4 y 5,8 GHz que usa la mayoría de los drones de consumo.
+- Ninguna de las tres es una cifra de "volar o no volar" específica para drones: úsalas como contexto junto con el [panel de FlyDroneMap](/es) y los avisos del propio aparato.
 
-Para la navegación, la tabla de la escala G enumera estos efectos:
+## La escala G y su vínculo con el Kp
 
-- G2: la propagación de la radio HF puede debilitarse en latitudes altas.
-- G3: problemas intermitentes de navegación por satélite y de navegación por radio de baja frecuencia.
-- G4: navegación por satélite degradada durante horas; navegación por radio de baja frecuencia interrumpida.
+La escala G es la que enlaza directamente con el [índice Kp](/es/guides/what-is-the-kp-index): G1 es Kp 5, G2 es Kp 6, G3 es Kp 7, G4 es Kp 8 (incluido el 9-) y G5 es Kp 9. La NOAA describe el Kp como derivado de medidas de magnetómetros en tierra y apunta que un valor de 5 o más indica una tormenta geomagnética.
 
-Los eventos G1 y G2 son los más frecuentes. La tabla de la NOAA indica unos 1700 eventos G1 y 600 G2 por ciclo solar, frente a unos 4 de G5. Por eso un Kp de 5 o 6 no es raro, y conviene saber qué puede y qué no puede significar para un vuelo. Cómo interactúan las tormentas con el GPS y la brújula se explica con más detalle en [cómo afecta el Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability).
+Para la navegación, la tabla de la escala G recoge estos efectos:
 
-## La escala S: tormentas de radiación solar
+- G2: la propagación de radio HF puede desvanecerse en latitudes altas.
+- G3: problemas intermitentes de navegación por satélite y de radionavegación de baja frecuencia.
+- G4: navegación por satélite degradada durante horas; radionavegación de baja frecuencia alterada.
 
-La escala S califica el flujo de protones de alta energía cerca de la Tierra, de S1 a S5. La tabla de la NOAA enumera los efectos sobre todo como problemas de satélites (por ejemplo, errores de un solo evento), exposición a la radiación de astronautas y degradación o apagón de la radio HF en las regiones polares. S2 menciona además que pasajeros y tripulación de aviones que vuelan alto en latitudes altas podrían estar expuestos. La tabla no enumera efectos sobre la navegación de drones de consumo, así que en un vuelo típico a baja altura la escala S es información de contexto y no un dato para decidir.
+Los eventos G1 y G2 son los más comunes: la tabla de la NOAA cuenta unos 1.700 G1 y 600 G2 por ciclo solar, frente a unos 4 G5. Por eso un Kp de 5 o 6 no es raro y conviene saber qué puede y qué no puede significar para un vuelo. La explicación más larga de cómo interactúan las tormentas con el GPS y la brújula está en [cómo afecta el Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability).
 
-## La escala R: apagones de radio
+## La escala S, en dos párrafos
 
-La escala R está ligada a la clase de rayos X máxima de una fulguración solar:
+La escala S valora el flujo de protones de alta energía cerca de la Tierra, de S1 a S5. La tabla de la NOAA lista los efectos sobre todo como problemas en satélites (como los fallos por eventos individuales), exposición a radiación de astronautas y degradación o apagón de radio HF en las regiones polares. S2 menciona también que pasajeros y tripulación de aviones que vuelan alto en latitudes altas pueden quedar expuestos.
 
-| Nivel | Clase de fulguración | Descripción de la NOAA del efecto en radio HF |
+La tabla no lista efectos sobre la navegación de drones de consumo, así que en un vuelo normal a baja altura la escala S es información de fondo y no un dato para decidir.
+
+## La escala R y el apagón de radio
+
+La escala R depende de la clase de rayos X en el pico de una llamarada solar:
+
+| Nivel | Clase de llamarada | Descripción de la NOAA del efecto en radio HF |
 |---|---|---|
-| R1 (Menor) | M1 | Degradación débil o menor de la radio HF en el lado iluminado |
-| R2 (Moderado) | M5 | Apagón limitado en el lado iluminado, pérdida de contacto durante decenas de minutos |
-| R3 (Fuerte) | X1 | Apagón de área amplia, pérdida de contacto durante aproximadamente una hora |
-| R4 (Severo) | X10 | Apagón en la mayor parte del lado iluminado durante una a dos horas |
-| R5 (Extremo) | X20 | Apagón total de la radio HF en todo el lado iluminado durante varias horas |
+| R1 (menor) | M1 | Degradación débil o menor de la radio HF en el lado iluminado |
+| R2 (moderado) | M5 | Apagón limitado en el lado iluminado, pérdida de contacto durante decenas de minutos |
+| R3 (fuerte) | X1 | Apagón en una zona amplia, pérdida de contacto de radio durante cerca de una hora |
+| R4 (severo) | X10 | Apagón en la mayor parte del lado iluminado durante una o dos horas |
+| R5 (extremo) | X20 | Apagón total de HF en todo el lado iluminado durante varias horas |
 
-La misma tabla indica que las señales de navegación de baja frecuencia se degradan en todos los niveles, y menciona mayores errores de navegación por satélite solo en R5. La página de la NOAA sobre apagones de radio explica que el apagón afecta principalmente a las comunicaciones HF en la banda de 3 a 30 MHz, y que lo provocan los rayos X y la radiación ultravioleta extrema al ionizar las capas bajas de la ionosfera en el lado iluminado.
+La misma tabla lista las señales de navegación de baja frecuencia como degradadas en todos los niveles y solo menciona mayores errores de navegación por satélite en R5. La página de la NOAA sobre apagones de radio dice que el apagón afecta sobre todo a las comunicaciones HF de 3 a 30 MHz, por la radiación de rayos X y ultravioleta extremo que ioniza las capas bajas de la ionosfera en el lado iluminado.
 
-Otras investigaciones sobre fulguraciones fuertes han medido cambios en el contenido total de electrones y en la calidad del posicionamiento GNSS. Por ejemplo, un estudio del periodo muy activo de octubre de 2014, con muchas fulguraciones de clase M y X, encontró mayores desviaciones de coordenadas en tres estaciones europeas que en periodos más tranquilos. Ese trabajo trataba de posicionamiento de precisión, no del mantenimiento de posición de un dron de consumo, y la escala R de la NOAA no asigna ningún efecto sobre el GPS a R2–R4. Considera la perturbación del GPS por fulguraciones como posible, no como consecuencia garantizada de un nivel R concreto. El mecanismo se detalla en [cómo afectan las erupciones solares a la navegación del dron](/es/guides/how-solar-flares-affect-drone-navigation).
+Otras investigaciones sobre llamaradas fuertes han medido cambios en el contenido total de electrones y en la calidad del posicionamiento GNSS. Por ejemplo, un estudio del periodo muy activo de octubre de 2014, con muchas llamaradas de clase M y X, encontró mayores desviaciones de coordenadas en tres estaciones europeas que en periodos más calmados. Ese trabajo trataba de posicionamiento de precisión, no del mantenimiento de posición de un dron de consumo, y la escala R de la NOAA no asigna efecto GPS de R2 a R4. Considera la perturbación GPS por llamaradas como posible, no como consecuencia garantizada de un nivel R. El mecanismo se cuenta con más detalle en [cómo afectan las erupciones solares a la navegación del dron](/es/guides/how-solar-flares-affect-drone-navigation).
 
-## Por qué el momento difiere entre escalas
+## Por qué los relojes no coinciden
 
-La NOAA señala que el efecto de una fulguración sobre el lado iluminado de la atmósfera ocurre al mismo tiempo que se observa el evento, porque la energía viaja a la velocidad de la luz. Una tormenta geomagnética, en cambio, suele depender de una eyección de masa coronal o de una corriente de viento solar rápido. La NOAA indica que las eyecciones dirigidas a la Tierra más rápidas pueden llegar en 15 a 18 horas, y las más lentas tardan varios días. Por eso un valor alto de la escala R y un Kp alto muchas veces no coinciden en el tiempo.
+La NOAA indica que el efecto de una llamarada sobre el lado iluminado de la atmósfera ocurre a la vez que se observa el suceso, porque la energía viaja a la velocidad de la luz. Una tormenta geomagnética, en cambio, depende normalmente de una eyección de masa coronal o de una corriente de viento solar rápido, y la NOAA afirma que las eyecciones dirigidas hacia la Tierra más rápidas pueden llegar en 15 a 18 horas, y las lentas tardan varios días. Por eso un valor alto de R y un Kp alto suelen no coincidir en el tiempo: primero la llamarada, la tormenta después.
 
-## Errores comunes
+## Dónde suelen resbalar los pilotos
 
-- Tratar el Kp como el panorama completo. Un Kp tranquilo no dice nada de una fulguración ocurrida en la última hora.
-- Tratar las escalas como una puntuación combinada. G, S y R son independientes.
-- Suponer que un valor alto de G o R significa que fallará el enlace de control. Las escalas de la NOAA no describen efectos sobre enlaces de 2.4 GHz o 5.8 GHz.
-- Suponer que los números son pronósticos de problemas para drones. Describen impactos generales en muchas tecnologías y regiones.
-- Ignorar los avisos del propio dron porque los números de clima espacial parecen tranquilos. La señal GNSS débil, los errores de brújula y la interferencia de radio local tienen muchas causas que no son solares.
+Cinco resbalones frecuentes: Tratar el Kp como el cuadro completo. Un Kp tranquilo no dice nada de una llamarada ocurrida en la última hora; Tratar las escalas como una nota conjunta. G, S y R son independientes; Suponer que un valor alto de G o R implica que fallará el enlace de control. Las escalas de la NOAA no describen efectos en enlaces de 2,4 o 5,8 GHz; Suponer que los números son pronósticos de problemas de drones. Describen impactos generales en muchas tecnologías y regiones; Ignorar los avisos del propio aparato porque el clima espacial parece tranquilo. El GNSS débil, los errores de brújula y la interferencia de radio local tienen muchas causas que no son solares.
 
-## Lista de verificación previa al vuelo
+## Preguntas sueltas
 
-- Consulta el valor actual de Kp y ten en cuenta que es una estimación basada en intervalos de tres horas.
-- Si haces trabajo de precisión, mira el último gráfico de flujo de rayos X de GOES de la NOAA, que se actualiza cada minuto.
-- Lee el pronóstico a 3 días de la NOAA, que se emite cada 12 horas y desglosa la previsión para cada una de las tres categorías de escala.
-- Decide de antemano qué harás si baja el número de satélites GPS o la brújula avisa: aterrizar, pasar a control manual o esperar.
-- Sigue el manual de tu aeronave y la normativa local; la información de clima espacial no sustituye a ninguno de los dos.
+**¿Es lo mismo el índice Kp que la escala G?** No exactamente, pero están ligados. La escala G es una valoración de cinco pasos derivada del Kp: el Kp 5 es G1 y el Kp 9 es G5.
 
-## Preguntas frecuentes
+**¿Qué escala importa más para el GPS del dron?** Las tablas de la NOAA ligan los efectos en navegación por satélite sobre todo a la escala G (de G3 en adelante) y, en el extremo, a R5. Para vuelos normales, un G de 3 o más es el aviso más claro en las propias palabras de la NOAA.
 
-### ¿Es lo mismo el índice Kp que la escala G?
+**¿Un evento de escala R afecta al enlace de control del dron?** La NOAA describe los apagones R como efectos sobre la radio HF (3 a 30 MHz) y las señales de navegación de baja frecuencia; no lista las bandas de 2,4 o 5,8 GHz que usan la mayoría de los drones de consumo para control y vídeo.
 
-No exactamente, pero están ligados. La escala G es una calificación de cinco niveles derivada del Kp: Kp 5 es G1 y Kp 9 es G5.
+**¿Puedo decidir si vuelo solo con estas escalas?** No. Describen impactos generales del clima espacial, no las condiciones en tu sitio. Combínalas con el estado de tu aparato, el tiempo local y las normas del lugar donde vuelas.
 
-### ¿Qué escala importa más para el GPS del dron?
+## Antes de despegar
 
-Las tablas de la NOAA vinculan los efectos sobre la navegación por satélite sobre todo con la escala G (G3 y superiores) y, en el extremo, con R5. Para vuelos normales, los valores G de 3 o más son la señal de aviso más clara según la propia redacción de la NOAA.
+- Comprueba el Kp actual y recuerda que es una estimación basada en intervalos de tres horas.
+- Si haces trabajo de precisión, mira el último gráfico de flujo de rayos X GOES de la NOAA, que se actualiza cada minuto.
+- Lee el pronóstico a tres días de la NOAA, emitido cada 12 horas y desglosado para cada una de las tres categorías de escala.
+- Decide de antemano qué harás si baja el número de satélites o la brújula avisa: aterrizar, pasar a manual o esperar.
+- Sigue el manual del aparato y la normativa local; la información de clima espacial no sustituye ni a uno ni a la otra.
 
-### ¿Un evento de la escala R afecta al enlace de control de mi dron?
-
-La NOAA describe los apagones de la escala R como un efecto sobre la radio HF (3 a 30 MHz) y las señales de navegación de baja frecuencia. No menciona las bandas de 2.4 GHz o 5.8 GHz que usan la mayoría de los drones de consumo para el control y el vídeo.
-
-### ¿Puedo decidir si vuelo solo con estas escalas?
-
-No. Describen impactos generales del clima espacial, no las condiciones de tu zona de vuelo. Combínalas con el estado de tu aeronave, el tiempo local y las normas del lugar donde vuelas.
-
-## Fuentes y lecturas recomendadas
+## Referencias de la NOAA y estudios
 
 - [NOAA Space Weather Prediction Center — NOAA Space Weather Scales](https://www.spaceweather.gov/noaa-scales-explanation)
 - [NOAA Space Weather Prediction Center — Solar Flares (Radio Blackouts)](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts)

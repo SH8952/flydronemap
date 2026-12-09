@@ -3,7 +3,7 @@ title: "Cómo afectan las erupciones solares a la navegación del dron"
 metaTitle: "Erupciones solares y navegación del dron"
 description: "Por qué una erupción solar fuerte puede degradar el GPS de tu dron en minutos aunque el Kp esté tranquilo, y cómo distinguirla de una tormenta geomagnética."
 publishedAt: "2026-09-04"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["solar-flare", "gps", "space-weather", "navigation"]
 category: "space-weather-gps"
 image: "/guides/images/how-solar-flares-affect-drone-navigation.webp"
@@ -11,98 +11,55 @@ imageCredit: "Ivana Cajina"
 imageCreditUrl: "https://unsplash.com/@von_co?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Imagina un vuelo de mapeo de precisión en el que el mantenimiento de posición del GPS se degrada durante un rato aunque el índice Kp siga marcando un tranquilo 2. Una cosa que merece la pena revisar en esa situación es el gráfico de flujo de rayos X de la NOAA. Una erupción solar fuerte actúa sobre el lado iluminado de la atmósfera terrestre en cuestión de minutos, lo que sigue un reloj distinto al de las tormentas geomagnéticas, más lentas, que la mayoría de las herramientas meteorológicas para drones están pensadas para rastrear.
+Es un día de Kp 2, todo en calma, y aun así el GPS del dron se comporta raro. ¿Puede ser una erupción solar? Puede, y la respuesta no se busca en el indicador de Kp sino en el gráfico de flujo de rayos X de la NOAA. La razón es que una llamarada es otro suceso, con otro reloj: su radiación llega a la Tierra en unos 8 minutos, y según la NOAA su efecto sobre la cara iluminada de la alta atmósfera ocurre en el mismo instante en que se observa la llamarada.
 
-## Puntos clave
+Esta guía trata de ese hueco: qué hace una llamarada, cuánto de eso se puede atribuir de verdad a un dron y cómo distinguir un problema de llamarada de uno de tormenta.
 
-- La radiación de una erupción solar llega a la Tierra en unos 8 minutos, y la NOAA indica que su efecto sobre el lado iluminado de la atmósfera superior ocurre al mismo tiempo que se observa el evento.
-- Los efectos que la NOAA documenta para las erupciones son apagones de radio HF (3 a 30 MHz) y señales de navegación de baja frecuencia degradadas. La escala R de la NOAA menciona mayores errores de navegación por satélite solo en R5.
-- La investigación sobre erupciones fuertes ha medido un aumento del contenido electrónico de la ionosfera y errores mayores en el posicionamiento GNSS de precisión. Ninguna fuente revisada aquí cuantifica el efecto sobre el mantenimiento de posición de un dron de consumo.
-- Las ráfagas de radio solares, poco frecuentes, también pueden perturbar la recepción del GPS durante unos minutos.
-- El Kp informa sobre tormentas geomagnéticas, no sobre erupciones. El flujo de rayos X en vivo es el dato relevante para las erupciones.
+## Dos relojes distintos
 
-## Erupciones y CME no son lo mismo
+La gente dice "tormenta solar" para dos cosas diferentes. Una llamarada es una ráfaga de radiación, rayos X y ultravioleta extremo, y llega con la luz. Una eyección de masa coronal (CME) es una nube de plasma cargado lanzada por el Sol, y tarda mucho más: la NOAA da 15 a 18 horas para las más rápidas dirigidas hacia la Tierra y varios días para las lentas. Las CME son las que provocan las tormentas geomagnéticas, y por eso son las que aparecen en el Kp.
 
-Se suele decir "tormenta solar" para ambas cosas, pero se comportan de forma distinta.
+Suelen viajar juntas. La NOAA señala que las CME ocurren normalmente con llamaradas, y la NASA dice que las llamaradas más fuertes casi siempre se correlacionan con CME; por eso a una llamarada fuerte suele seguirle, un día más tarde, una tormenta geomagnética. Pero no es una garantía: puede haber una llamarada sin CME dirigida hacia nosotros. Si quieres seguir la parte lenta, el efecto de las tormentas en latitudes altas se cuenta en la guía sobre [la temporada de auroras y las anomalías de navegación](/es/guides/aurora-season-and-high-latitude-drone-navigation-anomalies).
 
-| | Erupción solar | Eyección de masa coronal (CME) |
+| Pista | Si viene de una llamarada | Si viene de una tormenta |
 |---|---|---|
-| Qué es | Una ráfaga de radiación (rayos X y ultravioleta extremo) | Una nube de plasma cargado lanzada desde el Sol |
-| Tiempo en llegar a la Tierra | Unos 8 minutos, el tiempo que tarda la luz | NOAA: tan poco como 15 a 18 horas las más rápidas dirigidas a la Tierra, varios días las más lentas |
-| Dónde actúa | El lado iluminado de la atmósfera terrestre | El entorno magnético y la ionosfera de la Tierra, con los efectos más fuertes en latitudes altas |
-| Escala relacionada | R (Apagones de Radio) | G (Tormentas Geomagnéticas), a través del Kp |
-| Duración | De minutos a horas | Una tormenta resultante puede durar horas o más |
+| Cuándo empieza | Cuando la llamarada alcanza su pico, en minutos | Se construye durante horas, a menudo un día o más tras la erupción |
+| Kp | Suele seguir bajo | Sube; 5 o más ya es tormenta |
+| Dónde se nota | Cara iluminada | Más fuerte en latitudes altas, llegando más abajo en tormentas grandes |
+| Qué abrir | Flujo de rayos X GOES y alertas de la escala R | Kp, escala G y pronósticos de aurora |
+| Cuánto dura | De decenas de minutos a unas horas | Horas o más |
 
-La NOAA señala que las CME suelen producirse junto con erupciones, y la NASA afirma que las erupciones más fuertes casi siempre están correlacionadas con CME. Por eso una gran erupción suele ir seguida de una tormenta geomagnética un día o más después, aunque una erupción también puede ocurrir sin una CME dirigida a la Tierra.
+## Qué le hace una llamarada al cielo que tienes encima
 
-## Cómo perturba una erupción la ionosfera
+Según la NOAA, el exceso de rayos X y ultravioleta extremo ioniza las capas bajas de la ionosfera en el lado iluminado de la Tierra. El resultado más conocido es un apagón de radio, sobre todo en la banda HF de 3 a 30 MHz, que según la NASA puede durar minutos o, en el peor de los casos, horas.
 
-La NOAA explica que el aumento de rayos X y radiación ultravioleta extrema de una erupción ioniza las capas bajas de la ionosfera en el lado iluminado de la Tierra. Eso produce un apagón de radio: la ausencia de comunicación HF, principalmente en la banda de 3 a 30 MHz. La NASA describe el resultado como apagones de señales de radio que pueden durar minutos o, en el peor de los casos, horas.
+La NOAA lo gradúa por la clase de rayos X en el pico de la llamarada, y la duración del efecto en HF crece con la clase: decenas de minutos en R2 (M5), cerca de una hora en R3 (X1) y de una a dos horas en R4 (X10). Las señales de navegación de baja frecuencia siguen un patrón parecido: degradadas durante intervalos breves en R1, decenas de minutos en R2 y cerca de una hora en R3. Los errores mayores de navegación por satélite solo aparecen en la tabla en R5 (X20). La tabla completa está en la guía sobre las [escalas de clima espacial de la NOAA](/es/guides/understanding-noaa-space-weather-scales).
 
-La escala R de la NOAA vincula la gravedad con la clase máxima de rayos X de la erupción, y la duración de los efectos en HF crece con la clase: decenas de minutos en R2 (M5), alrededor de una hora en R3 (X1) y de una a dos horas en R4 (X10). La misma tabla indica que las señales de navegación de baja frecuencia se degradan durante intervalos breves en R1, decenas de minutos en R2 y cerca de una hora en R3, y menciona mayores errores de navegación por satélite solo en R5 (X20). Consulta [las escalas de la NOAA explicadas](/es/guides/understanding-noaa-space-weather-scales) para ver la tabla completa.
+Un detalle fácil de pasar por alto: esto solo ocurre en el lado iluminado. Que un vuelo concreto esté expuesto depende de dónde esté el Sol sobre tu posición en ese momento.
 
-Solo el hemisferio iluminado está expuesto a este efecto. Que un vuelo concreto se vea afectado depende, por tanto, de dónde esté el Sol respecto al lugar de vuelo en ese momento.
+## Qué mirar antes de un vuelo de precisión
 
-## Qué dice la investigación sobre el GNSS
+Los gráficos de rayos X GOES de la NOAA llevan promedios de 1 minuto en dos bandas y se actualizan cada minuto, y la NOAA envía alertas cuando una llamarada llega a M5. El pronóstico a tres días, emitido cada 12 horas, desglosa la actividad prevista y observada para cada una de las tres categorías de escala. Como el efecto de una llamarada llega a la vez que se observa, el gráfico en vivo es la comprobación útil antes de despegar, y el pronóstico sirve para planificar los días siguientes.
 
-Las señales de navegación por satélite atraviesan la ionosfera, y todo lo que cambie su contenido de electrones cambia el tiempo de viaje de la señal. Un estudio del periodo muy activo de octubre de 2014 midió un contenido total de electrones típico a mediodía de 30 a 40 TECU, con picos por encima de 50 TECU, y un aumento adicional de unos 10 TECU en días de erupciones de clase X respecto a los días tranquilos anteriores. En el mismo periodo, las desviaciones de coordenadas en tres estaciones europeas fueron al menos el doble que en un periodo más tranquilo. Las variaciones verticales comunicadas en el posicionamiento de punto preciso estuvieron en el rango de milímetros a unos 12 cm.
+Y con proporción: la tabla de la NOAA cuenta unos 2.000 eventos R1 por ciclo solar, unos 175 en R3 y unos 8 en R4. Un día de llamarada no es automáticamente un día peligroso para volar, y las fuentes no cuantifican efectos a nivel de dron.
 
-Estas cifras proceden de posicionamiento de alta precisión en estaciones fijas. Muestran que las erupciones y los periodos activos pueden importar para trabajos de nivel centimétrico, como el mapeo con RTK o PPP. No se traducen directamente en un valor de error para el mantenimiento de posición de un dron de consumo, y ninguna fuente revisada para esta guía da uno.
+Para volar a diario basta una ojeada al gráfico de rayos X junto al Kp. Si el GPS se vuelve inestable en mitad de una misión de precisión y hay una llamarada reciente en el gráfico, cuéntala como una causa posible entre las habituales. Espera a que pase, porque los efectos HF documentados duran de decenas de minutos a un par de horas, y ten un plan manual listo, como describe la guía sobre [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak). El [panel de FlyDroneMap](/es) cubre el Kp, pero no sustituye al gráfico de rayos X.
 
-## Ráfagas de radio solares
+## Lo que muestra la investigación GNSS y lo que no
 
-Aparte del efecto ionosférico, una erupción puede producir una ráfaga de ruido de radio en las frecuencias que usa el GPS. El servicio de clima espacial de la Oficina de Meteorología de Australia indica que esa interferencia se espera solo unas pocas veces por ciclo solar y solo durante unos minutos cada vez. Puede reducir la relación señal-ruido durante la adquisición de señal, aunque un enganche ya establecido rara vez se pierde, y describe un evento de 2006 que causó pérdida de enganche con satélites GPS durante unas dos horas en un observatorio. Es algo raro y no es motivo para esperar problemas en cada día con erupciones.
+Las señales de navegación por satélite atraviesan la ionosfera, así que cualquier cosa que cambie su contenido de electrones cambia su tiempo de viaje. Un estudio del periodo muy activo de octubre de 2014 midió un contenido total de electrones típico al mediodía de 30 a 40 TECU, con picos por encima de 50, y unos 10 TECU más en los días de llamaradas de clase X que en los días tranquilos previos. En ese mismo periodo, las desviaciones de coordenadas en tres estaciones europeas fueron al menos el doble de grandes que en un tramo más calmado, con variaciones verticales en el posicionamiento preciso que iban de milímetros a unos 12 cm.
 
-## Erupción o tormenta geomagnética: cómo distinguirlas
+Son resultados de estaciones fijas de alta precisión. Son una buena razón para cuidarse en trabajos de nivel centimétrico como la cartografía con RTK o PPP, pero no son una cifra de error para el mantenimiento de posición de un dron de consumo, y ninguna de las fuentes revisadas para esta guía da una. Si alguien te cita cuántos metros mueve una llamarada a un dron de aficionado, pregunta de dónde sale el número.
 
-| Pista | Provocado por erupción | Provocado por tormenta |
-|---|---|---|
-| Momento | Empieza cuando la erupción alcanza su pico, en cuestión de minutos | Se desarrolla durante horas, a menudo un día o más después de la erupción |
-| Kp | A menudo todavía bajo | Subiendo; 5 o más indica tormenta |
-| Ubicación | Lado iluminado | Más fuerte en latitudes altas, puede llegar a latitudes más bajas en tormentas grandes |
-| Dónde mirar | Flujo de rayos X de GOES, alertas de la escala R | Kp, escala G, pronósticos de aurora |
-| Duración típica | De decenas de minutos a unas horas | Horas o más |
+Aparte de la ionosfera, una llamarada puede emitir una ráfaga de ruido de radio en las frecuencias que usa el GPS. El servicio de clima espacial de la Oficina de Meteorología de Australia la espera solo unas pocas veces por ciclo solar y durante unos minutos cada vez; puede reducir la relación señal-ruido mientras el receptor adquiere señales, aunque un enganche ya establecido rara vez se pierde. Describe un evento de 2006 que provocó pérdida de enganche con los satélites GPS durante unas dos horas en un único observatorio. Sobre cómo se relaciona la actividad solar con el propio enlace de control, mira [viento solar e interferencia en las comunicaciones del dron](/es/guides/solar-wind-and-drone-communication-interference).
 
-Para las tormentas y sus efectos en latitudes altas, consulta [aurora y anomalías de navegación en latitudes altas](/es/guides/aurora-season-and-high-latitude-drone-navigation-anomalies). La guía relacionada sobre centelleo ionosférico explica ese mecanismo con más profundidad.
+## Respuestas rápidas
 
-## Qué vigilar antes y durante el vuelo
+**¿Una llamarada interfiere el enlace de radio del dron?** Los efectos documentados de las llamaradas son sobre la radio HF, sobre la navegación de baja frecuencia y, en investigación, sobre la precisión GNSS. Ninguna de las fuentes revisadas describe llamaradas que interfieran enlaces de control de 2,4 o 5,8 GHz.
 
-Los gráficos de rayos X de GOES de la NOAA contienen promedios de 1 minuto en dos bandas y se actualizan cada minuto. La NOAA envía alertas de clima espacial a partir del nivel M5. El pronóstico a 3 días se emite cada 12 horas, con la información prevista y observada desglosada para cada una de las tres categorías de escala. Como el efecto de una erupción ocurre al mismo tiempo que se observa, el gráfico en vivo es la comprobación previa útil; un pronóstico ayuda con los días siguientes.
+**¿Por qué el Kp está tranquilo durante una llamarada?** El Kp mide la perturbación geomagnética, que depende de partículas cargadas y campos magnéticos que llegan del Sol. La radiación de una llamarada llega en minutos, mientras que una CME tarda al menos unas 15 horas. **¿Debo dejar de volar cada vez que hay una llamarada?** Las fuentes no dan ninguna regla para drones. Mira la clase de la llamarada y cómo se comporta el posicionamiento de tu aparato y decide según tu misión y la normativa local.
 
-## Errores comunes
-
-- Usar el Kp como comprobación completa del clima espacial.
-- Culpar a un enlace de radio o a un fallo del dron sin considerar otras causas. Muchas cosas degradan el posicionamiento: obstáculos, multitrayecto, pocos satélites e interferencias locales.
-- Suponer que cualquier día con erupciones implica un vuelo peligroso. La tabla de la NOAA cuenta unos 2000 eventos R1 por ciclo solar, pero solo unos 175 en R3 y unos 8 en R4, y las fuentes disponibles no cuantifican los efectos a nivel de dron.
-- Olvidar que el efecto solo se da en el lado iluminado.
-
-## Lista de verificación
-
-- Antes de un trabajo de precisión, mira el flujo de rayos X de GOES en vivo y cualquier alerta activa de la escala R, además del Kp.
-- Si el GPS se vuelve inestable durante una misión de precisión, considera una erupción reciente como una causa posible, junto con las habituales.
-- Si sospechas un efecto de erupción, espera y observa. Los efectos documentados en HF duran de decenas de minutos a un par de horas, según el nivel.
-- Ten preparada una alternativa manual. Consulta [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak).
-- Usa el [panel de FlyDroneMap](/es) para ver el Kp, pero recuerda que no sustituye al gráfico de rayos X para las erupciones.
-
-## Preguntas frecuentes
-
-### ¿Una erupción solar interfiere el enlace de radio de mi dron?
-
-Los efectos documentados de las erupciones se dan en la radio HF, la navegación de baja frecuencia y, según la investigación, en la precisión del GNSS. Ninguna de las fuentes revisadas para esta guía describe erupciones que interfieran enlaces de control de 2.4 GHz o 5.8 GHz.
-
-### ¿Con qué rapidez afecta una erupción a la atmósfera?
-
-La NOAA dice que el efecto sobre el lado iluminado ocurre al mismo tiempo que se observa el evento. La NASA da un tiempo de viaje de la luz desde el Sol de unos 8 minutos.
-
-### ¿Por qué el Kp está tranquilo durante una erupción?
-
-El Kp mide la perturbación geomagnética, que depende de partículas cargadas y campos magnéticos que llegan desde el Sol. La radiación de una erupción llega en minutos, mientras que una CME tarda al menos unas 15 horas.
-
-### ¿Tengo que dejar de volar cada vez que hay una erupción?
-
-Las fuentes no dan una regla para drones. Revisa la clase de la erupción y el estado del posicionamiento de tu aeronave, y decide según tu misión y la normativa local.
-
-## Fuentes y lecturas recomendadas
+## Lecturas de apoyo
 
 - [NOAA Space Weather Prediction Center — Solar Flares (Radio Blackouts)](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts)
 - [NASA Science — Solar Flares FAQs](https://science.nasa.gov/blogs/solar-cycle-25/2022/06/10/solar-flares-faqs/)

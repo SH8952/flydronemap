@@ -3,7 +3,7 @@ title: "Was ist der Kp-Index? Leitfaden zu geomagnetischen Stürmen"
 metaTitle: "Was ist der Kp-Index? Leitfaden zu Magnetstürmen"
 description: "Eine verständliche Erklärung des planetarischen Kp-Index: woher er stammt, was seine Skala von 0 bis 9 misst und warum er in Echtzeit veröffentlicht wird."
 publishedAt: "2026-08-26"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["kp-index", "space-weather", "basics"]
 category: "space-weather-gps"
 image: "/guides/images/what-is-the-kp-index.webp"
@@ -11,102 +11,73 @@ imageCredit: "Michael Mwangi"
 imageCreditUrl: "https://unsplash.com/@mwas_0254?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Der Kp-Index ist eine Zahl von 0 bis 9, die misst, wie gestört das Magnetfeld der Erde zu einem gegebenen Zeitpunkt ist, veröffentlicht von Weltraumwetterbehörden wie dem Space Weather Prediction Center der NOAA.
+Der Kp-Index ist eine Zahl zwischen 0 und 9, die angibt, wie stark das Magnetfeld der Erde gerade gestört ist. Veröffentlicht wird er unter anderem vom Space Weather Prediction Center (SWPC) der NOAA. Wer Drohnen fliegt, begegnet ihm meist als farbiger Balken in der Wetter-App – und fragt sich, ab wann er zählt.
 
-## Das Wichtigste in Kürze
+## Woher die Zahl kommt
 
-- Kp fasst die von bodengestützten Magnetometern gemessene magnetische Störung in 3-Stunden-Intervallen zusammen; es ist ein planetarischer Wert, kein lokaler.
-- Die NOAA spricht ab Kp 5 von einem geomagnetischen Sturm, und ihre Sturmskala G1–G5 entspricht Kp 5–9.
-- Kp misst die Störung des Magnetfelds am Boden. Es ist keine direkte Messung der GPS-Signalqualität oder des Kompassfehlers Ihrer Drohne.
-- Die geschätzte Kp-Kurve der NOAA wird jede Minute aktualisiert, die endgültigen Werte erstellt dagegen das GFZ Potsdam separat.
-- Lesen Sie für die Flugplanung den aktuellen Wert zusammen mit Vorhersage und Trend, nicht als Einzelzahl.
+Grundlage sind Magnetometer an Bodenstationen rund um den Globus. Aus den Messungen jedes 3-Stunden-Fensters entsteht ein einziger Wert für die ganze Erde, daher „planetarischer“ Kp-Index. Er beschreibt also die weltweite geomagnetische Aktivität, nicht die Lage über Ihrem Startplatz.
 
-## Woher er stammt
+Eingeführt hat den Index 1949 Julius Bartels. Den offiziellen Wert berechnet heute das GFZ Potsdam aus 13 Observatorien, überwiegend auf der Nordhalbkugel und in subauroralen Breiten. Jede Station liefert zunächst einen lokalen K-Wert, abgeleitet aus der größten Schwankung der horizontalen Magnetfeldkomponenten im Zeitfenster; Kp ist der Mittelwert der standardisierten Stationswerte. Die Skala ist quasi-logarithmisch und in Dritteln angegeben – deshalb tauchen Werte wie 4- oder 5+ auf.
 
-Kp wird aus Messungen eines weltweiten Netzwerks bodengestützter Magnetometer abgeleitet. Alle 3 Stunden werden diese Messwerte zu einem einzigen planetarischen Wert zusammengefasst — daher „planetarischer Kp-Index" —, der geomagnetische Aktivität weltweit widerspiegelt, nicht an einem bestimmten Ort.
+Die NOAA rechnet zusätzlich eine schnelle eigene Schätzung mit weniger Magnetometern (auf ihrer Seite acht Standorte, darunter Sitka, Ottawa, Hartland, Niemegk und Canberra). Genau diese Schätzung zeigen die meisten Dashboards nahezu in Echtzeit an; das Diagramm der geschätzten 3-Stunden-Werte wird minütlich aktualisiert. Weil beides getrennte Produkte sind, können Live-Schätzung und der spätere endgültige Wert leicht voneinander abweichen.
 
-Eingeführt wurde der Index 1949 von Julius Bartels. Heute wird der offizielle Kp-Index vom GFZ Potsdam aus 13 Observatorien berechnet, die überwiegend auf der Nordhalbkugel in subaurooralen Breiten liegen. Jede Station liefert zunächst einen lokalen K-Wert für das 3-Stunden-Intervall, der auf der größten Schwankung der horizontalen Magnetfeldkomponenten beruht; Kp ist der Mittelwert der standardisierten Stationswerte. Die Skala ist quasi-logarithmisch und in Dritteln angegeben, weshalb Sie manchmal Werte wie 4- oder 5+ statt ganzer Zahlen sehen.
+## Die Skala – und was die NOAA dazu schreibt
 
-Die NOAA berechnet eine eigene Schnellschätzung aus einer kleineren Zahl von Magnetometern (auf ihrer Seite sind acht Standorte genannt, darunter Sitka, Ottawa, Hartland, Niemegk und Canberra). Dieser Wert wird in den meisten Dashboards nahezu in Echtzeit angezeigt. Beide Produkte sind getrennt, deshalb können die Live-Schätzung und der spätere endgültige Wert leicht voneinander abweichen.
+Die NOAA zählt erst ab Kp 5 von einem Sturm. Ihre G-Skala (G1 bis G5) entspricht Kp 5 bis 9, und zu jeder Stufe nennt sie technische Folgen. Für die Navigation relevant sind diese Zeilen:
 
-## Was die Skala bedeutet
-
-- Kp 0-3: Ruhig bis leicht unruhig. Normale geomagnetische Hintergrundaktivität (das GFZ beschreibt 0–3 als geringe Aktivität).
-- Kp 4: Aktiv. Geringfügige Störung, unterhalb dessen, was die NOAA als Sturm bezeichnet, und im Allgemeinen ohne betriebliche Auswirkung für die meisten Nutzer.
-- Kp 5-6: Geringer bis mäßiger geomagnetischer Sturm (G1-G2 auf der Sturmskala der NOAA).
-- Kp 7-9: Starker bis extremer geomagnetischer Sturm (G3-G5), verbunden mit größeren Sonnenereignissen.
-
-Die Skala der NOAA nennt auch, was die einzelnen Stufen für Technik bedeuten können. Hier sind nur die für die Navigation relevanten Zeilen aufgeführt:
-
-| Kp | NOAA-Stufe | Für Piloten relevante Wirkungen auf andere Systeme laut NOAA |
+| Kp | Stufe | Was die NOAA zu Navigation und Funk vermerkt |
 |---|---|---|
-| 5 | G1 (gering) | Polarlicht in hohen Breiten häufig sichtbar; keine Wirkung auf die Satellitennavigation aufgeführt |
-| 6 | G2 (mäßig) | HF-Funk kann in höheren Breiten schwächer werden; keine Wirkung auf die Satellitennavigation aufgeführt |
-| 7 | G3 (stark) | Zeitweilige Probleme bei Satellitennavigation und Langwellen-Funknavigation möglich |
-| 8 (einschließlich 9-) | G4 (schwer) | Satellitennavigation stundenlang beeinträchtigt |
-| 9 | G5 (extrem) | Satellitennavigation kann tagelang beeinträchtigt sein |
+| 0–3 | ruhig bis unruhig | Normale geomagnetische Grundaktivität (GFZ: niedrige Aktivität) |
+| 4 | aktiv | Leichte Störung, unterhalb dessen, was die NOAA Sturm nennt; für die meisten Nutzer ohne betriebliche Folgen |
+| 5 | G1, gering | Polarlicht in hohen Breiten häufig sichtbar; keine Auswirkung auf Satellitennavigation aufgeführt |
+| 6 | G2, mäßig | In höheren Breiten kann der Kurzwellenfunk schwächeln; keine Satellitennavigationsfolge aufgeführt |
+| 7 | G3, stark | Gelegentliche Probleme bei Satellitennavigation und Langwellen-Funknavigation möglich |
+| 8 (auch 9-) | G4, schwer | Satellitennavigation stundenlang beeinträchtigt |
+| 9 | G5, extrem | Satellitennavigation womöglich tagelang beeinträchtigt |
 
-## Warum er in Echtzeit veröffentlicht wird
+## Warum der Wert „live“ ist
 
-Kp wird durch Sonnenaktivität angetrieben — koronale Massenauswürfe und schnelle Sonnenwindströme, die mit der Magnetosphäre der Erde wechselwirken —, die innerhalb von Stunden ausschlagen kann. Die NOAA aktualisiert den planetarischen Kp-Index je nach Produkt etwa alle paar Minuten bis stündlich und gibt so jedem, der von geomagnetischen Bedingungen betroffen ist, ein nahezu aktuelles Bild statt der Vorhersage von gestern. Auf der Kp-Seite der NOAA wird die Kurve des geschätzten 3-Stunden-Kp jede Minute aktualisiert.
+Kp reagiert auf koronale Massenauswürfe und schnelle Sonnenwindströme, die auf die Magnetosphäre treffen – beides kann sich binnen Stunden ändern. Laut NOAA erreichen die schnellsten erdgerichteten Massenauswürfe die Erde nach nur 15 bis 18 Stunden, langsamere brauchen mehrere Tage. Raumsonden am Lagrange-Punkt L1 liefern oft nur 15 bis 60 Minuten Vorwarnung, bevor eine Stoßfront eintrifft.
 
-Die Vorwarnzeit schwankt stark. Laut NOAA können die schnellsten erdgerichteten koronalen Massenauswürfe schon nach 15–18 Stunden eintreffen, langsamere brauchen mehrere Tage, und Raumsonden am L1-Punkt liefern oft nur 15 bis 60 Minuten Vorwarnung vor dem Eintreffen einer Stoßfront.
+Zwei Dinge sollten Sie deshalb im Kopf behalten: Jeder Kp-Wert gilt für ein Dreistundenfenster in UTC, ein Morgenwert sagt also wenig über den Nachmittag. Und die 3-Tage-Vorhersage der NOAA, ein Klartextprodukt, erscheint alle 12 Stunden um 00:30 und 12:30 UTC.
 
-## Wer ihn verfolgt und warum
+## Was Kp über Ihre Drohne verrät – und was nicht
 
-Neben Polarlicht-Jägern wird Kp von Satellitenbetreibern, Stromnetzbetreibern, Kurzwellenfunk-Nutzern und — hier relevant — Drohnenpiloten beobachtet, denn erhöhte geomagnetische Aktivität kann die GPS-Positionsgenauigkeit genau dann verschlechtern, wenn präzise Navigation am wichtigsten ist.
+Kp misst die magnetische Störung am Boden. GPS-Probleme entstehen dagegen vor allem in der Ionosphäre, der geladenen Schicht der hohen Atmosphäre, die Satellitensignale durchqueren. Geomagnetische Stürme können dort die Elektronendichte erhöhen und die Signallaufzeit verändern; die NOAA nennt als Schwerpunkt hohe Breiten, weist aber darauf hin, dass starke Stürme auch in mittleren Breiten kräftige Erhöhungen auslösen können. Beides hängt zusammen, doch Kp ist nur ein indirekter Indikator.
 
-## Was Kp einem Drohnenpiloten sagt – und was nicht
+Daraus folgt:
 
-Kp misst die magnetische Störung am Boden. GPS-Probleme entstehen dagegen vor allem in der Ionosphäre, der geladenen Schicht der oberen Atmosphäre, die Satellitensignale durchqueren. Geomagnetische Stürme können dort die Elektronendichte erhöhen und damit die Signallaufzeit verändern; laut NOAA geschieht das vor allem in hohen Breiten, große Stürme können aber auch in mittleren Breiten starke Zunahmen verursachen. Beides hängt zusammen, aber Kp ist nur ein indirekter Indikator.
+- Ein hoher Kp-Wert ist ein Grund zur Vorsicht, aber keine Vorhersage eines bestimmten GPS-Fehlers. Wie groß ein Fehler ausfällt, hängt von Breitengrad, Tageszeit, Empfänger und Stärke der Störung ab.
+- Ein niedriger Kp-Wert garantiert kein sauberes GPS. Ionosphärische Szintillation, ein schnelles Flackern des Signals, tritt nach lokalem Sonnenuntergang am geomagnetischen Äquator am stärksten auf und ist weitgehend unabhängig von der Sturmstärke. Die Zahl allein gibt dort also keinen Freibrief.
 
-Daraus folgen zwei praktische Konsequenzen:
+Zum Kompass sagt das GFZ: In starken geomagnetischen Stürmen sind in hohen Breiten Abweichungen der Kompassnadel in der Größenordnung weniger Grad möglich. Das ist wenig im Vergleich zu den üblichen Ursachen von Kompassproblemen, die der [Leitfaden zu Kompasskalibrierung und magnetischen Störungen](/de/guides/compass-calibration-and-magnetic-interference) behandelt.
 
-- Ein hoher Kp-Wert ist ein Grund zur Vorsicht, keine Vorhersage eines bestimmten GPS-Fehlers. Die Größe eines Fehlers hängt von Ihrer Breite, der Tageszeit, Ihrem Empfänger und der Stärke der ionosphärischen Störung ab.
-- Ein niedriger Kp-Wert garantiert kein sauberes GPS. Ionosphärische Szintillation, eine schnelle Signalschwankung, ist um den geomagnetischen Äquator nach Sonnenuntergang am stärksten, weitgehend unabhängig von der Sturmstärke. Die Kp-Zahl allein reicht dort also nicht, um einen Flug freizugeben.
+## So lesen Sie den Wert in der Praxis
 
-Zum Kompass nennt das GFZ, dass bei starken geomagnetischen Stürmen in hohen Breiten Abweichungen der Kompassnadel in der Größenordnung von einigen Grad beobachtet werden können. Das ist ein kleiner Effekt im Vergleich zu den anderen Ursachen von Kompassproblemen, die der [Leitfaden zu Kompasskalibrierung und magnetischen Störungen](/de/guides/compass-calibration-and-magnetic-interference) behandelt.
+1. Aktuellen Wert prüfen – und ob er steigt oder fällt.
+2. In der 3-Tage-Vorhersage nachsehen, ob sich die Lage während Ihres Flugs ändert.
+3. Die UTC-Fenster in Ortszeit umrechnen.
+4. Den Wert der G-Stufe in der Tabelle oben zuordnen.
+5. Im [Dashboard](/de) den aktuellen Kp neben Wind und übrigem Wetter ansehen.
 
-## So lesen Sie Kp in der Praxis
+Wie sich die einzelnen Stufen auf Flugentscheidungen auswirken, steht im Beitrag zu den [NOAA-Weltraumwetterskalen](/de/guides/understanding-noaa-space-weather-scales) und im Artikel darüber, [wie Kp GPS und Kompass beeinflusst](/de/guides/kp-index-effect-on-gps-compass-reliability).
 
-1. Prüfen Sie den aktuellen Kp-Wert und ob er steigt oder fällt.
-2. Sehen Sie sich die 3-Tage-Vorhersage der NOAA an, ein allgemeinverständliches Produkt, das alle 12 Stunden um 00:30 und 12:30 UTC erscheint, um zu erkennen, ob sich die Lage während Ihres Fluges ändern dürfte.
-3. Beachten Sie, dass die Kp-Zeitfenster in UTC definiert sind; rechnen Sie sie in Ihre Ortszeit um.
-4. Vergleichen Sie die Zahl mit der G-Stufe, die zeigt, was die NOAA auf dieser Stufe für Technik erwartet.
-5. Prüfen Sie im [Dashboard](/de) den aktuellen Wert zusammen mit Wind und anderen Wetterdaten.
+## Typische Fehlgriffe
 
-## Häufige Fehler
+Kp 4 als Sturm zu bezeichnen, obwohl die NOAA den Sturmbereich erst bei Kp 5 beginnen lässt, ist der häufigste. Fast ebenso verbreitet: Kp als GPS-Genauigkeitsanzeige zu lesen – nutzen Sie ihn als Warnflagge und behalten Sie Satellitenanzahl und Fix-Qualität in der Flug-App im Blick. Wer einen langen Flug auf einen einzigen Wert stützt, übersieht, dass sich der Index im Dreistundentakt ändert. Und wer meint, ein Sturm zähle nur, wenn Polarlicht zu sehen ist, vergisst, dass Polarlicht ein Nachtphänomen ist, das Tageslicht oder Wolken verdecken können.
 
-- Kp 4 als Sturm behandeln. Die NOAA beginnt den Sturmbereich erst bei Kp 5.
-- Kp als GPS-Genauigkeitsanzeige lesen. Nutzen Sie es als Warnsignal und beobachten Sie weiterhin Satellitenzahl und Fixqualität in Ihrer Flug-App.
-- Einen Wert für einen langen Flug verwenden. Der Index ändert sich im 3-Stunden-Takt, ein Morgenwert sagt wenig über den Nachmittag.
-- Annehmen, ein Polarlicht müsse sichtbar sein, damit ein Sturm relevant ist. Polarlicht ist ein Nachtphänomen und kann durch Tageslicht oder Wolken verdeckt sein.
+## Fragen und Antworten
 
-Wie sich die einzelnen Stufen auf Flugentscheidungen auswirken, lesen Sie im Leitfaden zu den [Weltraumwetter-Skalen der NOAA](/de/guides/understanding-noaa-space-weather-scales) und im Beitrag [Wie der Kp-Index GPS und Kompass beeinflusst](/de/guides/kp-index-effect-on-gps-compass-reliability).
-
-## Häufige Fragen
-
-### Welcher Kp-Wert gilt als normal?
-
-Das GFZ beschreibt Kp 0–3 als geringe Aktivität, und die Sturmskala der NOAA beginnt bei Kp 5. An den meisten Tagen liegt der Wert unterhalb des Sturmbereichs.
-
-### Ist der Kp-Index überall auf der Erde gleich?
-
-Er ist ein planetarischer Wert aus einer Reihe von Observatorien und beschreibt daher die globale Aktivität, nicht die Bedingungen über Ihrem Startplatz. Lokale Effekte können abweichen, besonders zwischen äquatorialen und polaren Regionen.
-
-### Bedeutet ein hoher Kp-Wert, dass meine Drohne das GPS verliert?
-
-Nicht zwingend. Die NOAA führt bei G1 und G2 keine Wirkung auf die Satellitennavigation auf und nennt zeitweilige Probleme ab G3 (Kp 7). Betrachten Sie höhere Werte daher als Anlass zu zusätzlicher Vorsicht und prüfen Sie Satellitenzahl und Fix.
-
-### Warum gibt es Kp im 3-Stunden-Takt?
-
-Der Index ist für 3-Stunden-Intervalle in UT definiert, und jeder Wert spiegelt die größte magnetische Schwankung in diesem Fenster wider. Die geschätzte Version der NOAA wird häufiger aktualisiert, schätzt aber weiterhin den 3-Stunden-Wert.
+- **Welcher Kp-Wert gilt als normal?** Das GFZ beschreibt Kp 0–3 als niedrige Aktivität, die Sturmskala der NOAA beginnt bei Kp 5. An den meisten Tagen liegt der Wert darunter.
+- **Gilt derselbe Kp überall auf der Erde?** Er ist ein planetarischer Wert aus mehreren Observatorien und beschreibt die globale Aktivität, nicht die Verhältnisse über Ihrem Startplatz. Regional können die Effekte abweichen, besonders zwischen Äquator- und Polarregionen.
+- **Verliert meine Drohne bei hohem Kp das GPS?** Nicht zwingend. Die NOAA führt bei G1 und G2 keine Satellitennavigationseffekte auf und beschreibt gelegentliche Probleme ab G3 (Kp 7). Betrachten Sie hohe Werte als Anlass zur Vorsicht und prüfen Sie Satelliten und Fix.
+- **Warum kommt Kp in 3-Stunden-Schritten?** Der Index ist für 3-Stunden-Intervalle in UT definiert; jeder Wert gibt die größte magnetische Schwankung des Fensters wieder. Die geschätzte NOAA-Version wird öfter aktualisiert, schätzt aber weiterhin den 3-Stunden-Wert.
 
 ## Quellen und weiterführende Links
 
 - [NOAA SWPC — Planetary K-index](https://www.spaceweather.gov/products/planetary-k-index)
 - [NOAA SWPC — NOAA Space Weather Scales](https://www.spaceweather.gov/noaa-scales-explanation)
-- [GFZ Helmholtz-Zentrum Potsdam — Geomagnetic Kp index](https://kp.gfz.de/en/)
-- [GFZ Helmholtz-Zentrum Potsdam — Frequently asked questions regarding geomagnetism](https://www.gfz.de/en/section/geomagnetism/data-products-services/frequently-asked-questions-regarding-geomagnetism)
+- [GFZ Helmholtz Centre Potsdam — Geomagnetic Kp index](https://kp.gfz.de/en/)
+- [GFZ Helmholtz Centre Potsdam — Frequently asked questions regarding geomagnetism](https://www.gfz.de/en/section/geomagnetism/data-products-services/frequently-asked-questions-regarding-geomagnetism)
 - [NOAA SWPC — Space Weather and GPS Systems](https://www.spaceweather.gov/impacts/space-weather-and-gps-systems)
 - [NOAA SWPC — 3-Day Forecast](https://www.spaceweather.gov/products/3-day-forecast)

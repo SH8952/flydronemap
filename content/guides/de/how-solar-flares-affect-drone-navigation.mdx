@@ -3,7 +3,7 @@ title: "Wie Sonneneruptionen die Drohnennavigation beeinflussen"
 metaTitle: "Sonneneruptionen und Drohnennavigation"
 description: "Warum eine Sonneneruption das GPS Ihrer Drohne binnen Minuten verschlechtern kann, selbst bei ruhigem Kp-Index, und wie Sie sie von einem Sturm unterscheiden."
 publishedAt: "2026-09-04"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["solar-flare", "gps", "space-weather", "navigation"]
 category: "space-weather-gps"
 image: "/guides/images/how-solar-flares-affect-drone-navigation.webp"
@@ -11,98 +11,58 @@ imageCredit: "Ivana Cajina"
 imageCreditUrl: "https://unsplash.com/@von_co?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Stellen Sie sich einen Präzisions-Kartierungsflug vor, bei dem die GPS-Positionshaltung eine Zeit lang nachlässt, obwohl der Kp-Index weiterhin ruhige 2 anzeigt. Ein Blick auf das Röntgenflussdiagramm der NOAA lohnt sich in dieser Situation. Eine starke Sonneneruption wirkt binnen Minuten auf die Tagseite der Erdatmosphäre — nach einer anderen Uhr als die langsameren geomagnetischen Stürme, die die meisten Drohnen-Wetter-Tools abbilden sollen.
+Die meisten Drohnen-Wetterwerkzeuge beobachten den Kp-Index, und der beschreibt geomagnetische Stürme. Eine Sonneneruption ist ein anderes Ereignis mit anderem Zeitplan: Ihre Strahlung erreicht die Erde nach rund 8 Minuten, und laut NOAA tritt die Wirkung auf der Tagseite der oberen Atmosphäre zeitgleich mit der Beobachtung der Eruption ein. An einem Tag mit ruhigem Kp 2 kann die Eruptionsfrage also offen sein – und die Antwort steht im Röntgenfluss-Diagramm der NOAA, nicht in der Kp-Anzeige.
 
-## Das Wichtigste in Kürze
+Dieser Beitrag behandelt genau diese Lücke: was eine Eruption bewirkt, wie viel davon sich tatsächlich einer Drohne zuordnen lässt und woran Sie ein Eruptionsproblem von einem Sturmproblem unterscheiden.
 
-- Die Strahlung einer Sonneneruption erreicht die Erde nach etwa 8 Minuten, und laut NOAA tritt ihre Wirkung auf der Tagseite der oberen Atmosphäre gleichzeitig mit der Beobachtung des Ereignisses ein.
-- Die Effekte, die die NOAA für Eruptionen dokumentiert, sind Kurzwellen-Funkausfälle (3 bis 30 MHz) und beeinträchtigte Langwellen-Navigationssignale. Die R-Skala der NOAA erwähnt erhöhte Fehler der Satellitennavigation nur bei R5.
-- Forschung zu starken Eruptionen hat einen erhöhten Elektronengehalt der Ionosphäre und größere Fehler bei der präzisen GNSS-Positionierung gemessen. Keine hier geprüfte Quelle beziffert die Auswirkung auf die Positionshaltung einer Verbraucherdrohne.
-- Seltene solare Radiobursts können den GPS-Empfang ebenfalls für Minuten stören.
-- Kp zeigt geomagnetische Stürme an, keine Eruptionen. Für Eruptionen sind die aktuellen Röntgenflussdaten maßgeblich.
+## Zwei Uhren, zwei Ereignisse
 
-## Eruptionen und CMEs sind nicht dasselbe
+### Was ist der Unterschied zwischen Eruption und Sturm?
 
-Oft wird für beides "Sonnensturm" gesagt, doch sie verhalten sich verschieden.
+Umgangssprachlich heißt beides „Sonnensturm“. Eine Eruption (Flare) ist ein Strahlungsausbruch aus Röntgen- und extremer UV-Strahlung und kommt mit dem Licht an. Ein koronaler Massenauswurf (CME) ist eine Wolke geladenen Plasmas, die von der Sonne weggeschleudert wird und deutlich länger braucht: Die NOAA nennt 15 bis 18 Stunden für die schnellsten erdgerichteten, mehrere Tage für langsamere. CMEs treiben die geomagnetischen Stürme an und zeigen sich deshalb im Kp.
 
-| | Sonneneruption | Koronaler Massenauswurf (CME) |
-|---|---|---|
-| Was es ist | Ein Strahlungsausbruch (Röntgen- und extremes Ultraviolett) | Eine von der Sonne ausgestoßene Wolke geladenen Plasmas |
-| Dauer bis zur Erde | Etwa 8 Minuten, die Laufzeit des Lichts | NOAA: schon 15 bis 18 Stunden bei den schnellsten erdgerichteten, mehrere Tage bei langsameren |
-| Wo es wirkt | Die Tagseite der Erdatmosphäre | Magnetische Umgebung und Ionosphäre der Erde, am stärksten in hohen Breiten |
-| Zugehörige Skala | R (Funkausfälle) | G (geomagnetische Stürme), über Kp |
-| Dauer | Minuten bis Stunden | Ein daraus folgender Sturm kann Stunden oder länger dauern |
+### Treten beide gemeinsam auf?
 
-Die NOAA weist darauf hin, dass CMEs typischerweise zusammen mit Eruptionen auftreten, und die NASA sagt, dass die stärksten Eruptionen fast immer mit CMEs korreliert sind. Deshalb folgt auf eine große Eruption oft einen Tag oder mehr später ein geomagnetischer Sturm, doch eine Eruption kann auch ohne erdgerichteten CME auftreten.
+Oft, aber nicht zwingend. Laut NOAA treten CMEs typischerweise zusammen mit Eruptionen auf, und die NASA nennt die stärksten Eruptionen fast immer mit CMEs korreliert; auf eine große Eruption folgt daher häufig etwa einen Tag später ein geomagnetischer Sturm. Eine Garantie ist das nicht, denn es gibt Eruptionen ohne erdgerichteten CME. Zur Sturmseite in hohen Breiten lesen Sie [Polarlichtsaison und Navigationsanomalien in hohen Breiten](/de/guides/aurora-season-and-high-latitude-drone-navigation-anomalies).
 
-## Wie eine Eruption die Ionosphäre stört
+### Woran erkenne ich, was gerade wirkt?
 
-Die NOAA erklärt, dass die verstärkte Röntgen- und extreme Ultraviolettstrahlung einer Eruption die unteren Schichten der Ionosphäre auf der Tagseite der Erde ionisiert. Das erzeugt einen Funkausfall: das Fehlen von Kurzwellenkommunikation, vor allem im Band von 3 bis 30 MHz. Die NASA beschreibt das Ergebnis als Funkausfälle, die Minuten oder im schlimmsten Fall Stunden dauern können.
+Den besten Hinweis liefert der Zeitpunkt:
 
-Die R-Skala der NOAA koppelt die Stärke an die maximale Röntgenklasse der Eruption, und die Dauer der Kurzwelleneffekte wächst mit der Klasse: Zehnerminuten bei R2 (M5), etwa eine Stunde bei R3 (X1) und ein bis zwei Stunden bei R4 (X10). Dieselbe Tabelle führt Langwellen-Navigationssignale bei R1 als kurzzeitig, bei R2 über Zehnerminuten und bei R3 etwa eine Stunde beeinträchtigt auf und erwähnt erhöhte Fehler der Satellitennavigation erst bei R5 (X20). Die vollständige Tabelle finden Sie unter [Die NOAA-Weltraumwetterskalen verstehen](/de/guides/understanding-noaa-space-weather-scales).
+1. **Eruption:** beginnt mit dem Maximum der Eruption, binnen Minuten; Kp bleibt oft niedrig; betroffen ist die Tagseite; Blick auf den GOES-Röntgenfluss und die R-Alarme; Dauer einige zehn Minuten bis wenige Stunden.
+2. **Sturm:** baut sich über Stunden auf, oft einen Tag oder mehr nach dem Ausbruch; Kp steigt (ab 5 Sturm); am stärksten in hohen Breiten, bei großen Stürmen auch weiter äquatorwärts; Blick auf Kp, G-Skala und Polarlichtvorhersagen; Dauer Stunden oder länger.
 
-Nur die beleuchtete Halbkugel ist diesem Effekt ausgesetzt. Ob ein bestimmter Flug betroffen ist, hängt also davon ab, wo die Sonne zur fraglichen Zeit relativ zum Flugort steht.
+## Was eine Eruption mit dem Himmel über Ihnen macht
 
-## Was die Forschung zu GNSS sagt
+Die NOAA erklärt: Das zusätzliche Röntgen- und extreme UV-Licht ionisiert die unteren Schichten der Ionosphäre auf der Tagseite der Erde. Bekannteste Folge ist ein Funkausfall, vor allem im HF-Band von 3 bis 30 MHz, der laut NASA Minuten, im Extremfall Stunden dauern kann.
 
-Satellitennavigationssignale durchqueren die Ionosphäre, und alles, was deren Elektronengehalt verändert, verändert die Laufzeit des Signals. Eine Studie zur sehr aktiven Phase im Oktober 2014 maß einen typischen mittäglichen Gesamtelektronengehalt von 30 bis 40 TECU mit Spitzen über 50 TECU und an Tagen mit X-Klasse-Eruptionen etwa 10 TECU zusätzlichen Anstieg gegenüber den vorangegangenen ruhigen Tagen. Im selben Zeitraum waren die Koordinatenabweichungen an drei europäischen Stationen mindestens doppelt so groß wie in einer ruhigeren Phase. Die berichteten vertikalen Schwankungen bei der präzisen Punktpositionierung lagen im Bereich von Millimetern bis etwa 12 cm.
+Die NOAA stuft das nach der Röntgenklasse am Eruptionsmaximum ab. Die Dauer des HF-Effekts wächst mit der Klasse: einige zehn Minuten bei R2 (M5), etwa eine Stunde bei R3 (X1) und ein bis zwei Stunden bei R4 (X10). Niederfrequente Navigationssignale folgen einem ähnlichen Muster: bei R1 kurzzeitig, bei R2 einige zehn Minuten, bei R3 etwa eine Stunde beeinträchtigt. Erhöhte Fehler der Satellitennavigation stehen in der Tabelle erst bei R5 (X20). Die vollständige Tabelle steht im Beitrag zu den [NOAA-Weltraumwetterskalen](/de/guides/understanding-noaa-space-weather-scales).
 
-Diese Zahlen stammen aus hochpräziser Positionierung an festen Stationen. Sie zeigen, dass Eruptionen und aktive Phasen für Arbeiten im Zentimeterbereich wie RTK- oder PPP-Kartierung eine Rolle spielen können. Sie lassen sich nicht direkt in einen Fehlerwert für die Positionshaltung einer Verbraucherdrohne übersetzen, und keine für diese Anleitung geprüfte Quelle nennt einen.
+Leicht übersehen wird: Das passiert nur auf der Tagseite. Ob ein bestimmter Flug betroffen ist, hängt davon ab, wo die Sonne in diesem Moment über Ihrem Standort steht.
 
-## Solare Radiobursts
+## Was die GNSS-Forschung zeigt – und was nicht
 
-Unabhängig vom Ionosphäreneffekt kann eine Eruption einen Ausbruch von Radiorauschen auf den vom GPS genutzten Frequenzen erzeugen. Der Weltraumwetterdienst des australischen Bureau of Meteorology gibt an, dass eine solche Störung nur wenige Male pro Sonnenzyklus und jeweils nur für einige Minuten erwartet wird. Sie kann das Signal-Rausch-Verhältnis bei der Signalerfassung senken, obwohl eine bestehende Verbindung selten verloren geht, und die Seite beschreibt ein Ereignis von 2006, das an einem Observatorium zu einem Verlust der Verbindung zu GPS-Satelliten für rund zwei Stunden führte. Das ist selten und kein Grund, an jedem Eruptionstag Probleme zu erwarten.
+Satellitennavigationssignale durchqueren die Ionosphäre; alles, was deren Elektronengehalt ändert, ändert ihre Laufzeit. Eine Studie zur sehr aktiven Phase im Oktober 2014 maß mittags typische Gesamtelektronengehalte von 30 bis 40 TECU mit Spitzen über 50, an Tagen mit X-Eruptionen etwa 10 TECU mehr als an den ruhigen Tagen davor. Im selben Zeitraum waren die Koordinatenabweichungen an drei europäischen Stationen mindestens doppelt so groß wie in einer ruhigeren Phase, die vertikalen Schwankungen im präzisen Punktpositionieren reichten von Millimetern bis etwa 12 cm.
 
-## Eruption oder geomagnetischer Sturm: So unterscheiden Sie
+Das sind Ergebnisse fester Hochpräzisionsstationen. Sie sind ein guter Grund zur Vorsicht bei zentimetergenauer Arbeit wie RTK- oder PPP-Kartierung, aber keine Fehlerangabe für die Positionshaltung einer Consumer-Drohne, und keine der für diesen Beitrag gesichteten Quellen nennt eine. Wenn jemand Ihnen eine Zahl nennt, um wie viele Meter eine Eruption eine Hobbydrohne versetzt, fragen Sie nach der Herkunft.
 
-| Hinweis | Eruptionsbedingt | Sturmbedingt |
-|---|---|---|
-| Zeitpunkt | Beginnt, wenn die Eruption ihren Höhepunkt erreicht, binnen Minuten | Baut sich über Stunden auf, oft einen Tag oder mehr nach dem Ausbruch |
-| Kp | Oft noch niedrig | Steigend; 5 oder mehr zeigt einen Sturm an |
-| Ort | Tagseite | In hohen Breiten am stärksten, bei großen Stürmen auch in niedrigeren Breiten |
-| Wo nachsehen | GOES-Röntgenfluss, R-Skala-Warnungen | Kp, G-Skala, Polarlichtvorhersagen |
-| Typische Dauer | Zehnerminuten bis einige Stunden | Stunden oder länger |
+Unabhängig von der Ionosphäre kann eine Eruption einen Radiorauschen-Ausbruch auf den GPS-Frequenzen aussenden. Der Weltraumwetterdienst des australischen Bureau of Meteorology erwartet das nur wenige Male pro Sonnenzyklus und jeweils für einige Minuten; es kann das Signal-Rausch-Verhältnis verringern, während ein Empfänger Signale erfasst, einen bestehenden Fix verliert er aber selten. Beschrieben wird ein Ereignis von 2006, das an einem einzelnen Observatorium etwa zwei Stunden lang zum Verlust der Verbindung zu GPS-Satelliten führte. Zum Verhältnis von Sonnenaktivität und Steuerverbindung selbst siehe [Sonnenwind und Störungen der Drohnenkommunikation](/de/guides/solar-wind-and-drone-communication-interference).
 
-Zu Stürmen und ihren Auswirkungen in hohen Breiten lesen Sie die Anleitung zu Polarlichtsaison und Navigationsanomalien in hohen Breiten. Die verwandte Anleitung zur ionosphärischen Szintillation behandelt diesen Mechanismus ausführlicher.
+## Vor einem Präzisionsflug prüfen
 
-## Was Sie vor und während des Flugs beobachten sollten
+Die GOES-Röntgendiagramme der NOAA enthalten 1-Minuten-Mittelwerte in zwei Bändern und werden minütlich aktualisiert; bei M5 verschickt die NOAA Alarme. Die 3-Tage-Vorhersage, alle 12 Stunden ausgegeben, gliedert vorhergesagte und beobachtete Aktivität nach den drei Skalenkategorien. Da die Wirkung einer Eruption mit ihrer Beobachtung eintritt, ist das Live-Diagramm der nützliche Vorflug-Check; die Vorhersage dient der Planung der kommenden Tage.
 
-Die GOES-Röntgendiagramme der NOAA enthalten Einminutenmittel in zwei Wellenlängenbereichen und werden jede Minute aktualisiert. Die NOAA versendet Weltraumwetter-Warnungen ab der Stufe M5. Die 3-Tage-Vorhersage erscheint alle 12 Stunden, mit prognostizierten und beobachteten Angaben, aufgeschlüsselt für jede der drei Skalenkategorien. Weil die Wirkung einer Eruption gleichzeitig mit ihrer Beobachtung eintritt, ist das Live-Diagramm die nützliche Prüfung vor dem Flug; eine Vorhersage hilft bei den kommenden Tagen.
+Wichtig ist auch das Maß: Die NOAA-Tabelle zählt rund 2.000 R1-Ereignisse pro Sonnenzyklus, etwa 175 bei R3 und etwa 8 bei R4. Ein Eruptionstag ist nicht automatisch ein gefährlicher Flugtag, und die Quellen beziffern keine Effekte auf Drohnenebene.
 
-## Häufige Fehler
+Für gewöhnliche Flüge genügt ein Blick auf das Röntgendiagramm neben Kp. Wird das GPS mitten in einer präzisen Mission instabil und liegt eine frische Eruption im Diagramm, zählen Sie sie als mögliche Ursache neben den üblichen. Warten Sie ab, denn die dokumentierten HF-Effekte dauern einige zehn Minuten bis ein paar Stunden, und halten Sie einen manuellen Rückfall bereit, wie unter [Was tun bei schwachem GPS-Signal der Drohne](/de/guides/what-to-do-when-drone-gps-signal-is-weak) beschrieben. Das [FlyDroneMap-Dashboard](/de) deckt Kp ab, ersetzt aber das Röntgendiagramm nicht.
 
-- Kp als vollständige Weltraumwetterprüfung verwenden.
-- Einer Funkverbindung oder einem Drohnenfehler die Schuld geben, ohne andere Ursachen zu bedenken. Vieles beeinträchtigt die Positionierung: Hindernisse, Mehrwegeausbreitung, eine geringe Satellitenzahl und lokale Störungen.
-- Annehmen, jeder Eruptionstag bedeute einen gefährlichen Flug. Die NOAA-Tabelle zählt rund 2000 R1-Ereignisse pro Sonnenzyklus, aber nur etwa 175 bei R3 und etwa 8 bei R4, und die verfügbaren Quellen beziffern keine Auswirkungen auf Drohnenebene.
-- Vergessen, dass der Effekt nur auf der Tagseite auftritt.
+## Kurz beantwortet
 
-## Checkliste
+- **Stört eine Eruption die Funkverbindung meiner Drohne?** Dokumentiert sind Effekte auf HF-Funk, niederfrequente Navigation und – in der Forschung – die GNSS-Genauigkeit. Keine der gesichteten Quellen beschreibt, dass Eruptionen 2,4- oder 5,8-GHz-Steuerlinks stören.
+- **Warum ist Kp während einer Eruption ruhig?** Kp misst die geomagnetische Störung, die von geladenen Teilchen und Magnetfeldern von der Sonne abhängt. Die Strahlung einer Eruption kommt in Minuten, ein CME braucht mindestens etwa 15 Stunden.
+- **Muss ich bei jeder Eruption pausieren?** Für Drohnen geben die Quellen keine Regel. Sehen Sie auf die Eruptionsklasse und darauf, wie sich die Positionierung Ihres Geräts verhält, und entscheiden Sie nach Auftrag und örtlicher Rechtslage.
 
-- Sehen Sie sich vor Präzisionsarbeiten neben dem Kp den aktuellen GOES-Röntgenfluss und jede aktive R-Skala-Warnung an.
-- Wird das GPS bei einer Präzisionsmission instabil, ziehen Sie eine kürzliche Eruption als mögliche Ursache in Betracht, neben den üblichen.
-- Vermuten Sie einen Eruptionseffekt, warten Sie ab und beobachten Sie. Die dokumentierten Kurzwelleneffekte dauern je nach Stufe von Zehnerminuten bis zu ein bis zwei Stunden.
-- Halten Sie eine manuelle Rückfalloption bereit. Siehe [Was tun bei schwachem GPS-Signal der Drohne](/de/guides/what-to-do-when-drone-gps-signal-is-weak).
-- Nutzen Sie das [FlyDroneMap-Dashboard](/de) für den Kp, bedenken Sie aber, dass es das Röntgendiagramm für Eruptionen nicht ersetzt.
-
-## Häufige Fragen
-
-### Stört eine Sonneneruption die Funkverbindung meiner Drohne?
-
-Die dokumentierten Eruptionseffekte betreffen Kurzwellenfunk, Langwellennavigation und laut Forschung die GNSS-Genauigkeit. Keine der für diese Anleitung geprüften Quellen beschreibt, dass Eruptionen 2,4-GHz- oder 5,8-GHz-Steuerverbindungen stören.
-
-### Wie schnell wirkt eine Eruption auf die Atmosphäre?
-
-Die NOAA sagt, dass die Wirkung auf der Tagseite gleichzeitig mit der Beobachtung des Ereignisses eintritt. Die NASA gibt die Laufzeit des Lichts von der Sonne mit etwa 8 Minuten an.
-
-### Warum ist der Kp bei einer Eruption ruhig?
-
-Kp misst die geomagnetische Störung, die von geladenen Teilchen und Magnetfeldern abhängt, die von der Sonne eintreffen. Die Strahlung einer Eruption kommt in Minuten an, ein CME braucht mindestens etwa 15 Stunden.
-
-### Muss ich bei jeder Eruption das Fliegen einstellen?
-
-Die Quellen geben keine Regel für Drohnen vor. Prüfen Sie die Eruptionsklasse und den Status der Positionierung Ihres Fluggeräts und entscheiden Sie nach Einsatz und örtlichen Vorschriften.
-
-## Quellen und weiterführende Links
+## Weiterführende Literatur
 
 - [NOAA Space Weather Prediction Center — Solar Flares (Radio Blackouts)](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts)
 - [NASA Science — Solar Flares FAQs](https://science.nasa.gov/blogs/solar-cycle-25/2022/06/10/solar-flares-faqs/)
