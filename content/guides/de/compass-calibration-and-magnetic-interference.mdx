@@ -2,7 +2,7 @@
 title: "Kompasskalibrierung und magnetische Störungen"
 description: "Warum der Drohnenkompass bei Baustahl und geparkten Autos abdriftet, wie man Störungen von einem geomagnetischen Sturm trennt und richtig kalibriert."
 publishedAt: "2026-09-05"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["compass", "calibration", "magnetic-interference", "gps"]
 category: "space-weather-gps"
 image: "/guides/images/compass-calibration-and-magnetic-interference.webp"
@@ -10,78 +10,71 @@ imageCredit: "Mick Haupt"
 imageCreditUrl: "https://unsplash.com/@rocinante_11?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Ist Ihre Drohne direkt nach einer Kalibrierung, die Sie für gelungen hielten, schon einmal in einer trägen, unbefohlenen Spirale gestartet, dem sogenannten Toilet-Bowl-Effekt, liegt die Ursache oft im Ort der Kalibrierung und nicht im Kalibrierverfahren selbst. Kompassprobleme und magnetische Störungen werden leicht für einen Firmwarefehler oder eine schlechte GPS-Verbindung gehalten, obwohl das eigentliche Problem ein durch etwas Metallisches in der Nähe verzerrtes Magnetfeld sein kann.
+Kompassprobleme werden leicht für einen Firmware-Fehler oder einen schlechten GPS-Fix gehalten, dabei liegt die Ursache oft im Magnetfeld am Startplatz. Dieser Ratgeber geht deshalb wie bei einer Fehlersuche vor: erst die Symptome und ihre wahrscheinlichste Ursache, dann die Frage, wann und wo man überhaupt kalibriert.
 
-## Das Wichtigste in Kürze
+## Symptom, Ursache, Maßnahme
 
-- Der Kompass einer Drohne misst das lokale Magnetfeld, um die Flugrichtung zu bestimmen. Alles, was dieses Feld nahe dem Fluggerät verzerrt, etwa Stahl im Boden oder ein Smartphone in der Tasche, verzerrt auch die Richtung.
-- DJI weist Piloten an, nicht in der Nähe starker Magnetfelder oder großer Metallstrukturen zu kalibrieren, und nennt Beispiele wie Parkhäuser, Keller mit Stahlbewehrung und Brücken.
-- Die Kalibrierung wird vom Fluggerät angefordert, zum Beispiel nach langen Standzeiten oder wenn eine Warnung erscheint. Die Intervalle unterscheiden sich je nach Hersteller, und ArduPilot sagt, dass eine Neukalibrierung an einem neuen Ort nicht nötig ist.
-- ArduPilot beschreibt magnetische Störungen als Ursache für Kreisen (Toilet-Bowling) in den Modi Loiter, RTL und Auto bei Multikoptern.
-- Eine Kompasswarnung, die sich am selben Startplatz an jedem Tag wiederholt, deutet auf lokale Störung hin, nicht auf Weltraumwetter.
+| Beobachtung | Wahrscheinliche Ursache | Was Sie tun |
+|---|---|---|
+| Drohne kreist nach dem Start von selbst (Toilet-Bowl-Effekt) | Magnetische Störung am Standort der Kalibrierung oder des Starts | Landen, Standort wechseln, erst dann neu kalibrieren |
+| Kompasswarnung tritt immer am selben Startplatz auf, auch an ruhigen Tagen | Lokale Störquelle, etwa Baustahl im Boden | Startplatz wechseln statt das Verfahren zu wiederholen |
+| Statusleuchte blinkt nach der Kalibrierung abwechselnd rot und gelb (DJI Mini 4K) | Aktueller Ort nicht zum Fliegen geeignet | An anderer Stelle neu versuchen, nicht starten |
+| Warnung tritt an vielen Orten gleichzeitig mit unruhigem Weltraumwetter auf | Möglicherweise ionosphärische Einflüsse auf GPS | Kp-Index und Ratgeber zum Weltraumwetter prüfen |
 
-## Warum der Kompass überhaupt kalibriert werden muss
+## Der Startplatz entscheidet
 
-Der eingebaute Kompass (Magnetometer) einer Drohne misst Richtung und Stärke des lokalen Magnetfelds, um die Flugrichtung zu bestimmen. Auch die eigene Elektronik des Fluggeräts, also Motoren, Akku und Verkabelung, erzeugt in Sensornähe Magnetfelder, und der Flugcontroller muss lernen, diese vom Erdfeld zu trennen. Die Kalibrierung, die meist darin besteht, das Fluggerät in einem vorgegebenen Muster zu drehen, ist der Weg dazu.
+Feste Magnetquellen in Fluggerätnähe sind etwa Bewehrungsstahl in Beton, große Metallstrukturen, Fahrzeuge und Elektrogeräte. Der DJI-Kompassleitfaden sagt, nicht in der Nähe starker Magnetfelder oder großer Metallteile zu kalibrieren, etwa großer Elektrogeräte, Parkplätze, Schiffe oder Gebäude mit unterirdischen Stahlstützen. Das Mini-4K-Handbuch ergänzt: nicht nahe Magnetitvorkommen oder großer Metallstrukturen wie Parkhäuser, Kellergeschosse mit Stahlbewehrung oder Brücken kalibrieren und während der Kalibrierung keine ferromagnetischen Gegenstände wie Mobiltelefone am Fluggerät tragen. ArduPilot rät Ähnliches, nennt zusätzlich Computer, Metalltische und Netzteile und empfiehlt, Elektronik aus den Taschen zu nehmen.
 
-Das ist etwas anderes als die magnetische Deklination, der Winkel zwischen magnetisch Nord und geografisch Nord. Die NOAA beschreibt die Deklination als nach Ort und Zeit veränderlich und merkt an, dass ihr World Magnetic Model das Standardmodell für Navigations- und Richtungssysteme ist und auf Smartphones vorinstalliert wird. ArduPilot dokumentiert, dass seine eingebauten Magnetmodelle eine Neukalibrierung allein wegen eines neuen Flugorts überflüssig machen. Prüfen Sie, was Ihr Hersteller für Ihr Modell sagt.
+Eine Fläche, die wie eine freie, ebene Startwiese aussieht, kann über vergrabenem Stahl liegen. Ein gutes Aussehen belegt also keine saubere Umgebung. Eine Wiese oder ein Feld abseits von Bauwerken ist meist ein besserer Kandidat als der betonierte Vorplatz mit Stahlbewehrung im Untergrund.
 
-## Wann Hersteller zur Kalibrierung raten
+## Wie der Kompass arbeitet
 
-Das Handbuch der DJI Mini 4K nennt als Anlässe: ein Flug an einem Ort mehr als 31 Meilen (50 km) vom letzten Flugort entfernt, ein Fluggerät, das mehr als 30 Tage nicht geflogen wurde, oder eine Kompassstörungswarnung in der App beziehungsweise eine Statusleuchte, die abwechselnd rot und gelb blinkt. Die Online-Kompassanleitung von DJI sagt, dass die App die Kalibrierung im Flug oder nach längerer Standzeit anfordert und der Akku mindestens 50 Prozent haben sollte. Diese Zahlen stammen von DJI und variieren je nach Modell; ArduPilot vertritt für die eigene Plattform den gegenteiligen Standpunkt. Folgen Sie den Angaben für Ihr Fluggerät.
+Der Bordkompass (Magnetometer) misst Richtung und Stärke des lokalen Magnetfelds, um den Kurs zu bestimmen. Auch die eigene Elektronik der Drohne, also Motoren, Akku und Verkabelung, erzeugt in Sensornähe Magnetfelder, und die Flugsteuerung muss lernen, diese vom Erdfeld zu trennen. Genau das lernt sie bei der Kalibrierung, die meist darin besteht, das Fluggerät nach einem vorgegebenen Muster zu drehen.
 
-## Störungen am Kalibrierort
+Davon zu unterscheiden ist die magnetische Deklination, der Winkel zwischen magnetisch Nord und geografisch Nord. Laut NOAA variiert sie mit Ort und Zeit; das World Magnetic Model ist das Standardmodell für Navigations- und Kurssysteme und in Smartphones vorinstalliert. ArduPilot dokumentiert, dass seine eingebauten magnetischen Modelle eine Neukalibrierung allein wegen eines neuen Flugorts überflüssig machen. Prüfen Sie, was Ihr Hersteller für Ihr Modell sagt.
 
-Zu den festen Magnetismusquellen in der Nähe des Fluggeräts gehören Bewehrungsstahl im Beton, große Metallstrukturen, Fahrzeuge und elektrische Geräte. Die Kompassanleitung von DJI sagt, dass nicht in der Nähe starker Magnetfelder oder großer Metallteile kalibriert werden soll, etwa großer elektrischer Geräte, Parkplätze, Schiffe oder Gebäude mit unterirdischen Stahlstützen. Das Handbuch der Mini 4K ergänzt, nicht nahe Magnetitvorkommen oder großer Metallstrukturen wie Parkhäusern, Kellern mit Stahlbewehrung oder Brücken zu kalibrieren und während der Kalibrierung keine ferromagnetischen Gegenstände wie Mobiltelefone in der Nähe des Fluggeräts zu tragen. ArduPilot gibt ähnliche Hinweise, nennt zusätzlich Computer, Metalltische und Netzteile und empfiehlt, Elektronik aus den Taschen zu nehmen.
+## Wann Hersteller zum Kalibrieren raten
 
-Ein Ort, der wie ein offener, ebener Startplatz aussieht, kann über vergrabenem Stahl liegen; ein gutes Aussehen ist also kein Beweis für einen sauberen Ort.
+Das Handbuch der DJI Mini 4K nennt als Anlässe einen Flug an einem Ort mehr als 31 Meilen (50 km) vom letzten Flugort entfernt oder mehr als 30 Tage ohne Flug. Außerdem wenn in der App eine Kompassstörungswarnung erscheint oder die Statusleuchte abwechselnd rot und gelb blinkt. Der Online-Kompassleitfaden von DJI sagt, dass die App während des Flugs oder nach langer Ruhezeit zur Kalibrierung auffordert und der Akku mindestens 50 Prozent haben sollte. Diese Angaben stammen von DJI und variieren je Modell; ArduPilot vertritt für die eigene Plattform die Gegenposition. Folgen Sie der Anleitung Ihres Fluggeräts.
 
 ## Störungen durch das Fluggerät selbst
 
-Die ArduPilot-Dokumentation für selbstgebaute Multikopter erklärt, dass die Kabel von Stromverteiler, Drehzahlreglern und Akku erhebliche Magnetfelder erzeugen, und empfiehlt, einen externen Kompass oder ein GPS-plus-Kompass-Modul auf einem Mast oberhalb und abseits dieser Quellen zu montieren und die Kabel kurz und verdrillt zu halten. Wenn Sie ein Fluggerät bauen oder verändern, betrachten Sie die Kompassposition als Teil des Entwurfs. Bei flugfertigen Consumer-Drohnen bringen Sie keine magnetischen Zubehörteile in die Nähe des Kompasses.
+Die ArduPilot-Dokumentation für selbstgebaute Multicopter erklärt, dass die Leitungen von Stromverteilerplatine, Reglern und Akku erhebliche Magnetfelder erzeugen, und empfiehlt, ein externes Kompass- oder GPS-Kompass-Modul auf einem Mast hoch und abseits dieser Quellen zu montieren, mit kurzen, miteinander verdrillten Leitungen. Wer ein Fluggerät baut oder verändert, sollte die Kompassposition als Teil der Konstruktion behandeln. Bei fertigen Verbraucherdrohnen bringen Sie kein magnetisches Zubehör in Kompassnähe an.
 
-## Wie Sie Störungen von einem geomagnetischen Sturm unterscheiden
+## Störung oder geomagnetischer Sturm?
 
-Ein schlecht kalibrierter Kompass und ein geomagnetischer Sturm können beide als Richtungsabweichung oder schlechte Positionshaltung erscheinen, weshalb Piloten, die über Kp-Effekte gelesen haben, manchmal die falsche Ursache verantwortlich machen. Die NOAA beschreibt den wichtigsten Weltraumwettereffekt auf GPS als Veränderung der Ionosphäre, die die Satellitensignale verschlechtert. Ein praktischer Hinweis ist die Wiederholbarkeit: Erscheint ein Kompassfehler oder eine Störungswarnung an einem ruhigen Tag am selben Startplatz und wiederholt sich bei jedem Flug von dort, ist lokale Störung die wahrscheinlichere Ursache. Zur Weltraumwetterseite siehe [Wie der Kp-Index die GPS- und Kompasszuverlässigkeit beeinflusst](/de/guides/kp-index-effect-on-gps-compass-reliability) und [Was ist der Kp-Index](/de/guides/what-is-the-kp-index). Das [FlyDroneMap-Dashboard](/de) zeigt die aktuellen Bedingungen.
+Ein schlecht kalibrierter Kompass und ein geomagnetischer Sturm können beide als Kursdrift oder schlechtes Positionshalten erscheinen, weshalb Piloten, die über Kp-Effekte gelesen haben, manchmal die falsche Ursache verdächtigen. NOAA beschreibt den Haupteffekt des Weltraumwetters auf GPS als Veränderung der Ionosphäre, die die Satellitensignale verschlechtert. Ein praktischer Hinweis ist die Wiederholbarkeit: Erscheint ein Kompassfehler oder eine Störungswarnung an einem ruhigen Tag am selben Startplatz und wiederholt sich bei jedem Flug von dort, ist lokale Störung die wahrscheinlichere Ursache. Zur Weltraumwetter-Seite siehe [Wie der Kp-Index die Zuverlässigkeit von GPS und Kompass beeinflusst](/de/guides/kp-index-effect-on-gps-compass-reliability) und [Was der Kp-Index ist](/de/guides/what-is-the-kp-index). Das [FlyDroneMap-Dashboard](/de) zeigt aktuelle Bedingungen.
 
-## Wie die Warnungen aussehen
+## Was die Warnungen bedeuten
 
-Das Handbuch der DJI Mini 4K sagt, dass der aktuelle Ort nicht zum Fliegen geeignet ist, wenn die Statusanzeige des Fluggeräts nach der Kalibrierung abwechselnd rot und gelb blinkt; ein einfaches rotes Blinken bedeutet, dass die Kalibrierung fehlgeschlagen ist. Wechseln Sie dann den Ort und versuchen Sie es erneut, statt zu starten. Die DJI-Anleitung rät außerdem, den Bildschirm während der Kalibrierung nicht zu berühren, weil dies die Kalibrierseite verlassen kann, und sagt, dass Sie bei wiederholtem Fehlschlag das Gerät neu starten, es erneut versuchen und danach DJI kontaktieren sollen. Andere Marken verwenden andere Anzeigen.
+Laut Handbuch der Mini 4K bedeutet abwechselndes rotes und gelbes Blinken der Statusanzeige nach der Kalibrierung, dass der aktuelle Ort nicht zum Fliegen geeignet ist; ein einfaches rotes Blinken heißt, die Kalibrierung ist fehlgeschlagen. Wechseln Sie dann den Ort und versuchen Sie es erneut, statt zu starten. Der DJI-Leitfaden rät außerdem, den Bildschirm während der Kalibrierung nicht zu berühren, weil sonst die Kalibrierseite verlassen werden kann, und sagt, dass Sie bei wiederholtem Fehlschlag das Gerät neu starten, es erneut versuchen und dann DJI kontaktieren sollen. Andere Marken nutzen andere Anzeigen.
 
-## Häufige Fehler
+## Typische Fehler
 
-- Genau an der Stelle kalibrieren, von der aus Sie starten wollen, ohne sie zu prüfen, sodass vergrabener Stahl ins Ergebnis eingebrannt wird.
-- Mit einem Smartphone, einer Fernsteuerung mit Metallgehäuse oder Werkzeug nahe dem Fluggerät kalibrieren. DJI weist Piloten an, während der Kalibrierung keine ferromagnetischen Gegenstände in der Nähe des Fluggeräts zu tragen.
-- Trotz einer Kompassstörungswarnung im Display starten, in der Annahme, sie verschwinde in der Luft.
-- Immer wieder am selben schlechten Ort neu kalibrieren, statt den Ort zu wechseln.
-- Einen Sturm verantwortlich machen, wenn die Warnung nur an einer bestimmten Stelle auftritt.
+- Genau dort kalibrieren, wo Sie starten wollen, ohne die Stelle zu prüfen, sodass vergrabener Stahl ins Ergebnis eingeht.
+- Mit Handy, Fernsteuerung mit Metallgehäuse oder Werkzeug nahe am Fluggerät kalibrieren. DJI weist an, bei der Kalibrierung keine ferromagnetischen Gegenstände in Nähe des Fluggeräts zu tragen.
+- Trotz Kompassstörungsmeldung auf dem Bildschirm starten, in der Hoffnung, dass es sich in der Luft löst.
+- Immer wieder an derselben schlechten Stelle neu kalibrieren, statt umzuziehen.
+- Einen Sturm verantwortlich machen, obwohl die Warnung nur an einem bestimmten Ort auftritt.
 
-## Praktische Checkliste
+## Vor dem Losfahren
 
-- Kalibrieren Sie abseits von Fahrzeugen, Metallzäunen, Kanaldeckeln und Bauwerken mit Stahl darin oder darunter, und auf freiem Gelände.
-- Nehmen Sie Smartphones, Schlüssel und andere Metallgegenstände aus den Taschen und halten Sie sie vom Fluggerät fern.
-- Kalibrieren Sie, wenn Ihr Fluggerät oder die App es verlangt, und nach langer Lagerung oder weiter Reise, wenn Ihr Hersteller es vorsieht.
-- Wiederholt sich eine Warnung an einem Ort, wechseln Sie den Startplatz, statt das Verfahren zu wiederholen.
-- Nehmen Sie nicht an, ein ruhiger Kp-Index schließe Kompassprobleme aus.
-- Den Rest Ihrer Startroutine finden Sie in der [Vorflug-Checkliste für Einsteiger](/de/guides/beginner-drone-preflight-checklist).
+- Kalibrieren Sie fern von Fahrzeugen, Metallzäunen, Kanaldeckeln und Bauwerken mit Stahl darin oder darunter, auf freiem Boden.
+- Nehmen Sie Handy, Schlüssel und andere Metallgegenstände aus den Taschen und halten Sie sie vom Fluggerät fern.
+- Kalibrieren Sie, wenn Fluggerät oder App dazu auffordern, sowie nach langer Lagerung oder weiter Reise, wenn Ihr Hersteller das vorsieht.
+- Wiederholt sich eine Warnung an einer Stelle, wechseln Sie den Startplatz, statt das Verfahren zu wiederholen.
+- Ein ruhiger Kp-Index schließt Kompassprobleme nicht aus.
+- Den Rest der Startroutine finden Sie in der [Vorflug-Checkliste für Einsteiger](/de/guides/beginner-drone-preflight-checklist).
 
-## Häufige Fragen
+## Kurze Antworten
 
-### Wie oft sollte ich den Kompass kalibrieren?
+**Wie oft sollte ich den Kompass kalibrieren?** Das hängt vom Hersteller ab. Das Mini-4K-Handbuch von DJI nennt mehr als 50 km seit dem letzten Flugort, mehr als 30 Tage Stillstand oder eine Störungswarnung. ArduPilot sagt, an einem neuen Ort sei keine Neukalibrierung nötig. Folgen Sie Ihrem Handbuch.
 
-Das hängt vom Hersteller ab. Das Handbuch der DJI Mini 4K nennt mehr als 50 km vom letzten Flugort, mehr als 30 Tage Stillstand oder eine Störungswarnung. ArduPilot sagt, dass an einem neuen Ort keine Neukalibrierung nötig ist. Folgen Sie Ihrem eigenen Handbuch.
+**Kann ein geomagnetischer Sturm meine Kalibrierung ruinieren?** Die Kalibrierhinweise von DJI und ArduPilot knüpfen die Kalibrierung an Fluggerät und Ort, und keiner nennt geomagnetische Stürme als Grund für eine Neukalibrierung. Zur Weltraumwetter-Seite siehe den oben verlinkten Kp-Ratgeber.
 
-### Kann ein geomagnetischer Sturm meine Kompasskalibrierung ruinieren?
+**Warum kreist die Drohne nach dem Start?** ArduPilot führt Kreisen, den Toilet-Bowl-Effekt, als Symptom magnetischer Störungen in den Modi Loiter, RTL und Auto auf. Landen Sie dann sicher und wechseln Sie den Ort, bevor Sie neu kalibrieren.
 
-Die Kalibrierhinweise von DJI und ArduPilot binden die Kalibrierung an das Fluggerät und den Ort, an dem sie erfolgt, und keiner nennt geomagnetische Stürme als Grund zur Neukalibrierung. Zur Weltraumwetterseite siehe die oben verlinkte Kp-Anleitung.
-
-### Warum kreist die Drohne nach dem Start?
-
-ArduPilot nennt Kreisen (Toilet-Bowling) als Symptom magnetischer Störung in den Modi Loiter, RTL und Auto. Tritt es auf, landen Sie sicher und wechseln Sie den Ort, bevor Sie neu kalibrieren.
-
-### Ist die Acht immer die richtige Bewegung?
-
-Nein. DJI beschreibt je nach Gerät unterschiedliche Muster, etwa eine Acht bei manchen Fernsteuerungen und Drehungen des Fluggeräts bei anderen; folgen Sie daher den Anweisungen auf dem Bildschirm.
+**Ist die Acht immer die richtige Bewegung?** Nein. DJI beschreibt je Gerät unterschiedliche Muster, etwa die Acht bei manchen Fernsteuerungen und Drehungen des Fluggeräts bei anderen. Folgen Sie den Anweisungen auf dem Bildschirm.
 
 ## Quellen und weiterführende Links
 

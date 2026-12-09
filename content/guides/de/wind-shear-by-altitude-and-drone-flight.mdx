@@ -2,7 +2,7 @@
 title: "Windscherung nach Höhe und Drohnenflug"
 description: "Warum der Wind am Boden oft wenig mit dem zu tun hat, was Ihre Drohne bei 120 m antrifft, wie die Höhe den Wind verändert und wie Sie das prüfen."
 publishedAt: "2026-09-21"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["wind", "wind-shear", "altitude"]
 category: "weather-safety"
 image: "/guides/images/wind-shear-by-altitude-and-drone-flight.webp"
@@ -10,84 +10,86 @@ imageCredit: "Mark König"
 imageCreditUrl: "https://unsplash.com/@markkoenig?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Ein Blick in die Wetter-App, 8 km/h – und Sie starten ohne Bedenken? Das beantwortet die falsche Frage. Entscheidend ist nicht, wie windig es an Ihren Füßen ist, sondern wie windig es sein wird, wenn das Fluggerät 120 m (400 ft) erreicht, und diese beiden Werte können weit auseinanderliegen. Genau diesen Unterschied beschreibt die Windscherung, und sie ist einer der häufigeren Gründe, warum ein am Boden ruhig wirkender Flug beim Steigen plötzlich zum Kampf um die Kontrolle wird.
+„Am Boden kaum Wind, also kein Problem“ ist ein Satz, der in der Luft nicht mehr zuverlässig gilt. Die Wetter-App beantwortet meist die Frage nach dem Wind in Körperhöhe. Für Ihre Drohne zählt aber, wie es auf 80 oder 120 m (400 ft) aussieht, und beide Werte können weit auseinanderliegen. Diesen Unterschied beschreibt die Windscherung, und sie erklärt viele Flüge, die am Boden ruhig wirkten und nach dem Steigflug plötzlich Kraft kosteten.
 
-## Das Wichtigste in Kürze
+## Vier Situationen im Überblick
 
-- Windscherung ist eine Änderung von Windgeschwindigkeit oder Windrichtung über eine Strecke, hier vor allem mit der Höhe. Der Bodenwert und der Wind in 120 m können stark voneinander abweichen.
-- Reibung bremst den Wind in Bodennähe. Unter typischen Bedingungen über offenem Land beträgt der Wind in 120 m oft etwa das 1,4-Fache des Wertes in 10 m, doch das tatsächliche Verhältnis hängt von Stabilität, Gelände und Oberflächenrauigkeit ab.
-- In klaren, ruhigen Nächten und am frühen Morgen kann eine Temperaturinversion den Boden fast windstill lassen, während weiter oben stärkerer Wind weht.
-- Gebäude, Grate und Klippen erzeugen zusätzlich eigene Turbulenzen. Steigen Sie in Etappen auf und beobachten Sie das Verhalten des Fluggeräts.
+| Situation | Typisches Muster | Konsequenz |
+|---|---|---|
+| Offenes Gelände, neutrale Schichtung | Wind nimmt mit der Höhe zu; bei Exponent 0,14 etwa das 1,4-Fache bei 120 m gegenüber 10 m | Bodenwert nicht als Wind in Flughöhe nehmen |
+| Klare, ruhige Nacht oder früher Morgen | Temperaturinversion: unten fast still, darüber stärkerer Wind | Höhenwind prüfen, bevor Sie sich festlegen |
+| Hang, Kamm, Klippe, Dach | Turbulenz durch Hindernis, besonders auf der Leeseite | Mehr Abstand und Reserve |
+| Gewitter | Stärkste Scherung in geringer Höhe (Microbursts) | Am Boden bleiben |
 
 ## Was Windscherung ist
 
-Das Glossar des US-Wetterdienstes NWS definiert Windscherung als die Rate, mit der sich die Windgeschwindigkeit von Punkt zu Punkt in einer bestimmten Richtung ändert, und vertikale Windscherung als die Änderung von Windrichtung und Windgeschwindigkeit mit der Höhe. Sie kann also eine Änderung der Geschwindigkeit, der Richtung oder beider sein. Für Drohnenpiloten ist die vertikale Scherung am wichtigsten: Das Fluggerät durchfliegt sie in wenigen Sekunden.
+Das Glossar des US-Wetterdienstes NWS definiert Windscherung als die Rate, mit der sich die Windgeschwindigkeit von Punkt zu Punkt in einer bestimmten Richtung ändert, und vertikale Windscherung als die Änderung von Richtung und Geschwindigkeit des Windes mit der Höhe. Scherung kann also eine Änderung der Geschwindigkeit, der Richtung oder beider sein. Für Drohnenpiloten zählt vor allem die vertikale, denn das Fluggerät durchsteigt sie in wenigen Sekunden.
 
-## Warum der Wind mit der Höhe meist stärker wird
+## Warum der Wind meist mit der Höhe zunimmt
 
-Oberflächenreibung bremst den Wind in Bodennähe. Das Advisory Circular AC 00-6A der FAA zur Flugwetterkunde erklärt, dass die Oberflächenreibung den Wind abbremst und die Corioliskraft verringert, sodass Winde nahe der Oberfläche quer zu den Isobaren in Richtung niedrigeren Drucks abgelenkt werden. Weiter oben, wo die Reibung minimal ist, bewegt sich die Luft schneller und strömt anders.
+Bodenreibung bremst den Wind in Bodennähe. Das FAA-Beratungsschreiben AC 00-6A (Aviation Weather) erklärt, dass die Reibung den Wind bremst und die Corioliskraft verringert, sodass bodennahe Winde über die Isobaren hinweg zum tieferen Druck abgelenkt werden. Weiter oben, wo die Reibung minimal ist, bewegt sich die Luft schneller und anders.
 
-Windingenieure beschreiben die mittlere Zunahme mit der Höhe über ein Potenzgesetz. Das US-amerikanische National Renewable Energy Laboratory (NREL) hält fest, dass für typische Bedingungen an Land ein Scherungsexponent von etwa 0,14 verwendet wird und dass Form und Exponent des Profils weitgehend von der atmosphärischen Stabilität, dem lokalen Gelände und der Oberflächenrauigkeit auf der Luvseite abhängen. Mit einem Exponenten von 0,14 ergibt sich in 120 m etwa das 1,4-Fache des Windes in 10 m (aus 10 km/h in 10 m werden rund 14 km/h) und in 80 m etwa das 1,3-Fache. Verstehen Sie das als Schätzung für neutrale Bedingungen, nicht als Vorhersage: Der tatsächliche Faktor kann kleiner oder größer sein, und das Potenzgesetz beschreibt den unten erläuterten nächtlichen Fall nicht.
+Windingenieure beschreiben die mittlere Zunahme mit der Höhe durch ein Potenzgesetz. Das US-amerikanische National Renewable Energy Laboratory (NREL) nennt für typische Landbedingungen einen Scherexponenten von etwa 0,14 und weist darauf hin, dass Form und Exponent des Profils weitgehend von der Stabilität der Atmosphäre, vom Gelände und von der Rauigkeit der Oberfläche in Windrichtung davor abhängen. Mit 0,14 ergibt sich in 120 m etwa das 1,4-Fache des Windes in 10 m (aus 10 km/h in 10 m werden rund 14 km/h), in 80 m etwa das 1,3-Fache. Verstehen Sie das als Schätzung für neutrale Bedingungen, nicht als Vorhersage: Der tatsächliche Faktor kann kleiner oder größer sein, und für den nächtlichen Fall unten taugt das Potenzgesetz nicht.
 
-Auch die Richtung ändert sich mit der Höhe. Reibung wirkt auf die Richtung ebenso wie auf die Geschwindigkeit, daher weht der Wind in der Höhe in der Regel nicht genau aus derselben Richtung wie am Boden. Dieser Ratgeber nennt keinen festen Winkel, weil er von Tag zu Tag variiert; lesen Sie die Windrichtung in der Höhe ab, wenn Ihre Quelle sie anbietet.
+Auch die Richtung ändert sich mit der Höhe, denn Reibung wirkt auf Richtung wie auf Geschwindigkeit. Einen festen Winkel nennt dieser Ratgeber nicht, weil er von Tag zu Tag schwankt; lesen Sie die Windrichtung in der Höhe ab, wenn Ihre Quelle sie anbietet.
 
-## Der nächtliche Jet: wenn ruhige Bodenluft täuscht
+## Wenn die ruhige Bodenluft täuscht
 
-Nachts kühlt der Boden ab, und die unterste Luftschicht kann stabil werden und eine Temperaturinversion bilden. Das FAA-Circular zeigt Windscherung in einer Zone zwischen relativ ruhigem Wind unterhalb einer Inversion und starkem Wind darüber. Das NWS-Glossar beschreibt den nächtlichen Jet (Nocturnal Jet) als ein Windgeschwindigkeitsmaximum, das nachts knapp oberhalb der nächtlichen Inversion auftritt und typischerweise im Süden der zentralen USA im späten Frühjahr und im Sommer zu finden ist.
+Nachts kühlt der Boden aus, und die unterste Luftschicht kann stabil werden und eine Temperaturinversion bilden. Das FAA-Beratungsschreiben zeigt Windscherung in einer Zone zwischen relativ schwachem Wind unter einer Inversion und starkem Wind darüber. Das NWS-Glossar beschreibt den nächtlichen Jet als Windgeschwindigkeitsmaximum knapp oberhalb der nächtlichen Inversion, typisch für den Süden der zentralen USA im späten Frühjahr und Sommer.
 
-Eine Studie in der Zeitschrift Drones, die auf drohnengestützten Messungen beruht, definiert einen Low-Level-Jet als ausgeprägtes lokales Windmaximum, typischerweise innerhalb von 100–500 m über Grund. In ihrer Fallstudie lag der Jet-Kern bei 210–250 m, mit einer Inversion von etwa 4 °C in den untersten 400 m. Der Kern eines Jets kann also über der in vielen Ländern geltenden Obergrenze von 120 m (400 ft) liegen; dennoch bedeutet eine Schicht mit starkem Wind über einer Inversion, dass in der Luft darunter Scherung herrscht. Laut NWS-Eintrag ist der nächtliche Jet für eine Region und Jahreszeit typisch; wie oft Sie ihm begegnen, hängt also davon ab, wo Sie fliegen.
+Eine Studie in der Zeitschrift Drones definiert anhand drohnengestützter Messungen einen Low-Level-Jet als ausgeprägtes lokales Windmaximum, typischerweise 100–500 m über Grund. Im Fallbeispiel lag der Jetkern bei 210–250 m, mit einer Inversion von etwa 4 °C in den untersten 400 m. Ein solcher Kern kann über der in vielen Ländern geltenden 120-m-Grenze (400 ft) liegen, doch eine Schicht mit starkem Wind über einer Inversion bedeutet Scherung in der Luft darunter. Der NWS-Eintrag nennt den nächtlichen Jet als typisch für eine Region und Jahreszeit; wie oft Sie ihm begegnen, hängt also vom Flugort ab.
 
-Die praktische Lehre ist Vorsicht, nicht Alarm. Ein sehr ruhiger Bodenwert am frühen Morgen oder späten Abend sagt nichts darüber, wie der Wind in 80 oder 120 m aussieht; prüfen Sie daher den Höhenwind, bevor Sie sich festlegen.
+Die Lehre ist Vorsicht, kein Alarm. Ein sehr ruhiger Bodenwert am frühen Morgen oder späten Abend sagt nichts über den Wind in 80 oder 120 m. Prüfen Sie den Höhenwind, bevor Sie sich festlegen, besonders nach klaren, windstillen Nächten.
 
-## Gebäude, Klippen und Bergrücken
+## Gelände: Hänge, Kämme und Hochhäuser
 
-Gelände erzeugt Scherung, die unabhängig vom gleichmäßigen Höhenprofil entsteht. Der Lernleitfaden der FAA für Fernpiloten weist darauf hin, dass Hindernisse am Boden die Windströmung beeinflussen und eine unsichtbare Gefahr sein können, mit Böen, die je nach Hindernis und Windgeschwindigkeit schnell Stärke und Richtung wechseln. Auf der windabgewandten Seite eines Berges folgt die Luft dem Gelände und wird zunehmend turbulent. Derselbe Leitfaden nennt Wind auf Gipfelhöhe über 25 Knoten (etwa 46 km/h) als Hinweis auf gewisse Turbulenz und über 40 Knoten (etwa 74 km/h) quer zu einer Bergbarriere als Anlass zur Vorsicht.
+Gelände erzeugt eine Scherung, die unabhängig vom glatten Höhenprofil entsteht. Der Remote-Pilot-Studienleitfaden der FAA schreibt, dass Hindernisse am Boden den Windfluss beeinflussen und eine unsichtbare Gefahr sein können, mit Böen, die je nach Hindernis und Windstärke schnell in Geschwindigkeit und Richtung wechseln. Auf der Leeseite eines Berges folgt die Luft dem Gelände und wird zunehmend turbulent. Derselbe Leitfaden sagt, dass Wind auf Gipfelhöhe über 25 Knoten (etwa 46 km/h) auf gewisse Turbulenz hindeutet und über 40 Knoten (etwa 74 km/h) quer zu einem Gebirgszug Vorsicht gebietet.
 
-Starten Sie von einem Dach, einer Klippe oder einem Grat, wird der Wind am Rand vom Gelände geformt und kann sich ganz anders anfühlen als am Fuß. Rechnen Sie direkt hinter der Kante mit einer rauen, unvorhersehbaren Zone und halten Sie zusätzlichen Abstand und Spielraum ein.
+Wer von einem Dach, einer Felskante oder einem Höhenrücken startet, erlebt am Rand einen vom Gelände geformten Wind, der sich ganz anders anfühlen kann als der Wind weiter unten. Rechnen Sie direkt hinter der Kante mit einer unruhigen, schwer vorhersagbaren Zone und halten Sie zusätzlichen Abstand und Reserve. Das gilt in Kamm- und Hanglagen von Mittelgebirge und Alpenvorland genauso wie an Steilküsten.
 
-## Gewitterscherung
+## Scherung durch Gewitter
 
 Die stärkste Scherung in geringer Höhe stammt von Gewittern. Der FAA-Leitfaden beschreibt Microbursts mit Abwinden von bis zu 6.000 Fuß pro Minute und Gegenwindverlusten von 30–90 Knoten. Bei solchen Gewittern bleibt man am Boden; siehe [Blitz und Gewitter: Sicherheit beim Drohnenflug](/de/guides/lightning-and-thunderstorm-drone-safety).
 
-## So prüfen Sie, bevor Sie sich auf eine Flughöhe festlegen
+## So prüfen Sie, bevor Sie in die Höhe gehen
 
-- Steigen Sie in Etappen auf: Halten Sie bei etwa 10 m, dann bei 30–50 m, und beobachten Sie auf jeder Stufe Neigungswinkel, Drift und Akkuverbrauch, um zu bemerken, wo sich das Verhalten des Fluggeräts ändert.
-- Wenn eine Quelle Wind in mehreren Höhen angibt, lesen Sie ihn. Das [FlyDroneMap-Dashboard](/de) zeigt Böen und Wind in 10, 80 und 120 m sowie eine stündliche 24-Stunden-Zeitleiste der Flugbedingungen, sodass Sie die Schichten vergleichen und den Tagesverlauf sehen können.
-- Betrachten Sie einen ungewöhnlich ruhigen Bodenwert am frühen Morgen oder Abend als Anlass, den Höhenwind zu prüfen, nicht als Grund zur Entspannung.
-- In der Nähe von Klippen, Graten oder hohen Gebäuden ist mit Turbulenz zu rechnen; geben Sie über den Bodenwert hinaus Spielraum zu.
-- Beobachten Sie beim Steigen die Live-Telemetrie. Sie ist der einzige Messwert, der die Luft widerspiegelt, in der sich die Drohne gerade befindet.
-- Vergleichen Sie den Höhenwind mit der Windresistenz Ihres Modells in der Tabelle [Windresistenz nach Modell](/de/guides/drone-wind-resistance-by-model) und wenden Sie die Gewohnheiten der [Wind- und Böen-Checkliste](/de/guides/wind-gust-checklist-before-drone-flight) an.
+- Steigen Sie stufenweise: halten Sie bei etwa 10 m, dann bei 30–50 m und beobachten Sie auf jeder Stufe Neigungswinkel, Abdrift und Akkuverbrauch, damit Sie merken, wo sich das Verhalten des Fluggeräts ändert.
+- Wenn eine Quelle den Wind in mehreren Höhen liefert, nutzen Sie ihn. Das [FlyDroneMap-Dashboard](/de) zeigt Böen und Wind in 10, 80 und 120 m sowie eine 24-Stunden-Zeitleiste der Flugbedingungen, sodass Sie die Schichten vergleichen und den Tagesverlauf sehen.
+- Einen auffallend ruhigen Bodenwert am frühen Morgen oder Abend nehmen Sie als Anlass, den Höhenwind zu prüfen, nicht als Entwarnung.
+- Nahe Klippen, Kämmen oder hohen Gebäuden rechnen Sie mit Turbulenz und schlagen Reserve auf den Bodenwert auf.
+- Beobachten Sie beim Steigen die Live-Telemetrie. Sie ist die einzige Anzeige, die die Luft widerspiegelt, in der sich die Drohne gerade befindet.
+- Vergleichen Sie den Höhenwind mit den Werten Ihres Modells in der Tabelle [Windwiderstand nach Modell](/de/guides/drone-wind-resistance-by-model) und wenden Sie die Gewohnheiten der [Wind- und Böen-Checkliste](/de/guides/wind-gust-checklist-before-drone-flight) an.
 
-## Häufige Fehler
+## Stolpersteine
 
-- Den 10-m-Bodenwert als Wind in 120 m ansehen.
+- Den 10-m-Bodenwert als Wind in 120 m verwenden.
 - Einen ruhigen Morgen als Beweis nehmen, dass die gesamte Luftsäule ruhig ist.
-- Einen Start von Klippe oder Dach nach dem Wind an deren Fuß beurteilen.
-- Rückflug und Warteschleifen nur nach der Windrichtung am Boden planen.
-- Ohne Zwischenstopp in geringerer Höhe direkt auf Arbeitshöhe steigen.
+- Einen Start an Klippe oder Dach nach dem Wind an deren Fuß beurteilen.
+- Rückkehr und Schweben nur nach der Windrichtung am Boden planen.
+- Ohne Zwischenstopp direkt auf Arbeitshöhe steigen.
 
 ## Häufige Fragen
 
 ### Ist der Wind in 120 m immer stärker als am Boden?
 
-Meistens, aber nicht immer, und das Verhältnis schwankt. Typische Bedingungen an Land legen etwa das 1,4-Fache des 10-m-Wertes nahe; Gelände, Stabilität und Rauigkeit verändern das.
+Meistens, aber nicht immer, und das Verhältnis schwankt. Typische Landbedingungen legen etwa das 1,4-Fache des 10-m-Werts nahe, während Gelände, Schichtung und Oberflächenrauigkeit es verändern.
 
 ### Warum kann ein ruhiger Morgen riskant sein?
 
-In klaren Nächten kann eine Temperaturinversion die ruhige Bodenluft vom stärkeren Wind darüber entkoppeln, sodass ein niedriger Bodenwert wenig über den Wind in 80–120 m aussagt.
+In klaren Nächten kann eine Temperaturinversion die ruhige Bodenluft vom stärkeren Wind darüber abkoppeln, sodass ein niedriger Bodenwert wenig über den Wind in 80–120 m sagt.
 
 ### Ändert sich die Windrichtung mit der Höhe?
 
-Ja. Reibung beeinflusst Richtung und Geschwindigkeit, daher weht der Wind in der Höhe in der Regel nicht genau aus derselben Richtung wie am Boden.
+Ja. Reibung beeinflusst Richtung wie Geschwindigkeit, sodass der Wind in der Höhe in der Regel nicht aus exakt derselben Richtung weht wie am Boden.
 
-### Wird der Wind einer Wetterstation in Drohnenhöhe gemessen?
+### Wird der Bodenwind einer Wetterstation in Drohnenhöhe gemessen?
 
-Nein. Standard-Windbeobachtungen erfolgen in 10 m über Grund und damit weit unterhalb einer typischen Flughöhe von 120 m.
+Nein. Standardwindbeobachtungen erfolgen in 10 m über Grund, deutlich unter einer typischen Flughöhe von 120 m.
 
 ## Quellen und weiterführende Links
 
 - [NWS — Glossary: Wind shear](https://forecast.weather.gov/glossary.php?word=wind+shear)
-- [NWS — Glossary: Jet und Nocturnal Jet](https://forecast.weather.gov/glossary.php?word=JET)
+- [NWS — Glossary: Jet and Nocturnal Jet](https://forecast.weather.gov/glossary.php?word=JET)
 - [FAA — Aviation Weather, Advisory Circular AC 00-6A](https://www.faa.gov/documentlibrary/media/advisory_circular/ac%2000-6a%20chap%201-3.pdf)
 - [FAA — Remote Pilot Study Guide (FAA-G-8082-22)](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf)
 - [NREL — Assessment of Offshore Wind System Design, Safety, and Operation Standards](https://www.energy.gov/sites/prod/files/2014/03/f14/60573.pdf)

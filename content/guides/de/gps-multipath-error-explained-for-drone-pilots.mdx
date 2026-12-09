@@ -2,7 +2,7 @@
 title: "GPS-Multipath-Fehler für Drohnenpiloten erklärt"
 description: "Warum das GPS Ihrer Drohne in der Nähe von Gebäuden und Wasser auch bei ruhigem Kp-Index driften kann, und wie Sie Multipath-Fehler von Weltraumwetter unterscheiden."
 publishedAt: "2026-09-03"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["gps", "multipath", "urban-flight", "accuracy"]
 category: "space-weather-gps"
 image: "/guides/images/gps-multipath-error-explained-for-drone-pilots.webp"
@@ -10,83 +10,78 @@ imageCredit: "david henrichs"
 imageCreditUrl: "https://unsplash.com/@davidhenrichs?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Wenn Ihre Drohne beim Schweben neben einem gläsernen Bürohochhaus oder über einem ruhigen See schon einmal seitlich abgedriftet ist, bei sauberer Satellitenfixierung und ruhigem Kp-Index, lag die Ursache wahrscheinlich gar nicht beim Weltraumwetter. Es war ein Multipath-Fehler (Mehrwegeausbreitung), ein GPS-Problem, das sich leicht falsch diagnostizieren lässt, weil die Symptome einer ionosphärischen Störung ähneln können.
+Die Kurzdiagnose vorweg: Driftet Ihre Drohne beim Schweben immer am selben Ort, dann liegt es sehr wahrscheinlich am Ort und nicht am Weltraumwetter. Gemeint ist der Multipath-Fehler, auf Deutsch Mehrwegeausbreitung. Er entsteht lokal, hängt nicht vom Kp-Index ab und lässt sich leicht mit einer ionosphärischen Störung verwechseln, weil die Symptome ähnlich wirken.
 
-## Das Wichtigste in Kürze
+| Beobachtung | Spricht eher für |
+|---|---|
+| Drift tritt jedes Mal an derselben Stelle auf, auch bei Kp 0–1 | Multipath |
+| Satellitenanzahl wirkt unauffällig, Position wandert trotzdem | Multipath |
+| Viele Piloten der Region melden gleichzeitig Probleme, zeitlich begrenzt | Ionosphäre / Weltraumwetter |
+| Weniger Satelliten, Warnung schon vor dem Start unter Brücke oder Bäumen | Abschattung des Himmels |
 
-- Multipath entsteht, wenn reflektierte Kopien eines Satellitensignals zusammen mit dem direkten Signal an der Antenne ankommen. Es ist ein lokaler, physikalischer Effekt und hat mit dem Kp-Index nichts zu tun.
-- Der typische Fingerabdruck ist die Wiederholbarkeit: dieselbe Abdrift am selben Ort, an ruhigen wie an stürmischen Tagen, oft bei weiterhin gesund wirkender Satellitenanzahl.
-- Navipedia (ESA) beschreibt typische Code-Multipath-Fehler als unter 2 bis 3 Meter und nennt Werte über 15 Metern schwer beobachtbar. Multipath ist eine Quelle von Positionsschwankungen, kein garantiert großer Fehler.
-- Die praktische Abhilfe ist Geometrie: weg von reflektierenden Flächen starten, freie Sicht zum Himmel halten und den Startplatz wechseln, statt das GPS-Modul zu verdächtigen.
-- Multipath, Himmelsabschattung und ionosphärische Störungen können sich vom Pilotenplatz aus ähnlich anfühlen; das Muster nach Ort und Zeit hilft bei der Unterscheidung.
+## Was bei Multipath passiert
 
-## Was ein Multipath-Fehler tatsächlich ist
+Ein GPS-Signal läuft geradlinig vom Satelliten zum Empfänger. Glasfassaden, Wasserflächen, nasser Asphalt, Metalldächer oder ein geparktes Auto können jedoch eine Kopie desselben Signals auf einem längeren, indirekten Weg zur Antenne werfen. Navipedia der ESA definiert Multipath als Interferenz, die entsteht, wenn ein Signal auf verschiedenen Wegen an der Antenne ankommt. Der Empfänger mischt dann das direkte Signal mit einer oder mehreren verzögerten Reflexionen. Weil der reflektierte Weg länger ist, stimmt die gemessene Entfernung zu diesem Satelliten nicht. Sind mehrere Satelliten betroffen, verschiebt sich die berechnete Position.
 
-Ein GPS-Signal legt seinen Weg vom Satelliten zum Empfänger normalerweise geradlinig zurück, doch reflektierende Oberflächen wie Glasfassaden, Wasser, nasser Belag, Metalldächer oder ein geparktes Auto können eine Kopie desselben Signals auf einem längeren, indirekten Weg zurückwerfen. Die ESA-Wissensplattform Navipedia definiert Multipath als Störung, die entsteht, wenn ein Signal auf verschiedenen Wegen an der Antenne ankommt. Der Empfänger kann das direkte Signal mit einer oder mehreren verzögerten Reflexionen vermischen, und weil der reflektierte Weg länger ist, stimmt die gemessene Entfernung zu diesem Satelliten nicht. Sind mehrere Satelliten betroffen, verschiebt sich die berechnete Position.
+Denken Sie an ein Hochhausviertel mit Glasfassaden wie im Frankfurter Bankenviertel, an einen Hafenkai oder an die Rheinpromenade bei glattem Wasser: Überall dort sind große, glatte Flächen direkt neben dem Startplatz.
 
-## Wie groß kann der Fehler werden?
+## Wie groß wird der Fehler wirklich?
 
-Viele Ratgeber nennen dramatische Zahlen, deshalb lohnt der Blick auf die Quellen. Navipedia erklärt, dass das theoretische Maximum des Code-Multipath beim zivilen GPS-Signal sehr groß ist (mehrere hundert Meter), dass Werte über 15 Metern in der Praxis aber schwer zu beobachten sind und der typische Fehler unter 2 bis 3 Metern liegt. Außerdem wird erwähnt, dass der Code-Multipath meist am größten ist, wenn der Satellit tief über dem Horizont steht, weil Signale von Satelliten mit niedriger Elevation reflektierenden Strukturen in der Nähe am stärksten ausgesetzt sind.
+Im Netz kursieren dramatische Zahlen, deshalb ein Blick auf die Quellen. Laut Navipedia ist das theoretische Maximum des Code-Multipath beim zivilen GPS-Signal sehr groß (mehrere hundert Meter), in der Praxis sind Werte über 15 Metern aber schwer zu beobachten, und der typische Fehler liegt unter 2 bis 3 Metern. Außerdem ist Code-Multipath meist am schlimmsten, wenn der Satellit tief über dem Horizont steht, weil dessen Signale den nahen reflektierenden Strukturen am stärksten ausgesetzt sind.
 
-Zur Einordnung: GPS.gov gibt an, dass hochwertige Einfrequenzempfänger eine horizontale Genauigkeit von etwa 2,2 Metern oder besser in 95 Prozent der Zeit erreichen, und nennt drei Hauptfaktoren, die das tatsächlich Erlebte verschlechtern: atmosphärische Effekte, Himmelsabschattung und Empfängerqualität. Antenne und Empfänger einer kleinen Consumer-Drohne sind nicht mit Vermessungsausrüstung vergleichbar, Ihre eigenen Werte werden also abweichen. Die nützliche Erkenntnis: Einige Meter Schwankung in der Nähe eines Reflektors sind plausibel, während eine Drohne, die plötzlich um Dutzende Meter springt, einen Blick auf andere Ursachen verdient.
+GPS.gov nennt für hochwertige Einfrequenz-Empfänger eine horizontale Genauigkeit von etwa 2,2 Metern oder besser in 95 Prozent der Zeit und führt drei Haupteinflüsse an, die das tatsächlich Sichtbare verschlechtern: atmosphärische Effekte, Abschattung des Himmels und Empfängerqualität. Antenne und Empfänger einer kleinen Verbraucherdrohne sind nicht mit Vermessungstechnik vergleichbar, Ihre Werte werden also abweichen. Die brauchbare Faustregel: Wenige Meter Schwankung neben einem Reflektor sind plausibel; springt die Drohne plötzlich um Dutzende Meter, lohnt der Blick auf andere Ursachen.
 
-## Wo Multipath am wahrscheinlichsten ist
+## Typische Problemorte und was dort hilft
 
-| Umgebung | Warum es schadet | Was hilft |
+| Umgebung | Warum es stört | Gegenmaßnahme |
 |---|---|---|
-| Glas- oder metallverkleidete Fassaden | Große ebene Flächen werfen verzögerte Kopien zur Antenne zurück | Mehrere Meter von der Wand entfernt starten und nicht direkt daneben schweben |
-| Ruhiges Wasser, Stege, Anleger | Wasseroberflächen können das Signal zur Antenne zurückwerfen | Wenn möglich von festem Boden abseits der Kante starten |
-| Enge Straßen zwischen hohen Gebäuden | Reflexionen von beiden Seiten plus verdeckter Himmel | Mit schwächerer Positionshaltung rechnen und mehr Abstand einplanen |
-| Parkhäuser, Metalldächer, Fahrzeuge | Reflektoren direkt neben der Antenne | Vor dem Start auf freies Gelände wechseln |
+| Glas- oder metallverkleidete Fassaden | Große ebene Flächen werfen verzögerte Kopien zur Antenne | Mehrere Meter von der Wand starten, nicht direkt davor schweben |
+| Ruhiges Wasser, Hafenkais, Stege | Wasserflächen können das Signal zur Antenne zurückwerfen | Möglichst von festem Boden abseits der Kante starten |
+| Schmale Straßen zwischen hohen Gebäuden | Reflexionen von beiden Seiten plus verdeckter Himmel | Mit schwächerem Positionshalten rechnen, mehr Reserve einplanen |
+| Parkhäuser, Metalldächer, Fahrzeuge | Reflektoren direkt neben der Antenne | Vor dem Start auf freie Fläche wechseln |
 
-## Multipath im Vergleich zu anderen GPS-Problemen
+## Abgrenzung zu anderen GPS-Problemen
 
-| Ursache | Wo es auftritt | Wann | Typischer Hinweis |
-|---|---|---|---|
-| Multipath | Ein bestimmter Ort in der Nähe von Reflektoren | Jeder Tag, jeder Kp-Wert | Wiederholt sich immer an derselben Ecke |
-| Himmelsabschattung | Unter Bäumen, Brücken, zwischen Gebäuden | Jeder Tag | Weniger Satelliten, Warnungen schon vor dem Start |
-| Ionosphärische Störung | Großes Gebiet | Während eines Sturms oder, nahe dem Äquator, nach Sonnenuntergang | Betrifft viele Piloten der Region gleichzeitig |
-| Jamming oder Spoofing | Um einen Sender herum | Kann abrupt beginnen und enden | Siehe die Anleitung zu [GPS-Jamming und -Spoofing](/de/guides/gps-jamming-and-spoofing-explained-for-drone-pilots) |
+Ionosphärische Störungen betreffen ein weites Gebiet und folgen einem Zeitfenster; Multipath ist an einen festen Ort gebunden. Driftet Ihre Drohne jedes Mal an derselben Ecke eines Parkhauses, unabhängig vom Kp-Wert des Tages, ist Multipath die wahrscheinlichere Ursache. Wie es um das Weltraumwetter steht, sehen Sie im [Live-Dashboard](/de); mehr dazu im Ratgeber [Wie der Kp-Index die Zuverlässigkeit von GPS und Kompass beeinflusst](/de/guides/kp-index-effect-on-gps-compass-reliability). Für absichtliche Störungen lesen Sie den Ratgeber zu [GPS-Jamming und Spoofing](/de/guides/gps-jamming-and-spoofing-explained-for-drone-pilots), denn die treten rund um einen Sender auf und können abrupt beginnen und enden.
 
-Das Unterscheidungsmerkmal zwischen Multipath und Weltraumwetter ist Ort und Wiederholbarkeit. Ionosphärisch bedingte Probleme betreffen ein weites Gebiet und folgen einem Zeitfenster; Multipath ist an eine feste Stelle gebunden. Driftet Ihre Drohne bei jedem Flug an genau derselben Ecke eines Parkhauses, unabhängig vom Kp-Wert des Tages, ist Multipath die wahrscheinlichere Ursache. Was das Weltraumwetter gerade macht, sehen Sie im [Live-Dashboard](/de) und in der Anleitung zu den [Auswirkungen des Kp-Index auf GPS- und Kompasszuverlässigkeit](/de/guides/kp-index-effect-on-gps-compass-reliability).
+## Ein einfacher Gegentest vor dem Flug
 
-## Häufige Fehler
+Navipedia nennt als Standardmittel gegen Multipath eine bessere Antenne und den Abstand der Antenne zu reflektierenden Objekten. Bei einer kleinen Drohne können Sie die Antenne nicht tauschen, wohl aber Startplatz und Flugroute wählen.
 
-- Direkt neben der reflektierenden Fläche starten, etwa von einem Dachlandeplatz mit Glasgeländer oder von einem Steg am offenen Wasser, weil dort die Reflexionen im Verhältnis zum direkten Signal am stärksten sind.
-- Der Positionshaltung zwischen zwei hohen Gebäuden vertrauen. Reflexionen von beiden Fassaden kommen zusammen mit teilweise verdecktem Himmel, und die Streuung der sichtbaren Satelliten, von der die GPS-Genauigkeit abhängt, wird schlechter.
-- Eine gesunde Satellitenanzahl als Beweis für eine gesunde Position nehmen. Multipath-Fehler können vorliegen, während Anzahl und Signalbalken normal aussehen.
-- Das Weltraumwetter beschuldigen, ohne zu prüfen, ob das Problem am selben Ort wiederkehrt. Wiederholung deutet auf den Ort.
-- Einen schlechten Flug an einem reflektierenden Ort als Hardwaredefekt behandeln und Teile tauschen, obwohl ein anderer Startplatz das Problem gelöst hätte.
+- Starten und landen Sie nach Möglichkeit auf freier Fläche, einige Meter von Glas, Wasser oder großen Metallflächen entfernt.
+- Warten Sie nach dem Einschalten in reflektierender Umgebung ein bis zwei Minuten und beobachten Sie, ob sich die Positionsanzeige vor dem Start beruhigt.
+- Tritt die Drift nur an einer bestimmten Stelle auf, werten Sie das als starken Hinweis auf Multipath. Steigen Sie auf oder entfernen Sie sich von der Fläche und prüfen Sie, ob sie verschwindet.
+- Bei Kartierung oder Inspektion nahe Wasser, Glas oder Metallfassaden einzelne Bildüberlappungen von Hand kontrollieren, denn Positionsdaten können dort leicht abweichen.
 
-## So verringern Sie Multipath in der Praxis
+## Fehler, die sich wiederholen
 
-- Starten und landen Sie auf freiem Gelände, einige Meter von Glas, Wasser oder großen Metallflächen entfernt, wann immer der Ort es zulässt.
-- Navipedia nennt bessere Antennenqualität und Abstand der Antenne zu reflektierenden Objekten als die wichtigsten Mittel gegen Multipath. Bei einer kleinen Drohne können Sie die Antenne nicht ändern, also wird die zweite Option zu Ihrem Werkzeug: Wählen Sie Startpunkt und Flugroute entsprechend.
-- Warten Sie in reflektierender Umgebung nach dem Einschalten ein bis zwei Minuten und beobachten Sie, ob sich die Abweichung in der Positionsanzeige vor dem Start beruhigt.
-- Tritt die Abdrift nur an einer bestimmten Stelle auf, werten Sie das als starkes Indiz für Multipath; steigen Sie auf oder entfernen Sie sich von der Fläche und prüfen Sie, ob es verschwindet.
-- Prüfen Sie bei Kartierungs- oder Inspektionsflügen nahe Wasser, Glas oder metallverkleideten Bauwerken einige Bildüberlappungen von Hand, statt dem zusammengesetzten Ergebnis blind zu vertrauen, da die gespeicherten Positionen dort etwas ungenau sein können.
+- Direkt neben der reflektierenden Fläche starten, etwa vom Dach mit Glasgeländer oder vom Steg am Wasserrand, denn dort sind die Reflexionen im Verhältnis zum Direktsignal am stärksten.
+- Dem Positionshalten zwischen zwei hohen Gebäuden vertrauen. Reflexionen beider Fassaden kommen zum teilweise verdeckten Himmel hinzu, und die Verteilung der sichtbaren Satelliten, von der die Genauigkeit abhängt, wird schlechter.
+- Eine gesunde Satellitenanzahl als Beleg für eine gesunde Position nehmen.
+- Das Weltraumwetter verantwortlich machen, ohne zu prüfen, ob sich das Problem am selben Ort wiederholt.
+- Nach einem schlechten Flug an einem reflektierenden Ort Teile tauschen, obwohl ein anderer Startplatz gereicht hätte.
 
-## Zusammenhang mit anderen GPS-Themen
+## Wohin als Nächstes
 
-Multipath ist einer von mehreren Gründen, warum eine Drohne ohne jedes Weltraumwetter an Genauigkeit verlieren kann. Ist die Satellitenanzahl niedrig oder bricht das Signal ganz ab, lesen Sie [was Sie tun können, wenn das GPS-Signal Ihrer Drohne schwach ist](/de/guides/what-to-do-when-drone-gps-signal-is-weak). Tritt das Problem nur nahe dem geomagnetischen Äquator nach Einbruch der Dunkelheit auf, hilft der eigene Beitrag zur ionosphärischen Szintillation und Drohnen-GPS. Zu jeder Vorflugkontrolle gehört außerdem ein Blick auf den Startplatz selbst.
+Ist die Satellitenanzahl niedrig oder reißt das Signal ganz ab, hilft der Ratgeber [Was tun, wenn das GPS-Signal der Drohne schwach ist](/de/guides/what-to-do-when-drone-gps-signal-is-weak). Tritt das Problem nur in Äquatornähe nach Einbruch der Dunkelheit auf, geht es um etwas anderes, nämlich ionosphärische Szintillation. Und jede Vorflugkontrolle sollte auch einen Blick auf den Startplatz selbst enthalten.
 
 ## Häufige Fragen
 
 ### Kann Multipath bei niedrigem Kp-Index auftreten?
 
-Ja. Multipath wird durch Reflexionen in der Nähe des Fluggeräts verursacht, nicht durch die Ionosphäre, und tritt an geomagnetisch ruhigen Tagen genauso leicht auf.
+Ja. Multipath entsteht durch Reflexionen in der Nähe des Fluggeräts, nicht in der Ionosphäre, tritt also an ruhigen Tagen genauso auf.
 
-### Warnt mich meine Drohne vor Multipath?
+### Warnt mich die Drohne vor Multipath?
 
-Nicht unbedingt. Satellitenanzahl und Signalanzeige können normal aussehen, weil die Satelliten weiterhin empfangen werden. Das Verhalten, etwa unerwartete Abdrift an einer Stelle, ist oft der bessere Hinweis.
+Nicht unbedingt. Satellitenanzahl und Signalanzeige können normal aussehen, weil die Satelliten weiter verfolgt werden. Das Verhalten, etwa unerwartete Drift an einer Stelle, ist oft der bessere Hinweis.
 
-### Hilft eine größere Satellitenanzahl gegen Multipath?
+### Hilft eine größere Satellitenzahl dagegen?
 
-Nein. Mehr Satelliten können die Geometrie verbessern, doch Reflexionen einer nahen Wand oder Wasserfläche können die Lösung weiterhin zum Reflektor ziehen.
+Nein. Mehr Satelliten können die Geometrie verbessern, aber Reflexionen einer nahen Wand oder Wasserfläche ziehen die Lösung weiterhin zum Reflektor.
 
 ### Betrifft Multipath nur kleine Drohnen?
 
-Nein. Es betrifft jeden GNSS-Empfänger. Navipedia nennt bessere Antennen und Abstand zu reflektierenden Objekten als übliche Abhilfen, weshalb auch Vermessungsteams auf den Antennenstandort achten.
+Nein, jeden GNSS-Empfänger. Navipedia nennt bessere Antennen und Abstand zu reflektierenden Objekten als Standardmittel, weshalb auch Vermessungsteams auf den Antennenstandort achten.
 
 ## Quellen und weiterführende Links
 

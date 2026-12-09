@@ -1,3 +1,12 @@
+## 2026-12-09 — 번역본 느낌 정리 1차: 스페인어·독일어 가이드 12편(24개 파일)을 현지 맞춤으로 다시 씀
+- 배경: 애드센스 신청 전 점검에서 "5개 언어 가이드가 같은 글의 번역본으로 보일 수 있다"는 위험을 확인. 단락 길이 상관 측정으로 영어↔스페인어 43/73, 영어↔독일어 35/73, 스페인어↔독일어 63/73편이 문단 단위 대응(직역 구조)으로 나옴. 신청은 당분간 하지 않으므로 이 문제부터 정리하기로 함(사용자 선택: es·de 현지 맞춤 재작성, 1차 12편).
+- 대상 12편: spain-drone-regulations-and-enaire-zguas-explained, eu-easa-drone-regulations-basics, gps-multipath-error-explained-for-drone-pilots, solar-wind-and-drone-communication-interference, how-to-extend-drone-flight-time, how-humidity-affects-drone-electronics, compass-calibration-and-magnetic-interference, wind-shear-by-altitude-and-drone-flight, nd-filter-guide-for-drone-cinematography, drone-battery-care-and-lifespan-tips, flying-near-wildfires-drone-restrictions, snow-and-cold-weather-drone-flying-tips (3개 언어 상관이 모두 높고 de 색인 대상(gps-multipath·solar-wind·extend·humidity·compass)을 우선 포함).
+- 방식: 사실·수치·출처 링크는 원문 그대로 유지하고, 글마다 도입(상황·장면), 섹션 순서, 표/목록/문답 형식을 다르게 구성. es와 de도 서로 다른 구조로 작성(es: 스페인 현지 장면·해안·산악·여름 차량 등, 3단계 질문·레시피·시간순 흐름 / de: 독일어권 장면·표 먼저·증상-원인-대책·결론 먼저·FAQ 한 문단 형식). 스페인 규정 글은 독일어권 여행자 관점(거주국 한 곳에서의 EU 공통 등록)으로, EASA 글은 5문항 구조로 새로 구성. 존댓말/반말(es tú, de du/Sie)은 각 파일의 기존 호칭을 유지.
+- 산불 글: 미국 규정임을 분명히 하고 es/de 독자를 위한 "스페인/유럽에서는" 섹션 추가(스페인 가이드의 ZGUAS·Real Decreto 517/2024 서술과 캐나다 9.3 km 항목만 사용, 확인되지 않은 현지 규정은 쓰지 않음).
+- 보존: 앞서 추가한 de 내부 링크 문단(스페인 규정·EASA·윈드시어·산불 글)과 표/컴포넌트 링크는 그대로 유지. 24개 파일 `updatedAt`을 2026-12-09로 갱신(실제 내용 변경분만).
+- 검증: 변경 MDX 24개 컴파일 오류 0, 내부 링크(/es|de/guides/…) 전부 실재 슬러그, 재측정 결과 영어↔스페인어 단락 대응 12편 모두 해소, es↔de 단락 길이 상관은 대부분 해소(잔여: gps-multipath en/de 0.56, 배터리 es/de 0.64 수준).
+- 롤백: `git revert <이번 커밋>`. 백업: `.backups/backup_20261209_063151_es-de-rewrite-batch1_사전`.
+
 ## 2026-12-09 — 일본어 가이드 설명(검색결과 설명문) 8개 보강
 - 배경: 라이브 재점검에서 일본어 가이드 설명이 45~49자로 짧던 8곳(moa-explained, why-rain-is-dangerous-for-drone-flights, visibility-and-safe-drone-flight-standards, understanding-us-airspace-classes, temperature-and-drone-battery-performance, solar-wind-and-drone-communication-interference, camera-settings-for-flying-in-strong-wind, beginner-drone-preflight-checklist).
 - 변경: 각 글의 실제 소제목 범위만 담아 63~77자로 다시 씀. 번역체가 아니라 일본어 설명문으로 자연스럽게 쓰고, 글마다 문장 구조를 다르게 함(질문형·요약형·장면 나열형 등). `description` frontmatter만 수정, 본문·제목·`updatedAt`은 그대로(메타 설명만 바뀌므로 sitemap lastmod는 건드리지 않음).

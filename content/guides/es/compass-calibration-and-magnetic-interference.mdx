@@ -2,7 +2,7 @@
 title: "Calibración de brújula e interferencia magnética"
 description: "Por qué la brújula del dron se desvía cerca de varillas y coches, cómo distinguir la interferencia local de una tormenta geomagnética y calibrarla."
 publishedAt: "2026-09-05"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["compass", "calibration", "magnetic-interference", "gps"]
 category: "space-weather-gps"
 image: "/guides/images/compass-calibration-and-magnetic-interference.webp"
@@ -10,78 +10,72 @@ imageCredit: "Mick Haupt"
 imageCreditUrl: "https://unsplash.com/@rocinante_11?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Si tu dron alguna vez despegó describiendo una espiral perezosa y no ordenada, el llamado efecto "toilet bowl", justo después de una calibración que creías correcta, la causa suele ser el lugar donde calibraste y no el procedimiento de calibración en sí. Los problemas de brújula y la interferencia magnética se confunden fácilmente con un error de firmware o un mal enlace GPS, cuando el problema real puede ser un campo magnético distorsionado por algo metálico cercano.
+Calibras la brújula, todo parece correcto, despegas y el dron empieza a dar vueltas en espiral por su cuenta, lo que en inglés llaman *toilet bowl effect*. La reacción habitual es sospechar del firmware o del GPS. Pero muy a menudo el culpable no es el procedimiento, sino el sitio donde calibraste: un campo magnético deformado por algo metálico cercano. Esta guía va del lugar al procedimiento, porque en la brújula el primero decide casi todo.
 
-## Puntos clave
+## Primero el sitio, después el gesto
 
-- La brújula del dron mide el campo magnético local para obtener el rumbo. Todo lo que distorsione ese campo cerca de la aeronave, como acero en el suelo o un teléfono en tu bolsillo, distorsiona el rumbo.
-- DJI indica a los pilotos que no calibren cerca de campos magnéticos fuertes ni de grandes estructuras metálicas, y cita ejemplos como estructuras de aparcamiento, sótanos con refuerzo de acero y puentes.
-- La calibración la solicita la propia aeronave, por ejemplo tras largos periodos sin uso o cuando aparece un aviso. Los intervalos difieren según el fabricante, y ArduPilot dice que no es necesario recalibrar en un lugar nuevo.
-- ArduPilot describe la interferencia magnética como causa de giros en círculo (toilet-bowling) en los modos loiter, RTL y auto de los multirrotores.
-- Un aviso de brújula que se repite en el mismo punto de despegue, cualquier día, apunta a interferencia local y no al clima espacial.
+La brújula (magnetómetro) mide la dirección y la intensidad del campo magnético local para obtener el rumbo. Si algo deforma ese campo cerca de la aeronave, el rumbo sale deformado. Y las fuentes más típicas en entornos españoles son las que no se ven: el hormigón armado de una losa o de una azotea, el suelo de un aparcamiento, la estructura de un puente, el vehículo aparcado al lado.
 
-## Por qué la brújula necesita calibrarse
+DJI indica no calibrar cerca de campos magnéticos intensos ni de grandes piezas de metal, como equipos eléctricos grandes, aparcamientos, barcos o edificios con columnas de acero bajo tierra. El manual del Mini 4K añade que no se calibre cerca de depósitos de magnetita ni de grandes estructuras metálicas como aparcamientos, sótanos con armadura de acero o puentes, y que durante la calibración no se lleven cerca de la aeronave objetos con material ferromagnético, como el móvil. ArduPilot da consejos parecidos, añade ordenadores, mesas metálicas y fuentes de alimentación, y recomienda sacar la electrónica de los bolsillos.
 
-La brújula integrada del dron (magnetómetro) mide la dirección y la intensidad del campo magnético local para determinar el rumbo. La propia electrónica de la aeronave, como los motores, la batería y el cableado, también crea campos magnéticos cerca del sensor, y el controlador de vuelo tiene que aprender a separarlos del campo terrestre. La calibración, que suele consistir en girar la aeronave siguiendo un patrón indicado, es como lo aprende.
+Un lugar que parece una explanada limpia puede estar sobre acero enterrado, así que un sitio de buen aspecto no demuestra que esté limpio. Un campo de tierra o un descampado alejado de construcciones suele ser mejor candidato que la plaza de cemento, la azotea o el paseo con barandillas metálicas.
 
-Esto es distinto de la declinación magnética, el ángulo entre el norte magnético y el norte verdadero. NOAA describe la declinación como variable según el lugar y el tiempo, y señala que su Modelo Magnético Mundial es el modelo estándar para los sistemas de navegación y rumbo y viene preinstalado en los teléfonos. ArduPilot documenta que sus modelos magnéticos integrados hacen que no haga falta recalibrar solo por volar en un lugar nuevo. Consulta qué dice tu fabricante para tu modelo.
+## Para qué sirve calibrar
 
-## Cuándo dicen los fabricantes que hay que calibrar
+La electrónica propia del dron, es decir, motores, batería y cableado, también crea campos magnéticos cerca del sensor, y el controlador de vuelo tiene que aprender a separarlos del campo terrestre. La calibración, que suele consistir en girar la aeronave siguiendo un patrón, es como lo aprende.
 
-El manual del DJI Mini 4K indica calibrar al volar en un lugar a más de 31 millas (50 km) de donde se voló por última vez, cuando la aeronave lleva más de 30 días sin volar, o cuando aparece un aviso de interferencia de la brújula en la aplicación o la luz de estado alterna rojo y amarillo. La guía en línea de DJI sobre la brújula dice que la aplicación solicita la calibración durante el vuelo o tras un largo periodo de inactividad, y que la batería debe estar al menos al 50 %. Estas cifras son de DJI y varían según el modelo; ArduPilot adopta la postura contraria para su propia plataforma. Sigue las indicaciones de tu aeronave.
+No es lo mismo que la declinación magnética, el ángulo entre el norte magnético y el verdadero. La NOAA indica que la declinación varía con el lugar y con el tiempo y que su Modelo Magnético Mundial es el estándar para sistemas de navegación y rumbo, y viene preinstalado en los móviles. ArduPilot documenta que sus modelos magnéticos integrados hacen innecesario recalibrar solo por volar en otro lugar. Comprueba qué dice tu fabricante para tu modelo.
 
-## Interferencia cerca del lugar de calibración
+## Cuándo piden calibrar los fabricantes
 
-Entre las fuentes fijas de magnetismo cerca de la aeronave están el acero de refuerzo del hormigón, las grandes estructuras metálicas, los vehículos y los equipos eléctricos. La guía de brújula de DJI dice que no hay que calibrar cerca de campos magnéticos fuertes ni de grandes piezas de metal, como grandes equipos eléctricos, aparcamientos, barcos o edificios con columnas de acero subterráneas. El manual del Mini 4K añade que no hay que calibrar cerca de depósitos de magnetita ni de grandes estructuras metálicas como estructuras de aparcamiento, sótanos con refuerzo de acero o puentes, y que no hay que llevar cerca de la aeronave durante la calibración objetos con material ferromagnético, como teléfonos móviles. ArduPilot da consejos similares y añade ordenadores, escritorios metálicos y fuentes de alimentación, y recomienda sacar los aparatos electrónicos de los bolsillos.
-
-Un lugar que parece una plataforma de despegue abierta y plana puede estar sobre acero enterrado, así que un lugar de buen aspecto no es prueba de un lugar limpio.
+El manual del DJI Mini 4K indica calibrar si vuelas a más de 31 millas (50 km) del último lugar de vuelo de la aeronave, o si lleva más de 30 días sin volar. También cuando aparece un aviso de interferencia de brújula en la app o la luz de estado alterna rojo y amarillo. La guía en línea de DJI explica que la app solicita la calibración durante el vuelo o tras un largo periodo de inactividad, y que la batería debe estar al menos al 50 %. Estas cifras son de DJI y varían según el modelo; ArduPilot sostiene lo contrario para su plataforma. Sigue la guía de tu aeronave.
 
 ## Interferencia de la propia aeronave
 
-La documentación de ArduPilot para multirrotores de construcción propia explica que los cables de la placa de distribución de energía, de los controladores de velocidad y de la batería generan campos magnéticos importantes, y sugiere montar una brújula externa o un módulo GPS con brújula en un mástil, arriba y lejos de esas fuentes, con los cables cortos y trenzados. Si construyes o modificas una aeronave, trata la ubicación de la brújula como parte del diseño. En los drones de consumo listos para volar, no añadas accesorios magnéticos cerca de la brújula.
+La documentación de ArduPilot para multirrotores de construcción propia explica que los cables de la placa de distribución, los variadores y la batería generan campos magnéticos considerables, y propone montar un módulo externo de brújula o de GPS con brújula sobre un mástil, lejos de esas fuentes, con los cables cortos y trenzados. Si construyes o modificas una aeronave, considera la ubicación de la brújula como parte del diseño. En los drones de consumo listos para volar, no añadas accesorios magnéticos cerca de la brújula.
 
-## Cómo distinguir la interferencia de una tormenta geomagnética
+## ¿Interferencia local o tormenta geomagnética?
 
-Una brújula mal calibrada y una tormenta geomagnética pueden aparecer ambas como deriva del rumbo o mal mantenimiento de la posición, así que los pilotos que han leído sobre los efectos del Kp a veces culpan a la causa equivocada. NOAA describe el principal efecto del clima espacial sobre el GPS como un cambio en la ionosfera que degrada las señales de los satélites. Una pista práctica es la repetición: si un error de brújula o un aviso de interferencia aparece en el mismo punto de despegue en un día tranquilo y se repite cada vez que vuelas desde allí, la interferencia local es la causa más probable. Para el lado del clima espacial, consulta [cómo afecta el índice Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability) y [qué es el índice Kp](/es/guides/what-is-the-kp-index). El [panel de FlyDroneMap](/es) muestra las condiciones actuales.
+Una brújula mal calibrada y una tormenta geomagnética pueden aparecer como deriva de rumbo o mal mantenimiento de posición, y quien ha leído sobre los efectos del Kp a veces culpa al equivocado. La NOAA describe el efecto principal del clima espacial sobre el GPS como un cambio en la ionosfera que degrada las señales de los satélites. Una pista práctica es la repetición: si un error de brújula o un aviso de interferencia aparece en el mismo punto de despegue en un día tranquilo y se repite cada vez que vuelas desde allí, la causa más probable es la interferencia local. Para la parte de clima espacial, mira [cómo afecta el índice Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability) y [qué es el índice Kp](/es/guides/what-is-the-kp-index). El [panel de FlyDroneMap](/es) muestra las condiciones actuales.
 
-## Cómo son los avisos
+## Qué avisos esperar
 
-El manual del DJI Mini 4K dice que si el indicador de estado de la aeronave parpadea alternando rojo y amarillo tras la calibración, el lugar actual no es adecuado para volar; un parpadeo rojo simple significa que la calibración falló. En ese caso, muévete a otro sitio e inténtalo de nuevo en lugar de despegar. La guía de DJI también aconseja no tocar la pantalla durante la calibración, porque eso puede salir de la página de calibración, y dice que si la calibración sigue fallando hay que reiniciar el dispositivo e intentarlo de nuevo, y después contactar con DJI. Otras marcas usan indicadores distintos.
+El manual del Mini 4K dice que si el indicador de estado parpadea alternando rojo y amarillo tras la calibración, el lugar actual no es adecuado para volar; un parpadeo rojo simple significa que la calibración falló. En ese caso, cambia de sitio y vuelve a intentarlo, en vez de despegar. La guía de DJI también aconseja no tocar la pantalla durante la calibración, porque se puede salir de la página de calibración, y dice que si sigue fallando hay que reiniciar el dispositivo, probar otra vez y contactar con DJI. Otras marcas usan otros indicadores.
 
-## Errores comunes
+## Antes de salir al campo
 
-- Calibrar justo en el punto desde el que piensas despegar sin comprobarlo, de modo que cualquier acero enterrado queda incorporado al resultado.
-- Calibrar con un teléfono, un mando con carcasa metálica o herramientas cerca de la aeronave. DJI indica a los pilotos que no lleven objetos ferromagnéticos cerca de la aeronave durante la calibración.
-- Despegar a pesar de un aviso de interferencia de la brújula en pantalla, suponiendo que se resolverá en el aire.
-- Recalibrar una y otra vez en el mismo mal lugar en vez de moverse.
+- Calibra lejos de vehículos, vallas metálicas, tapas de alcantarilla y cualquier estructura con acero dentro o debajo, y en terreno abierto.
+- Saca del bolsillo móviles, llaves y objetos metálicos y mantenlos lejos de la aeronave.
+- Calibra cuando tu aeronave o tu app lo pidan, y tras un almacenamiento largo o un viaje largo si tu fabricante así lo indica.
+- Si un aviso se repite en un punto, cambia el lugar de despegue en vez de repetir el procedimiento.
+- No des por hecho que un Kp tranquilo descarta problemas de brújula.
+- Repasa el resto de tu rutina de despegue en la [lista de revisión previa para principiantes](/es/guides/beginner-drone-preflight-checklist).
+
+## Cinco errores típicos
+
+- Calibrar justo en el punto desde el que vas a despegar sin comprobarlo, de modo que el acero enterrado queda «grabado» en el resultado.
+- Calibrar con el móvil, un mando con carcasa metálica o herramientas junto a la aeronave. DJI indica no llevar objetos ferromagnéticos cerca durante la calibración.
+- Despegar pese a una alerta de interferencia de brújula en pantalla, esperando que se arregle en el aire.
+- Recalibrar una y otra vez en el mismo mal lugar en lugar de moverse.
 - Culpar a una tormenta cuando el aviso aparece solo en un punto concreto.
 
-## Lista práctica
-
-- Calibra lejos de vehículos, vallas metálicas, tapas de alcantarilla y cualquier estructura con acero dentro o debajo, y sobre terreno abierto.
-- Saca teléfonos, llaves y otros objetos metálicos de los bolsillos y mantenlos lejos de la aeronave.
-- Calibra cuando tu aeronave o la aplicación lo pidan, y tras un almacenamiento largo o un viaje largo si tu fabricante lo indica.
-- Si un aviso se repite en un punto, cambia el lugar de despegue en lugar de repetir el procedimiento.
-- No des por hecho que un Kp tranquilo descarta problemas de brújula.
-- Repasa el resto de tu rutina de despegue en la [lista previa al vuelo para principiantes](/es/guides/beginner-drone-preflight-checklist).
-
-## Preguntas frecuentes
+## Respuestas rápidas
 
 ### ¿Cada cuánto debo calibrar la brújula?
 
-Depende del fabricante. El manual del DJI Mini 4K indica más de 50 km desde el último lugar de vuelo, más de 30 días sin volar o un aviso de interferencia. ArduPilot dice que no es necesario recalibrar en un lugar nuevo. Sigue tu propio manual.
+Depende del fabricante. El manual del Mini 4K de DJI menciona más de 50 km desde el último lugar de vuelo, más de 30 días sin volar o un aviso de interferencia. ArduPilot dice que no es necesario recalibrar en un lugar nuevo. Sigue tu manual.
 
-### ¿Puede una tormenta geomagnética estropear la calibración de mi brújula?
+### ¿Puede una tormenta geomagnética arruinar mi calibración?
 
-Las indicaciones de calibración de DJI y ArduPilot vinculan la calibración con la aeronave y el lugar donde se hace, y ninguna cita las tormentas geomagnéticas como motivo para recalibrar. Para el lado del clima espacial, consulta la guía del Kp enlazada arriba.
+Las indicaciones de DJI y ArduPilot vinculan la calibración a la aeronave y al lugar donde se hace, y ninguna cita las tormentas geomagnéticas como motivo para recalibrar. Para la parte de clima espacial, consulta la guía del Kp enlazada arriba.
 
-### ¿Por qué el dron da vueltas en círculo tras despegar?
+### ¿Por qué el dron da vueltas tras despegar?
 
-ArduPilot enumera los giros en círculo (toilet-bowling) como síntoma de interferencia magnética en los modos loiter, RTL y auto. Si ocurre, aterriza con seguridad y cambia de lugar antes de recalibrar.
+ArduPilot cita el giro en círculos, o *toilet-bowling*, como síntoma de interferencia magnética en los modos loiter, RTL y auto. Si ocurre, aterriza con seguridad y cambia de lugar antes de recalibrar.
 
-### ¿Es siempre correcto el movimiento en ocho?
+### ¿Es siempre un ocho el movimiento correcto?
 
-No. DJI describe patrones distintos según el dispositivo, como un ocho en algunos mandos y giros de la aeronave en otros, así que sigue las instrucciones en pantalla.
+No. DJI describe patrones distintos según el dispositivo, como el ocho en algunos mandos y rotaciones de la aeronave en otros, así que sigue las instrucciones en pantalla.
 
 ## Fuentes y lecturas recomendadas
 

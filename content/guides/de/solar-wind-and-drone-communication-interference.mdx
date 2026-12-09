@@ -2,7 +2,7 @@
 title: "Sonnenwind und Störungen der Drohnenkommunikation"
 description: "Wie Sonnenaktivität die Funkverbindung zwischen einer Drohne und ihrer Fernsteuerung beeinflussen kann, und worauf Sie achten sollten."
 publishedAt: "2026-08-26"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["solar-wind", "radio", "interference"]
 category: "space-weather-gps"
 image: "/guides/images/solar-wind-and-drone-communication-interference.webp"
@@ -10,87 +10,77 @@ imageCredit: "Ian Baldwin"
 imageCreditUrl: "https://unsplash.com/@ianebaldwin?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Steuerverbindung und Videoübertragung einer Drohne nutzen Funkfrequenzen, und es ist bekannt, dass Weltraumwetter manche Funksysteme stört. Die nützliche Frage für Piloten lautet, welche Systeme tatsächlich betroffen sind und welche nicht.
+Steuer- und Videosignal einer Drohne laufen über Funk, und Weltraumwetter stört bekanntlich manche Funksysteme. Entscheidend ist für Piloten die Gegenfrage: Welche Systeme sind tatsächlich betroffen, und welche nicht? Die Quellen sind in diesem Punkt eindeutiger, als es manche Forenbeiträge vermuten lassen.
 
-## Das Wichtigste in Kürze
+## Die Kernpunkte in fünf Sätzen
 
-- Der Sonnenwind ist ein kontinuierlicher Strom aus Protonen und Elektronen, der von der Sonne ausgeht. Ist er schnell oder führt er ein starkes Magnetfeld mit, kann er geomagnetische Stürme antreiben.
-- Die Funkeffekte, die die NOAA und andere Stellen dokumentieren, betreffen Kurzwellenfunk (3 bis 30 MHz), Langwellen-Navigationssignale und Satellitennavigationssignale (GNSS).
-- Keine der für diese Anleitung genutzten Quellen sagt, dass Sonnenaktivität die 2,4-GHz- oder 5,8-GHz-Verbindungen von Verbraucherdrohnen stört. Geben Sie bei einer schwachen Steuerverbindung nicht zuerst der Sonne die Schuld.
-- Was Piloten bei starkem Weltraumwetter realistisch bemerken können, ist eine verschlechterte Satellitenposition oder ein auffälliges Kompassverhalten, nicht unbedingt eine abgebrochene Funkverbindung.
-- Alltägliche Ursachen wie Hindernisse, Antennenausrichtung und lokale elektromagnetische Störungen erklären Verbindungsprobleme weitaus häufiger.
+Der Sonnenwind ist ein ständiger Strom aus Protonen und Elektronen von der Sonne; ist er schnell oder führt er ein starkes Magnetfeld mit, kann er geomagnetische Stürme auslösen. Dokumentierte Funkeffekte von NOAA und anderen Stellen betreffen Kurzwelle (3 bis 30 MHz), Langwellen-Navigation und Satellitennavigation (GNSS). Keine der für diesen Ratgeber genutzten Quellen sagt, dass Sonnenaktivität die 2,4- oder 5,8-GHz-Verbindungen von Verbraucherdrohnen stört. Bei starkem Weltraumwetter bemerken Piloten realistisch eher eine verschlechterte Satellitenposition oder ein verändertes Kompassverhalten als eine gerissene Funkverbindung. Hindernisse, Antennenausrichtung und lokale elektromagnetische Störungen sind für Verbindungsprobleme weitaus häufigere Erklärungen.
 
-## Was der Sonnenwind ist
+## Und die Fernsteuerung?
 
-Die NOAA beschreibt den Sonnenwind als kontinuierlichen Strom aus überwiegend Protonen und Elektronen in einem Zustand namens Plasma, der das Magnetfeld der Sonne nach außen trägt. Seine Geschwindigkeit schwankt: Die NOAA nennt etwa 400 km/s für den langsameren äquatorialen Wind und 500 bis 800 km/s für schnellen Wind aus koronalen Löchern. Die Zusammenfassung der NOAA lautet, dass schnelle Winde geomagnetische Stürme bringen und langsame Winde ruhiges Weltraumwetter. Ein koronaler Massenauswurf ist ein anderes Phänomen, eine bei einer Eruption ausgestoßene Plasmawolke, und nach Angaben der NOAA können die schnellsten erdgerichteten schon nach 15 bis 18 Stunden die Erde erreichen.
+Die meisten dokumentierten Funkeffekte betreffen Signale, die die Ionosphäre durchqueren (GNSS) oder an ihr reflektiert werden (HF). Eine Fernsteuerung, die mit der Drohne spricht, nutzt in der Regel einen kurzen Weg nahe am Boden. Das ist eine allgemeine Beschreibung der Funktionsweise und keine Aussage einer offiziellen Seite, passt aber dazu, dass kein 2,4- oder 5,8-GHz-Effekt dokumentiert ist.
 
-Wirken dieses Material und sein Magnetfeld effizient mit der magnetischen Umgebung der Erde zusammen, entsteht ein geomagnetischer Sturm. Laut NOAA können Stürme starke horizontale Schwankungen der Ionosphärendichte erzeugen, die den Weg von Funksignalen verändern und Fehler bei der GPS-Positionsbestimmung verursachen. Die Ionosphäre ist die Schicht geladenen Gases in der oberen Atmosphäre und das Bindeglied zwischen Weltraumwetter und Funk.
+Praktisch heißt das: Das Erste, was Sie bei starkem Weltraumwetter wahrscheinlich bemerken, ist die Satellitenortung oder der Kompass des Fluggeräts, nicht die Steuerverbindung. Meldet das Fluggerät schwaches GNSS, kann es laut DJI-Handbuch in den Attitude-Modus (ATTI) wechseln, in dem es leichter von seiner Umgebung beeinflusst wird, und womöglich nicht mehr normal zum Startpunkt zurückkehren, wenn GNSS schwach oder nicht verfügbar ist. Die Reaktionsschritte stehen im Ratgeber [Was tun, wenn das GPS-Signal der Drohne schwach ist](/de/guides/what-to-do-when-drone-gps-signal-is-weak).
 
-## Welche Funksysteme betroffen sind
+## Wer wird getroffen, wer nicht?
 
 | System | Typische Frequenz | Was die Quellen dokumentieren |
 |---|---|---|
-| Kurzwellenfunk | 3 bis 30 MHz | Funkausfälle nach starken Sonneneruptionen auf der Tagseite (R-Skala); beeinträchtigter oder ausgefallener Kurzwellenfunk über den Polarregionen bei Strahlungsstürmen (S-Skala) |
-| Langwellennavigation | Langwelle | Beeinträchtigt oder gestört bei Funkausfällen und schweren geomagnetischen Stürmen |
+| Kurzwellenfunk (HF) | 3 bis 30 MHz | Funkausfälle nach starken Sonneneruptionen auf der Tagseite (R-Skala); verschlechterter oder ausgefallener HF-Funk über die Polargebiete bei Strahlungsstürmen (S-Skala) |
+| Langwellen-Navigation | Niedrige Frequenzen | Beeinträchtigt oder gestört bei Funkausfällen und schweren geomagnetischen Stürmen |
 | GNSS (GPS und ähnliche) | Etwa 1,2 bis 1,6 GHz | Laufzeitverzögerung und Szintillation in der Ionosphäre, vor allem in hohen Breiten und nahe dem Äquator; seltene solare Radiobursts auf GPS-Frequenzen |
-| Steuer- und Videoverbindungen von Drohnen | 2,4 GHz und 5,8 GHz | In den Skalentabellen und Auswirkungsseiten der NOAA nicht aufgeführt |
+| Steuer- und Videoverbindung der Drohne | 2,4 GHz und 5,8 GHz | In den Skalentabellen und Auswirkungsseiten der NOAA nicht aufgeführt |
 
-Der Frequenzbereich von GNSS ist eine allgemeine Angabe, die nicht auf jeder Quellenseite steht. Entscheidend ist die letzte Zeile der Tabelle: Die Bänder, die die meisten Verbraucherdrohnen für Steuerung und Video nutzen, tauchen unter den dokumentierten Effekten nicht auf. Das Handbuch der DJI Mavic 3 Pro etwa gibt an, dass die Fernsteuerung sowohl auf 2,4 als auch auf 5,8 GHz arbeitet, und vermerkt, dass 5,8 GHz in bestimmten Regionen nicht unterstützt wird.
+Der GNSS-Frequenzbereich ist Allgemeinwissen und steht nicht auf jeder Quellenseite. Entscheidend ist die letzte Zeile: Die Bänder, die die meisten Verbraucherdrohnen für Steuerung und Video nutzen, tauchen unter den dokumentierten Effekten nicht auf. So arbeitet laut Handbuch der DJI Mavic 3 Pro die Fernsteuerung sowohl auf 2,4 als auch auf 5,8 GHz, wobei 5,8 GHz in bestimmten Regionen nicht unterstützt wird.
 
-## Solare Radiobursts und GPS
+Geografisch eingeordnet: Die Quellen verorten Szintillationseffekte der Ionosphäre vor allem in hohen Breiten und nahe dem Äquator. Mitteleuropa liegt dazwischen. Das macht Sie nicht immun, hilft aber, eine Sturmwarnung richtig einzuordnen.
 
-Ein Effekt, der auf den Frequenzen der Satellitennavigation dokumentiert ist, ist der solare Radioburst. Der Weltraumwetterdienst des australischen Bureau of Meteorology gibt an, dass eine Störung des GPS durch solare Radiobursts nur wenige Male pro Sonnenzyklus (etwa 11 Jahre) und jeweils nur für einige Minuten erwartet wird. Während der Signalerfassung kann ein Burst das Signal-Rausch-Verhältnis bei typischen Handempfängern um 8 bis 9 dB senken, was die Erfassung von Satelliten erschweren kann, auch wenn eine bestehende Verbindung selten verloren geht. Dieselbe Seite beschreibt ein Ereignis von 2006 am Learmonth Observatory, das zu einem Verlust der Verbindung zu GPS-Satelliten für rund zwei Stunden führte.
+## Alltägliche Ursachen für schwache Verbindungen
 
-Diese Seite behandelt GPS-Signale. Sie geht nicht auf 2,4-GHz- oder 5,8-GHz-Drohnenverbindungen ein, daher trifft diese Anleitung dazu keine Aussage.
+Das DJI-Handbuch rät, Bereiche mit starkem Elektromagnetismus zu meiden, etwa Hochspannungsleitungen, Mobilfunkbasisstationen, Umspannwerke und Rundfunktürme, und warnt, dass hohe Gebäude und große Metallstrukturen Kompass und GNSS-Genauigkeit beeinträchtigen können. Weitere Alltagsursachen:
 
-## Was das für die Steuerverbindung bedeutet
-
-Die meisten dokumentierten Funkeffekte betreffen Signale, die die Ionosphäre durchqueren (GNSS) oder an ihr reflektiert werden (Kurzwelle). Eine Fernsteuerung, die mit einer Drohne spricht, nutzt in der Regel einen kurzen Weg nahe am Boden. Das ist eine allgemeine Beschreibung der Funktionsweise solcher Verbindungen und keine Aussage einer offiziellen Seite, passt aber dazu, dass kein Effekt auf 2,4 oder 5,8 GHz dokumentiert ist.
-
-Praktisch heißt das: Das Erste, was Sie bei starkem Weltraumwetter wahrscheinlich bemerken, ist die Satellitenpositionierung oder der Kompass des Fluggeräts, nicht die Steuerverbindung. Meldet das Fluggerät schwaches GNSS, kann es laut DJI-Handbuch in den Attitude-Modus (ATTI) wechseln, in dem es von der Umgebung leichter beeinflusst werden kann, und es kehrt bei schwachem oder fehlendem GNSS unter Umständen nicht normal zum Startpunkt zurück. Die Maßnahmen finden Sie unter [Was tun bei schwachem GPS-Signal der Drohne](/de/guides/what-to-do-when-drone-gps-signal-is-weak).
-
-## Häufigere Ursachen für Verbindungsprobleme
-
-Das DJI-Handbuch rät, Bereiche mit starkem Elektromagnetismus zu meiden, etwa Stromleitungen, Basisstationen, Umspannwerke und Sendemasten, und warnt, dass hohe Gebäude und große Metallstrukturen die Genauigkeit von Kompass und GNSS beeinträchtigen können. Weitere alltägliche Ursachen einer schwachen Verbindung sind:
-
-- Hindernisse zwischen den Antennen, darunter Gelände, Bäume und Gebäude.
-- Schlechte Antennenausrichtung oder eine Fernsteuerung in ungünstigem Winkel.
-- Überlastete Funkumgebungen in Städten oder bei Veranstaltungen.
+- Hindernisse zwischen den Antennen: Gelände, Bäume, Gebäude.
+- Schlechte Antennenausrichtung oder ein ungünstiger Winkel der Fernsteuerung.
+- Funkdichte Umgebungen in Städten oder bei Veranstaltungen.
 - Große Entfernungen nahe der maximalen Reichweite des Systems.
 
 Weltraumwetter ist eine mögliche, aber vergleichsweise seltene Erklärung für ein Navigationsproblem. Bei einem Verbindungsproblem sollte es nicht der erste Verdacht sein.
 
-## Häufige Fehler
+## Was Sonnenwind ist
 
-- Annehmen, jeder Videoaussetzer an einem Tag mit hohem Kp werde vom Sonnenwind verursacht.
-- Die üblichen Prüfungen (Antenne, Standort, Störquellen) auslassen, weil "Weltraumwetter" eine bequeme Erklärung ist.
-- Nur den Kp ansehen. Eine Eruption kann die Tagseite beeinflussen, ohne dass sich der Kp ändert; siehe [Die NOAA-Weltraumwetterskalen verstehen](/de/guides/understanding-noaa-space-weather-scales).
-- Eine ruhige Weltraumwettervorhersage als Garantie gegen Störungen aus lokalen Quellen verstehen.
+NOAA beschreibt den Sonnenwind als kontinuierlichen Strom überwiegend aus Protonen und Elektronen, einem Plasma, der das Magnetfeld der Sonne nach außen trägt. Seine Geschwindigkeit schwankt: NOAA nennt etwa 400 km/s für den langsameren äquatorialen Wind und 500 bis 800 km/s für schnellen Wind aus koronalen Löchern. Die NOAA-Zusammenfassung: Schnelle Winde bringen geomagnetische Stürme, langsame ruhiges Weltraumwetter. Ein koronaler Massenauswurf ist etwas anderes, eine bei einer Eruption ausgeschleuderte Plasmawolke; laut NOAA können die schnellsten erdgerichteten die Erde nach 15 bis 18 Stunden erreichen.
 
-## Praktische Schritte
+Wechselwirken diese Materie und ihr Magnetfeld wirksam mit dem Magnetfeld der Erde, entsteht ein geomagnetischer Sturm. Laut NOAA kann er starke horizontale Schwankungen der Ionosphärendichte hervorrufen, die den Weg von Funksignalen verändern und Fehler bei der GPS-Positionsbestimmung verursachen. Die Ionosphäre, die Schicht geladenen Gases in der oberen Atmosphäre, ist das Bindeglied zwischen Weltraumwetter und Funk.
 
-- Prüfen Sie vor Flügen, bei denen die Positionsgenauigkeit zählt, den aktuellen Kp und den 3-Tage-Ausblick der NOAA, und lesen Sie [Flüge bei geomagnetischen Stürmen vermeiden](/de/guides/avoid-flying-during-geomagnetic-storms), um sie einzuordnen.
-- Halten Sie das Fluggerät in Sichtweite und wählen Sie eine vorsichtige Reichweite. Das ist allgemein gute Praxis und schafft zusätzlich Spielraum, falls GNSS oder Verbindung nachlassen.
-- Erscheint eine Warnung, holen Sie das Fluggerät zu sich zurück, statt weiter hinauszufliegen, und halten Sie sich für die manuelle Steuerung bereit.
-- Nutzen Sie das [FlyDroneMap-Dashboard](/de) für aktuellen Kp und Windkontext, aber lassen Sie die Statusanzeigen Ihres Fluggeräts das letzte Wort haben.
+## Solare Radiobursts und GPS
+
+Ein auf Satellitennavigations-Frequenzen dokumentierter Effekt ist der solare Radioburst. Der Weltraumwetterdienst des australischen Bureau of Meteorology schreibt, dass Störungen des GPS durch solche Bursts nur wenige Male pro Sonnenzyklus (etwa 11 Jahre) und jeweils nur für einige Minuten zu erwarten sind. Beim Signalerwerb kann ein Burst das Signal-Rausch-Verhältnis bei typischen Handempfängern um 8 bis 9 dB senken, was den Erwerb von Satelliten erschwert, während ein bestehender Lock selten verloren geht. Dieselbe Seite beschreibt ein Ereignis von 2006 am Learmonth-Observatorium, bei dem der Lock zu GPS-Satelliten für rund zwei Stunden verloren ging.
+
+Die Seite behandelt GPS-Signale. Zu den 2,4- und 5,8-GHz-Drohnenverbindungen äußert sie sich nicht, deshalb trifft dieser Ratgeber dazu keine Aussage.
+
+## Vier Denkfehler
+
+- Jeden Videoaussetzer an einem Tag mit hohem Kp dem Sonnenwind zuschreiben.
+- Die normalen Prüfungen (Antenne, Standort, Störquellen) überspringen, weil „Weltraumwetter“ so bequem klingt.
+- Nur den Kp ansehen. Eine Eruption kann die Tagseite beeinflussen, ohne dass sich der Kp ändert; siehe [Die NOAA-Weltraumwetter-Skalen erklärt](/de/guides/understanding-noaa-space-weather-scales).
+- Eine ruhige Vorhersage als Garantie gegen Störungen aus lokalen Quellen verstehen.
+
+## Vor dem Flug an einem aktiven Tag
+
+- Prüfen Sie vor Flügen, bei denen die Positionsgenauigkeit zählt, den aktuellen Kp und den 3-Tage-Ausblick der NOAA; wie Sie beides nutzen, steht im Ratgeber [Flüge bei geomagnetischen Stürmen vermeiden](/de/guides/avoid-flying-during-geomagnetic-storms).
+- Halten Sie das Fluggerät in direkter Sichtweite und wählen Sie eine vorsichtige Reichweite. Das ist allgemein gute Praxis und lässt Reserve, falls GNSS oder Verbindung nachlassen.
+- Erscheint eine Warnung, holen Sie das Fluggerät zu sich zurück, statt weiter hinauszufliegen, und halten Sie die manuelle Steuerung bereit.
+- Nutzen Sie das [FlyDroneMap-Dashboard](/de) für aktuellen Kp und Windkontext, lassen Sie aber die Statusanzeigen Ihres Fluggeräts das letzte Wort haben.
 
 ## Häufige Fragen
 
-### Kann der Sonnenwind die Fernsteuerung meiner Drohne stören?
+**Kann der Sonnenwind meine Fernsteuerung stören?** Keine der geprüften Quellen dokumentiert, dass Sonnenwind oder Eruptionen die 2,4-GHz- oder 5,8-GHz-Steuerverbindungen stören. Die dokumentierten Funkeffekte betreffen HF-Funk, Langwellen-Navigation und GNSS.
 
-Keine der für diese Anleitung geprüften Quellen dokumentiert, dass Sonnenwind oder Eruptionen 2,4-GHz- oder 5,8-GHz-Steuerverbindungen stören. Die dokumentierten Funkeffekte betreffen Kurzwellenfunk, Langwellennavigation und GNSS.
+**Wo liegt der Unterschied zwischen Sonnenwind und Sonneneruption?** Der Sonnenwind ist ein ständiger Plasmastrom, eine Eruption ein Strahlungsausbruch, der mit Lichtgeschwindigkeit die Erde erreicht. Ein koronaler Massenauswurf, der eine Eruption begleiten kann, ist eine eigene Plasmawolke, die Stunden bis Tage braucht.
 
-### Was ist der Unterschied zwischen Sonnenwind und Sonneneruption?
+**Welches Signal ist eher betroffen, Steuerverbindung oder GPS?** Die Quellen weisen auf GNSS-Signale hin, nicht auf die Steuerverbindung. Ionosphärische Störungen können GNSS-Signale verzögern oder verfälschen, besonders in hohen Breiten.
 
-Der Sonnenwind ist ein kontinuierlicher Plasmastrom, eine Eruption dagegen ein Strahlungsausbruch, der mit Lichtgeschwindigkeit die Erde erreicht. Ein koronaler Massenauswurf, der eine Eruption begleiten kann, ist eine eigene Plasmawolke, die Stunden bis Tage braucht.
-
-### Welches Signal ist eher betroffen, die Steuerverbindung oder GPS?
-
-Die Quellen deuten eher auf GNSS-Signale als auf die Steuerverbindung. Ionosphärische Störungen können GNSS-Signale verzögern oder verfälschen, besonders in hohen Breiten.
-
-### Sollte ich während eines geomagnetischen Sturms fliegen?
-
-Das hängt von Ihrem Fluggerät, dem Einsatz und den örtlichen Regeln ab, und keine Anleitung kann es für Sie entscheiden. Wenn Sie fliegen, rechnen Sie damit, dass GNSS und Kompass weniger zuverlässig sein können, und planen Sie eine manuelle Rückfalloption.
+**Soll ich bei einem geomagnetischen Sturm fliegen?** Das hängt von Fluggerät, Auftrag und örtlichen Regeln ab, und kein Ratgeber kann es Ihnen abnehmen. Wenn Sie fliegen, rechnen Sie damit, dass GNSS und Kompass weniger zuverlässig sind, und planen Sie eine manuelle Rückfalloption ein.
 
 ## Quellen und weiterführende Links
 

@@ -3,7 +3,7 @@ title: "Error de multitrayectoria GPS explicado para pilotos de drones"
 metaTitle: "Error de multitrayectoria GPS en drones"
 description: "Por qué el GPS de tu dron puede desviarse cerca de edificios y agua incluso con un Kp tranquilo, y cómo distinguir la multitrayectoria del clima espacial."
 publishedAt: "2026-09-03"
-updatedAt: "2026-10-04"
+updatedAt: "2026-12-09"
 tags: ["gps", "multipath", "urban-flight", "accuracy"]
 category: "space-weather-gps"
 image: "/guides/images/gps-multipath-error-explained-for-drone-pilots.webp"
@@ -11,83 +11,86 @@ imageCredit: "david henrichs"
 imageCreditUrl: "https://unsplash.com/@davidhenrichs?utm_source=FlyDroneMap&utm_medium=referral"
 ---
 
-Si tu dron alguna vez se desvió lateralmente mientras estaba en vuelo estacionario junto a una torre de oficinas de vidrio o sobre un lago tranquilo, con buena señal satelital y un índice Kp tranquilo, probablemente la causa no fue el clima espacial. Fue error de multitrayectoria (multipath), un problema de GPS fácil de diagnosticar mal porque sus síntomas pueden parecerse a los de la interferencia ionosférica.
+Imagina el paseo marítimo de cualquier ciudad de costa, con el mar en calma al fondo y un hotel de fachada acristalada a un lado. Despegas, el dron marca catorce satélites, el índice Kp está en 1 y, aun así, en el vuelo estacionario se va medio metro hacia la izquierda y vuelve. Al día siguiente, en otro sitio, el mismo dron se queda clavado. Antes de culpar a la tormenta solar, conviene mirar lo que tienes alrededor: lo más probable es un error de multitrayectoria (multipath), un problema local de las señales GPS que se parece mucho a una perturbación ionosférica.
 
-## Puntos clave
+## Tres preguntas para saber si es multitrayectoria
 
-- La multitrayectoria ocurre cuando copias reflejadas de la señal de un satélite llegan a la antena junto con la señal directa. Es un efecto local y físico, sin relación con el índice Kp.
-- La huella típica es la repetición: la misma deriva en el mismo lugar, tanto en días tranquilos como en días de tormenta, a menudo con un recuento de satélites que sigue pareciendo sano.
-- Navipedia (ESA) describe los errores típicos de multitrayectoria en el código como inferiores a 2 o 3 metros, y señala que los valores superiores a 15 metros son difíciles de observar. Es una fuente de oscilación de la posición, no un error grande garantizado.
-- La solución práctica es de geometría: despegar lejos de superficies reflectantes, mantener una vista amplia del cielo y cambiar el punto de despegue en lugar de culpar al módulo GPS.
-- Multitrayectoria, bloqueo del cielo y perturbación ionosférica pueden parecer iguales desde los mandos; el patrón en lugar y tiempo permite distinguirlos.
+Antes de entrar en la teoría, estas tres preguntas bastan para orientarte en el campo:
 
-## Qué es realmente el error de multitrayectoria
+1. **¿Se repite en el mismo punto?** Si la deriva aparece cada vez que despegas junto a esa fachada, ese muelle o ese aparcamiento, y desaparece a cien metros, apunta al lugar y no al cielo.
+2. **¿Pasa también con el Kp tranquilo?** Si ocurre igual en días geomagnéticamente calmados, no es clima espacial. La multitrayectoria no depende del índice Kp.
+3. **¿Se ve sano el recuento de satélites?** Un recuento alto y barras de señal normales no la descartan. Es justo lo que la hace engañosa: los satélites se siguen rastreando, pero algunos llegan mezclados con su propio eco.
 
-Una señal GPS viaja en línea recta del satélite al receptor, pero superficies reflectantes como fachadas de vidrio, agua, pavimento mojado, techos metálicos o un coche aparcado pueden devolver una copia de la misma señal por un trayecto más largo e indirecto. Navipedia, de la ESA, define la multitrayectoria como la interferencia que se genera cuando una señal llega a la antena por diferentes caminos. El receptor puede acabar mezclando la señal directa con una o varias reflexiones retrasadas, y como el camino reflejado es más largo, la distancia medida a ese satélite es errónea. Si varios satélites están afectados, la posición calculada se desplaza.
+Si las tres respuestas son «sí», la sospecha pasa a ser el entorno, y la solución suele ser mover el punto de despegue y no cambiar de dron ni de módulo.
 
-## ¿Qué tamaño puede alcanzar el error?
+## Qué ocurre exactamente
 
-Muchas guías citan cifras llamativas, así que conviene tener presentes las fuentes. Navipedia explica que el máximo teórico de la multitrayectoria en el código de la señal civil GPS es muy grande (cientos de metros), pero que en la práctica los valores superiores a 15 metros son difíciles de observar y el error típico es inferior a 2 o 3 metros. También señala que la multitrayectoria en el código suele ser peor cuando el satélite está bajo sobre el horizonte, porque las señales de los satélites de baja elevación son las más expuestas a las estructuras reflectantes cercanas.
+Una señal GPS va en línea recta del satélite al receptor. Pero fachadas de vidrio, agua, pavimento mojado, tejados metálicos o un coche aparcado pueden devolver una copia de esa señal por un camino más largo. Navipedia, de la ESA, define la multitrayectoria como la interferencia que se genera cuando una señal llega a la antena por diferentes caminos. El receptor puede acabar mezclando la señal directa con una o varias reflexiones retrasadas; como el camino reflejado es más largo, la distancia medida a ese satélite sale mal. Si hay varios satélites afectados, la posición calculada se desplaza.
 
-Como referencia, GPS.gov indica que los receptores de una sola frecuencia de alta calidad alcanzan una precisión horizontal de unos 2,2 metros o mejor el 95 % del tiempo, y nombra tres factores principales que degradan lo que los usuarios ven en realidad: los efectos atmosféricos, el bloqueo del cielo y la calidad del receptor. La antena y el receptor de un dron de consumo pequeño no son los de un equipo topográfico, así que tus cifras serán distintas. La lección útil es que unos pocos metros de oscilación cerca de un reflector son plausibles, mientras que un dron que salta de golpe decenas de metros merece que revises otras causas.
+## Cuánto puede equivocarse
 
-## Dónde es más probable
+Circulan cifras alarmantes, así que conviene volver a las fuentes. Según Navipedia, el máximo teórico de la multitrayectoria en el código de la señal civil GPS es enorme (cientos de metros), pero en la práctica los valores por encima de 15 metros son difíciles de observar y el error típico es inferior a 2 o 3 metros. También indica que suele ser peor con satélites bajos sobre el horizonte, porque sus señales son las más expuestas a las estructuras reflectantes cercanas.
 
-| Entorno | Por qué perjudica | Qué hacer |
+GPS.gov, por su parte, señala que los receptores de una sola frecuencia de alta calidad alcanzan una precisión horizontal de unos 2,2 metros o mejor el 95 % del tiempo, y menciona tres factores que degradan lo que los usuarios ven en la práctica: los efectos atmosféricos, el bloqueo del cielo y la calidad del receptor. La antena de un dron pequeño no es la de un equipo topográfico, de modo que tus números serán distintos. Lo útil es esto: unos pocos metros de oscilación junto a un reflector son plausibles; un dron que salta decenas de metros de golpe pide mirar otras causas.
+
+## Dónde se da con más frecuencia
+
+| Lugar | Por qué complica la señal | Qué puedes hacer |
 |---|---|---|
-| Fachadas de vidrio o revestidas de metal | Grandes superficies planas devuelven copias retrasadas hacia la antena | Despega a varios metros del muro y no mantengas el vuelo estacionario pegado a él |
-| Agua tranquila, muelles, embarcaderos | Las superficies de agua pueden reflejar la señal hacia la antena | Despega desde suelo firme, retirado del borde, si es posible |
-| Calles estrechas entre edificios altos | Reflexiones por ambos lados y cielo bloqueado | Cuenta con un mantenimiento de posición más débil y vuela con margen extra |
-| Aparcamientos, tejados metálicos, vehículos | Reflectores junto a la antena | Muévete a terreno abierto antes de despegar |
+| Fachadas de vidrio o con revestimiento metálico | Superficies planas y grandes que devuelven copias retrasadas | Despega a varios metros del muro y no hagas estacionario pegado a él |
+| Paseos marítimos, puertos deportivos, embarcaderos | El agua tranquila refleja la señal hacia la antena | Si puedes, despega desde suelo firme y retirado del borde |
+| Calles estrechas del casco antiguo entre edificios altos | Reflejos por ambos lados y cielo parcialmente tapado | Cuenta con un mantenimiento de posición más flojo y deja más margen |
+| Aparcamientos, cubiertas metálicas, vehículos | Reflectores pegados a la antena | Muévete a un espacio abierto antes de despegar |
 
-## La multitrayectoria frente a otros problemas de GPS
+## No todo lo que deriva es multitrayectoria
 
-| Causa | Dónde aparece | Cuándo | Pista típica |
+| Causa | Dónde se nota | Cuándo | Pista característica |
 |---|---|---|---|
-| Multitrayectoria | Un punto concreto cerca de reflectores | Cualquier día, con cualquier Kp | Se repite siempre en la misma esquina |
-| Bloqueo del cielo | Bajo árboles, puentes, entre edificios | Cualquier día | Menos satélites, avisos antes de despegar |
-| Perturbación ionosférica | Zona amplia | Durante una tormenta o, cerca del ecuador, tras la puesta de sol | Afecta a muchos pilotos de la región a la vez |
-| Interferencia deliberada o suplantación | Alrededor de un transmisor | Puede empezar y cesar de forma brusca | Consulta la guía sobre [interferencia y suplantación del GPS](/es/guides/gps-jamming-and-spoofing-explained-for-drone-pilots) |
+| Multitrayectoria | Un punto concreto cerca de reflectores | Cualquier día y con cualquier Kp | Se repite siempre en la misma esquina |
+| Bloqueo del cielo | Bajo árboles, puentes, entre edificios | Cualquier día | Menos satélites y avisos antes de despegar |
+| Perturbación ionosférica | Una zona amplia | Durante una tormenta o, cerca del ecuador, tras la puesta de sol | Afecta a muchos pilotos de la región a la vez |
+| Interferencia deliberada o suplantación | Alrededor de un transmisor | Puede empezar y cesar de golpe | Mira la guía sobre [interferencia y suplantación del GPS](/es/guides/gps-jamming-and-spoofing-explained-for-drone-pilots) |
 
-La pista que distingue la multitrayectoria del clima espacial es el lugar y la repetición. Los problemas de origen ionosférico afectan a un área amplia y siguen una ventana de tiempo; la multitrayectoria está ligada a un punto fijo. Si tu dron se desvía en la misma esquina de un aparcamiento cada vez que vuelas allí, sea cual sea el Kp del día, la multitrayectoria es la causa más probable. Para ver qué hace el clima espacial, consulta el [panel en vivo](/es) y la guía sobre [cómo afecta el índice Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability).
+La pista que separa la multitrayectoria del clima espacial es el lugar y la repetición. Lo ionosférico abarca un área amplia y sigue una ventana horaria; la multitrayectoria está atada a un punto fijo. Para ver qué hace el clima espacial en ese momento, consulta el [panel en vivo](/es) y la guía sobre [cómo afecta el índice Kp a la fiabilidad del GPS y la brújula](/es/guides/kp-index-effect-on-gps-compass-reliability).
 
-## Errores comunes
+## Cómo reducirla en la práctica
 
-- Despegar justo al lado de la propia superficie reflectante, por ejemplo desde una azotea rodeada de barandillas de vidrio o desde un muelle al borde del agua, porque ahí las reflexiones son más fuertes en relación con la señal directa.
-- Confiar en el mantenimiento de posición entre dos edificios altos. Las reflexiones de ambas fachadas se combinan con un cielo parcialmente bloqueado, y empeora la dispersión de satélites visibles de la que depende la precisión del GPS.
-- Tomar un recuento de satélites sano como prueba de una posición sana. Puede haber error de multitrayectoria mientras el recuento y las barras de señal parecen normales.
-- Culpar al clima espacial sin comprobar si el problema se repite en el mismo sitio. La repetición apunta al lugar.
-- Tratar un mal vuelo en un lugar reflectante como un fallo de hardware y cambiar piezas, cuando mover el punto de despegue lo habría resuelto.
+Navipedia cita dos remedios clásicos: una mejor antena y alejar la antena de los objetos reflectantes. En un dron pequeño no puedes cambiar la antena, pero sí elegir dónde despegar y por dónde volar.
 
-## Cómo reducir la multitrayectoria en la práctica
+- Despega y aterriza desde un espacio abierto, a unos metros de vidrio, agua o grandes superficies metálicas, siempre que el lugar lo permita.
+- Tras encender en una zona reflectante, espera uno o dos minutos y observa si la deriva de la posición se asienta antes de despegar.
+- Si la deriva solo aparece en un punto, trátalo como un fuerte indicio de multitrayectoria; sube o aléjate de la superficie y comprueba si desaparece.
+- En cartografía o inspección cerca de agua, vidrio o estructuras metálicas, revisa a mano algunos solapes de imagen: las posiciones registradas pueden salir algo imprecisas en esas zonas.
 
-- Despega y aterriza desde terreno abierto, a unos metros de vidrio, agua o grandes superficies metálicas, siempre que el lugar lo permita.
-- Navipedia cita la mejor calidad de la antena y el alejamiento de objetos reflectantes como las vías principales para reducir la multitrayectoria. En un dron pequeño no puedes cambiar la antena, así que la segunda opción es tu herramienta: elige el punto de despegue y la línea de vuelo en consecuencia.
-- Espera uno o dos minutos tras encender en una zona reflectante y observa si la deriva en la posición se estabiliza antes de despegar.
-- Si la deriva aparece solo en un punto concreto, tómalo como un fuerte indicio de multitrayectoria; sube o aléjate de la superficie y comprueba si desaparece.
-- En trabajos de cartografía o inspección cerca de agua, vidrio o estructuras revestidas de metal, revisa a mano algunos solapes de imagen en lugar de fiarte ciegamente del resultado, porque las posiciones registradas pueden ser algo imprecisas en esas zonas.
+## Errores que se repiten
 
-## Relación con otros temas de GPS
+- Despegar justo al lado del propio reflector, por ejemplo desde una azotea rodeada de barandillas de vidrio o desde un muelle al borde del agua, porque ahí los ecos pesan más frente a la señal directa.
+- Fiarse del mantenimiento de posición entre dos edificios altos, donde los ecos de ambas fachadas se suman a un cielo medio tapado y se empeora la distribución de satélites de la que depende la precisión.
+- Tomar un recuento de satélites alto como prueba de que la posición es buena.
+- Atribuir la deriva al clima espacial sin comprobar si se repite en el mismo sitio.
+- Cambiar piezas tras un mal vuelo en un lugar reflectante, cuando mover el punto de despegue lo habría resuelto.
 
-La multitrayectoria es una de varias razones por las que un dron puede perder precisión sin ningún clima espacial de por medio. Si el recuento de satélites es bajo o la señal se pierde por completo, lee [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak). Si el problema aparece solo cerca del ecuador geomagnético después de anochecer, consulta la guía aparte sobre el centelleo ionosférico y el GPS del dron. Una revisión previa al vuelo debería incluir siempre una mirada al propio lugar de despegue.
+## Qué leer después
+
+Si el recuento de satélites es bajo o la señal se pierde del todo, pasa a la guía sobre [qué hacer cuando la señal GPS del dron es débil](/es/guides/what-to-do-when-drone-gps-signal-is-weak). Si el problema solo aparece cerca del ecuador geomagnético después de anochecer, es otro asunto: el centelleo ionosférico. Y en cualquier revisión previa al vuelo, mira siempre también el propio lugar de despegue.
 
 ## Preguntas frecuentes
 
-### ¿Puede haber error de multitrayectoria con un índice Kp bajo?
+### ¿Puede haber multitrayectoria con el Kp bajo?
 
-Sí. La multitrayectoria la causan reflexiones cerca de la aeronave, no la ionosfera, así que ocurre igual de fácilmente en días geomagnéticamente tranquilos.
+Sí. La causan reflexiones cerca de la aeronave, no la ionosfera, así que ocurre igual en días tranquilos.
 
-### ¿Me avisará mi dron de la multitrayectoria?
+### ¿Me avisará el dron?
 
-No necesariamente. El recuento de satélites y el indicador de señal pueden parecer normales porque los satélites siguen rastreándose. El comportamiento, como una deriva inesperada en un punto, suele ser mejor pista.
+No necesariamente. El recuento de satélites y el indicador de señal pueden verse normales porque los satélites siguen rastreándose. El comportamiento, como una deriva inesperada en un punto, suele ser mejor pista.
 
-### ¿Más satélites curan la multitrayectoria?
+### ¿Más satélites la curan?
 
-No. Más satélites pueden mejorar la geometría, pero las reflexiones de un muro cercano o de una superficie de agua pueden seguir desplazando la solución hacia el reflector.
+No. Pueden mejorar la geometría, pero el eco de un muro cercano o de una lámina de agua sigue desplazando la solución hacia el reflector.
 
-### ¿Afecta la multitrayectoria solo a drones pequeños?
+### ¿Solo afecta a drones pequeños?
 
-No. Afecta a cualquier receptor GNSS. Navipedia indica que mejores antenas y alejarse de objetos reflectantes son los remedios habituales, y por eso los equipos topográficos también cuidan la ubicación de la antena.
+No, a cualquier receptor GNSS. Navipedia señala como remedios habituales mejores antenas y alejarse de objetos reflectantes, y por eso también los equipos topográficos cuidan dónde colocan la antena.
 
 ## Fuentes y lecturas recomendadas
 
