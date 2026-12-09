@@ -3,6 +3,7 @@ title: "DJI Mini 4 Pro Fehlermeldungen und Warnungen: Bedeutung und Maßnahmen"
 metaTitle: "DJI Mini 4 Pro: Fehlermeldungen und Maßnahmen"
 description: "Was die Statusleuchten des DJI Mini 4 Pro und die Warnungen in DJI Fly laut den offiziellen DJI-Unterlagen bedeuten und was der Hersteller dazu empfiehlt."
 publishedAt: "2026-10-17"
+updatedAt: "2026-12-09"
 tags: ["dji", "mini-4-pro", "warnings", "troubleshooting"]
 category: "gear-flight-tips"
 image: "/guides/images/dji-mini-4-pro-error-messages-and-warnings.webp"
@@ -12,93 +13,68 @@ imageCreditUrl: "https://unsplash.com/@davidhenrichs?utm_source=FlyDroneMap&utm_
 
 Wenn die DJI Mini 4 Pro in einer ungewohnten Farbe blinkt oder die App eine Warnung zeigt, sollten Sie unterscheiden können, ob es sich um einen harmlosen Zustand oder um einen Grund handelt, am Boden zu bleiben. Diese Seite fasst die Warnungen zusammen, die DJI in den eigenen Unterlagen für dieses Fluggerät beschreibt, erklärt sie in einfachen Worten und nennt die Empfehlungen des Herstellers. Sie ist keine vollständige Fehlerliste und ersetzt nicht die Bedienungsanleitung.
 
-## Das Wichtigste in Kürze
+## Woher die Angaben stammen
 
-- Die Statusleuchten des Fluggeräts sind die schnellste Prüfung am Boden. Gelbe und grüne Muster beschreiben meist normale Zustände, während rotes Leuchten oder Blinken, schnelles gelbes Blinken und abwechselnd rotes und gelbes Blinken Handlungsbedarf anzeigen.
-- Blinkt Rot langsam und ist der Start deaktiviert, lesen Sie zuerst die Warnung in DJI Fly, bevor Sie etwas anderes tun.
-- Bei einer Warnung wegen niedrigen Akkustands rät DJI, an einem sicheren Ort zu landen. Wird der Akku kritisch, landet das Fluggerät automatisch, und diese Landung lässt sich nicht abbrechen.
-- Halten Sie DJI Fly und die Firmware des Fluggeräts aktuell und die offizielle Anleitung zu Ihrer Version griffbereit: Der genaue Wortlaut der App-Hinweise hängt von Sprache und Version der App ab.
+Alle Angaben beruhen auf den veröffentlichten DJI-Unterlagen zur Mini 4 Pro: dem Benutzerhandbuch v1.4 (Juni 2024, geprüft in der niederländischen und der portugiesischen Ausgabe von DJI), den Sicherheitshinweisen für die Versionen mit DJI RC 2 und DJI RC-N2, der Kurzanleitung und den Firmware-Versionshinweisen. Das englische Handbuch liegt auf der Download-Seite des Produkts, verlinkt unter den Quellen.
 
-## Woher diese Meldungen stammen
+Zwei Dinge gilt es zu beachten. Die Statusleuchten zeigen den Zustand des Flugsteuerungssystems bei eingeschaltetem Fluggerät und stehenden Motoren, das Handbuch beschreibt sie nach Farbe und Blinkmuster. Und Meldungen der App erscheinen in Ihrer App-Sprache; hier steht deshalb, was jede Meldung bedeutet, nicht jeder Wortlaut. Den genauen Text finden Sie im Handbuch in Ihrer Sprache. Meldungen und Firmware-Verhalten können sich mit Updates ändern, deshalb haben aktuelles Handbuch und DJI Fly stets Vorrang vor dieser Seite.
 
-Alles Folgende stammt aus den von DJI veröffentlichten Unterlagen zur Mini 4 Pro: der Bedienungsanleitung v1.4 (Juni 2024, geprüft in der niederländischen und der portugiesischen Ausgabe von DJI), den Sicherheitshinweisen für die Varianten mit DJI RC 2 und DJI RC-N2, der Kurzanleitung und den Release Notes zur Firmware. Die englische Anleitung finden Sie auf der Download-Seite des Produkts bei DJI, die in den Quellen verlinkt ist.
+## Alle Meldungen auf einen Blick
 
-Zwei Dinge sollten Sie beachten. Erstens zeigen die Statusleuchten den Zustand des Flugsteuerungssystems bei eingeschaltetem Fluggerät und gestoppten Motoren; die Anleitung beschreibt sie nach Farbe und Blinkmuster. Zweitens erscheinen die Hinweise der App in der Sprache Ihrer App, weshalb diese Seite erklärt, was jeder Hinweis bedeutet, statt jeden Wortlaut zu zitieren. Den genauen Text finden Sie in der Anleitung in Ihrer Sprache. Meldungen und Firmware-Verhalten können sich durch Updates ändern, daher haben die aktuelle Anleitung und DJI Fly immer Vorrang vor dieser Seite.
+| Bereich | Meldung oder Symptom | Bedeutung laut Hersteller | Maßnahme |
+|---|---|---|---|
+| Statusleuchte | Rot blinkt langsam | Start gesperrt, z. B. weil der Akkustand zu niedrig ist | Laut Handbuch die Warnung in DJI Fly prüfen, dort steht der Grund |
+| Statusleuchte | Rot blinkt schnell | Akku kritisch niedrig | Landen, sobald es sicher möglich ist (siehe Abschnitt Akku) |
+| Statusleuchte | Dauerrot | Kritischer Fehler | Die Statustabelle des Handbuchs nennt keine Abhilfe. Nicht fliegen, DJI Fly und Handbuch prüfen, bei Fortbestehen den DJI-Support kontaktieren |
+| Statusleuchte | Rot und Gelb im Wechsel | Kompasskalibrierung erforderlich | Kompass laut DJI Fly kalibrieren, fern von Metallkonstruktionen und Störquellen; siehe [Kompass kalibrieren](/de/guides/compass-calibration-and-magnetic-interference) |
+| Statusleuchte | Gelb blinkt schnell | Signal der Fernsteuerung verloren | Verbindung wiederherstellen, wenn möglich; das Fluggerät kann den Failsafe-Rückflug starten |
+| Akku | Warnung „Akku niedrig“ in DJI Fly | Ladung reicht nur noch für einen Rückflug | Rückflug laufen lassen oder selbst sicher landen |
+| Akku | Rückflug nach Warnung abgebrochen | Der Akku reicht vielleicht nicht mehr für eine sichere Landung | Nur abbrechen, wenn Sie sicher schnell landen können |
+| Akku | Akku kritisch, automatische Landung | Restladung reicht nur für den Sinkflug | Landung lässt sich nicht abbrechen; horizontal lenken geht weiter |
+| Akku | Akku im Tiefschlaf | Lange bei niedriger Ladung gelagert | Laden, um ihn zu wecken |
+| Positionierung | Gelb blinkt langsam (ATTI) | GNSS und Sichtsysteme aus | So bald wie möglich landen |
+| Positionierung | Schwaches GNSS-Signal | Positionierung verschlechtert, Flughöhe begrenzt | Bei guter Sicht und Beleuchtung im Freien fliegen |
+| Positionierung | Höhen- oder Entfernungslimit erreicht | Das geltende Fluglimit ist erreicht | Zurück in das Limit fliegen |
+| Sichtsystem | Sichtsystem eingeschränkt | Wenig Licht oder spiegelnde Flächen wie Wasser und Schnee stören es | Nur bei gutem Licht fliegen, spiegelnde Flächen meiden |
+| Firmware | Hinweis auf neue Firmware | Update verfügbar | DJI Fly und Firmware auf dem neuesten Stand halten |
+| Firmware | Update fehlgeschlagen | Update nicht abgeschlossen | Fluggerät, Fernsteuerung und DJI Fly bzw. DJI Assistant 2 (Consumer Drones Series) neu starten, erneut versuchen |
+| Aktivierung | Fluggerät nicht aktiviert | Vor dem ersten Einsatz zu aktivieren, Internet nötig | In der App aktivieren |
 
-## Statusleuchten des Fluggeräts
+Zum Vergleich führt das Handbuch diese Zustände als normal auf: Rot, Gelb und Grün im Wechsel beim Einschalten und Selbsttest; viermal Gelb blinken beim Aufwärmen; langsames Grünblinken bei aktivem GNSS; zweimal Grün blinken im Wechsel bei aktiven Sichtsystemen; langsames Gelbblinken, wenn GNSS und Sichtsysteme aus sind und sich das Fluggerät im ATTI-Modus befindet.
 
-Die folgende Tabelle enthält die Warnmuster aus der Liste der Statusanzeigen in der Anleitung.
+## Akku und Rückflug: Hier wird es ernst
 
-| Meldung oder Symptom | Bedeutung (laut Hersteller) | Was zu tun ist |
-|---|---|---|
-| Rot blinkt langsam | Der Start ist deaktiviert, zum Beispiel weil der Akkustand zu niedrig ist | Die Anleitung sagt, Sie sollen die Warnung in DJI Fly prüfen, um den Grund zu erfahren |
-| Rot blinkt schnell | Der Akkustand ist kritisch niedrig | Landen Sie so bald wie möglich, sobald es sicher ist; siehe den Abschnitt zum Akku weiter unten |
-| Rot leuchtet dauerhaft | Kritischer Fehler | Die Statustabelle der Anleitung nennt keine Abhilfe. Betrachten Sie es als Grund, nicht zu fliegen, prüfen Sie DJI Fly und die Anleitung und wenden Sie sich bei anhaltendem Problem an den DJI-Support |
-| Rot und Gelb wechseln sich ab | Der Kompass muss kalibriert werden | Kalibrieren Sie den Kompass, wie DJI Fly es vorgibt. Mehr dazu in unserem Leitfaden zu [Kompasskalibrierung und magnetischen Störungen](/de/guides/compass-calibration-and-magnetic-interference) |
-| Gelb blinkt schnell | Das Signal der Fernsteuerung ist verloren | Stellen Sie die Verbindung wenn möglich wieder her. Das Fluggerät kann die unten beschriebene Failsafe-Rückkehr starten |
+Bei der Warnung „Akku niedrig“ reicht die Ladung nur noch für einen Rückflug. Die App zählt herunter, und wenn Sie nichts tun, fliegt das Fluggerät zum Startpunkt zurück. Lassen Sie es zurückkehren oder landen Sie selbst an einem sicheren Ort; die DJI-Sicherheitshinweise sagen bei einer Warnung vor niedrigem Akku oder starkem Wind genau das. Brechen Sie den Rückflug nach der Warnung nur ab, wenn Sie sicher schnell landen können, denn der Akku hält womöglich nicht mehr genug Ladung für eine sichere Landung, und die Drohne könnte abstürzen oder verloren gehen.
 
-Zum Vergleich nennt die Anleitung diese Muster als normale Zustände: abwechselnd Rot, Gelb und Grün beim Einschalten und Selbsttest, viermal Gelb blinkend beim Aufwärmen, langsam grün blinkend bei aktivem GNSS, zweimal grün blinkend und wiederholend bei aktiven Sichtsystemen und langsam gelb blinkend, wenn GNSS und Sichtsysteme ausgeschaltet sind und das Fluggerät im ATTI-Modus fliegt.
+Ist der Akku kritisch leer, reicht die Restladung nur noch für den Sinkflug aus der aktuellen Höhe. Die automatische Landung kann nicht abgebrochen werden; mit den Sticks können Sie weiter horizontal lenken und den Sinkflug steuern. Bleibt während der automatischen Landung noch Energie, steigt das Fluggerät laut Handbuch langsam mit 1 m/s, wenn Sie den Gashebel nach oben drücken; halten Sie ihn aber bis zur leeren Batterie oben, stürzt es ab. Einen Akku, der lange mit niedriger Ladung liegt, schickt das System in den Tiefschlaf, geweckt wird er durch Laden. Wie der automatische Rückflug konfiguriert wird, steht in [Rückkehrfunktion: Einstellungen erklärt](/de/guides/return-to-home-settings-explained).
 
-## Akku- und Rückkehrwarnungen
+Der Failsafe-Rückflug funktioniert laut Handbuch so: Ist die Failsafe-Aktion auf Rückkehr zum Startpunkt gestellt, wurde ein Startpunkt gespeichert und arbeitet der Kompass normal, beginnt das Fluggerät automatisch zurückzufliegen, wenn das Fernsteuersignal länger als sechs Sekunden verloren ist. In den erweiterten Sicherheitseinstellungen von DJI Fly kann die Failsafe-Aktion auch auf Landen oder Schweben gestellt werden.
 
-| Meldung oder Symptom | Bedeutung (laut Hersteller) | Was zu tun ist |
-|---|---|---|
-| Warnung wegen niedrigen Akkustands in DJI Fly | Der Akku reicht gerade noch für den Rückflug. Die App zählt herunter, und wenn Sie nichts tun, fliegt das Fluggerät zum Startpunkt zurück | Lassen Sie es zurückfliegen oder landen Sie selbst an einem sicheren Ort. Die Sicherheitshinweise von DJI raten, bei einer Warnung vor niedrigem Akkustand oder starkem Wind an einem sicheren Ort zu landen |
-| Rückkehr nach der Warnung abgebrochen | Der Akku reicht möglicherweise nicht mehr für eine sichere Landung | Brechen Sie nur ab, wenn Sie sicher sind, schnell landen zu können, da das Fluggerät abstürzen oder verloren gehen kann |
-| Akku kritisch, automatische Landung | Die verbleibende Energie reicht nur noch für den Sinkflug aus der aktuellen Höhe | Die Landung lässt sich nicht abbrechen. Mit den Steuerknüppeln können Sie weiterhin horizontal steuern und den Sinkflug beeinflussen |
-| Akku im Tiefschlafmodus | Ein lange mit geringer Ladung gelagerter Akku geht in den Tiefschlafmodus | Laden Sie ihn auf, um ihn zu aktivieren |
+## Positionierung und Sichtsysteme im Detail
 
-Bleibt während einer automatischen Landung noch Energie, steigt das Fluggerät laut Anleitung bei hochgezogenem Gashebel langsam mit 1 m/s. Hält man den Hebel jedoch oben, bis der Akku leer ist, stürzt das Fluggerät ab. Wie die automatische Rückkehr eingestellt wird, lesen Sie unter [Return-to-Home-Einstellungen erklärt](/de/guides/return-to-home-settings-explained).
+Im ATTI-Modus sind GNSS und Sichtsysteme aus, das Fluggerät hält die Position schlechter und Wind versetzt es leichter. Das Handbuch rät zur baldigen Landung, wenn ohne automatisches Schweben und Bremsen geflogen wird. Bei schwachem GNSS-Signal ist die Positionierung verschlechtert und die Flughöhe begrenzt, etwa auf 2 m über Grund, wenn das Licht nicht ausreicht und die 3D-Infraroterfassung arbeitet. Fliegen Sie dann bei guter Beleuchtung und Sicht im Freien; mehr dazu in [Was tun bei schwachem GPS-Signal](/de/guides/what-to-do-when-drone-gps-signal-is-weak).
 
-Die Failsafe-Rückkehr funktioniert laut Anleitung so: Ist die Failsafe-Aktion auf Rückkehr gestellt, ein Startpunkt aufgezeichnet und der Kompass normal, startet das Fluggerät die Rückkehr automatisch, wenn das Signal der Fernsteuerung länger als sechs Sekunden verloren geht. Die Aktion lässt sich in den erweiterten Sicherheitseinstellungen von DJI Fly auch auf Landen oder Schweben ändern.
+Gebäude, Berge und Bäume können das GNSS blockieren und den Kompass beeinflussen, außerdem sind magnetische und Funkstörungen zu vermeiden. Weichen Sie auf offenes Gelände fern von Störquellen wie WLAN-Hotspots, Routern, Bluetooth-Geräten, Hochspannungsleitungen und Radaranlagen aus. Das Handbuch ergänzt: Im Sport-Modus und bei ausgeschalteter Hinderniserkennung ist die Hinderniserkennung aus, das Fluggerät erkennt Hindernisse dann nicht automatisch.
 
-## Warnungen zu Positionierung und Sichtsystem
+## Firmware, Aktivierung und Vorbereitung
 
-| Meldung oder Symptom | Bedeutung (laut Hersteller) | Was zu tun ist |
-|---|---|---|
-| Gelb blinkt langsam (ATTI-Modus) | GNSS und Sichtsysteme sind ausgeschaltet, das Fluggerät hält die Position schlechter und wird leichter vom Wind versetzt | Die Anleitung rät, so bald wie möglich zu landen, da kein automatisches Schweben und Bremsen vorhanden ist |
-| Schwaches GNSS-Signal | Die Positionierung ist beeinträchtigt und die Flughöhe begrenzt, zum Beispiel auf 2 m über Grund bei unzureichendem Licht und arbeitender 3D-Infrarotsensorik | Fliegen Sie bei guter Beleuchtung und Sicht in offenem Gelände. Siehe [was Sie bei schwachem GPS-Signal tun können](/de/guides/what-to-do-when-drone-gps-signal-is-weak) |
-| Hinweis in DJI Fly, dass die maximale Höhe oder Entfernung erreicht ist | Sie haben die aktuell geltende Flugbegrenzung erreicht | Fliegen Sie zurück in den erlaubten Bereich; die Anleitung führt diese als in DJI Fly angezeigte Hinweise auf |
-| Sichtsystem eingeschränkt | Bei wenig Licht oder über reflektierenden Flächen wie Wasser und Schnee kann das Sichtsystem fehlerhaft arbeiten | Fliegen Sie nur bei ausreichender Beleuchtung und meiden Sie reflektierende Flächen |
-| Störung von Kompass oder GNSS | Gebäude, Berge und Bäume können das GNSS abschatten und den Kompass beeinflussen; Bereiche mit magnetischen oder Funkstörungen sind zu meiden | Wechseln Sie in offenes Gelände, fern von Störquellen wie WLAN-Hotspots, Routern, Bluetooth-Geräten, Hochspannungsleitungen und Radaranlagen |
+Die Sicherheitshinweise von DJI verlangen, vor dem Flug DJI Fly und die Fluggerät-Firmware auf dem neuesten Stand zu halten. Aktualisieren Sie also, wenn DJI Fly ein Update anbietet und Sie genug Zeit haben, es am Boden sicher abzuschließen; Hinweise dazu in den [Best Practices für Firmware-Updates](/de/guides/best-practices-for-drone-firmware-updates). Die Kurzanleitung ergänzt, dass der Akku vor dem ersten Einsatz zu laden ist, damit sich das Fluggerät aktivieren lässt.
 
-Die Anleitung weist außerdem darauf hin, dass die Hinderniserkennung im Sport-Modus und bei ausgeschalteter Einstellung zur Hindernisvermeidung nicht arbeitet und das Fluggerät Hindernisse dann nicht automatisch erkennt.
+Prüfen Sie nach dem Einschalten die Statusleuchten, bestätigen Sie in DJI Fly, dass keine Warnungen anstehen und Gimbal und Kamera normal arbeiten, und sehen Sie sich die aktuellen Bedingungen im [FlyDroneMap-Dashboard](/de) an. Kälte wie Hitze belasten Akkus, siehe [Temperatur und Akkuleistung bei Drohnen](/de/guides/temperature-and-drone-battery-performance). DJI nennt für das Produkt einen Betriebsbereich von minus 10 bis 40 Grad Celsius.
 
-## Firmware und Aktivierung
+## Fragen und Antworten
 
-| Meldung oder Symptom | Bedeutung (laut Hersteller) | Was zu tun ist |
-|---|---|---|
-| Hinweis auf neue Firmware in DJI Fly | Ein Firmware-Update ist verfügbar | Die Sicherheitshinweise von DJI verlangen, vor dem Flug DJI Fly und die Firmware des Fluggeräts auf den neuesten Stand zu bringen. Siehe [bewährte Vorgehensweisen für Firmware-Updates](/de/guides/best-practices-for-drone-firmware-updates) |
-| Update schlägt fehl | Das Firmware-Update wurde nicht abgeschlossen | Laut den Release Notes von DJI starten Sie Fluggerät, Fernsteuerung und DJI Fly oder DJI Assistant 2 (Consumer Drones Series) neu und versuchen es erneut |
-| Fluggerät nicht aktiviert | Das Fluggerät muss vor dem ersten Einsatz aktiviert werden, und die Aktivierung benötigt eine Internetverbindung | Aktivieren Sie es in der App. Die Kurzanleitung nennt außerdem, den Akku vor dem ersten Einsatz zu laden, um ihn zu aktivieren |
+**Darf ich nach einer Kompasswarnung weiterfliegen?** Laut Handbuch ist bei Rot-Gelb im Wechsel eine Kalibrierung nötig, kalibrieren Sie also wie von der App gefordert vor dem Flug. Bleibt die Warnung, folgen Sie den Anweisungen auf dem Bildschirm und dem Handbuch.
 
-## Vor dem Flug
+**Wo steht die vollständige Warnliste?** Im Benutzerhandbuch der DJI Mini 4 Pro und in DJI Fly. Diese Seite deckt nur die Meldungen ab, die DJI in den unten genannten Unterlagen beschreibt.
 
-Prüfen Sie nach dem Einschalten die Statusleuchten, vergewissern Sie sich in DJI Fly, dass keine Warnungen vorliegen und Gimbal und Kamera normal funktionieren, und sehen Sie sich die aktuellen Bedingungen im [FlyDroneMap-Dashboard](/de) an. Kälte und Hitze beeinflussen beide den Akku, lesen Sie dazu auch [Temperatur und Akkuleistung von Drohnen](/de/guides/temperature-and-drone-battery-performance). DJI gibt für das Produkt einen Betriebstemperaturbereich von minus 10 bis 40 Grad Celsius an.
-
-## Häufige Fragen
-
-### Ist es sicher, nach einer Kompasswarnung weiterzufliegen?
-
-Die Anleitung sagt, dass eine Kompasskalibrierung nötig ist, wenn die Leuchten abwechselnd Rot und Gelb zeigen. Kalibrieren Sie daher vor dem Flug nach den Anweisungen der App. Bleibt die Warnung bestehen, folgen Sie den Hinweisen auf dem Bildschirm und der Anleitung.
-
-### Wo finde ich die vollständige Liste der Warnungen?
-
-In der Bedienungsanleitung der DJI Mini 4 Pro und in DJI Fly. Diese Seite behandelt nur die Meldungen, die DJI in den unten genannten Unterlagen beschreibt.
-
-### Sollte ich zuerst die Firmware aktualisieren?
-
-Die Sicherheitshinweise von DJI verlangen, vor dem Flug DJI Fly und die Firmware des Fluggeräts auf dem neuesten Stand zu haben. Wenn DJI Fly ein Update anbietet, führen Sie es durch, sobald Sie Zeit haben, es in Ruhe am Boden abzuschließen.
-
-### Was bedeutet eine Warnung vor niedrigem Akkustand für meine Flugplanung?
-
-Sie bedeutet, dass die verbleibende Energie nur noch für den Rückflug reicht. Setzen Sie den Flug nicht fort, sondern leiten Sie die Rückkehr ein oder landen Sie an einem sicheren Ort.
+**Was bedeutet „Akku niedrig“ für meine Flugplanung?** Die Restladung reicht nur noch für den Heimflug. Leiten Sie den Rückflug ein oder landen Sie sicher, statt weiterzufliegen.
 
 ## Quellen und weiterführende Links
 
-- [DJI — DJI Mini 4 Pro downloads (user manual, quick start guides, safety guidelines, release notes)](https://www.dji.com/downloads/products/mini-4-pro)
-- [DJI — DJI Mini 4 Pro User Manual v1.4 (Portuguese edition)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_PT.pdf)
-- [DJI — DJI Mini 4 Pro Safety Guidelines (DJI RC 2)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/DJI_Mini_4_Pro_DJI_RC_2_Safety_Guidelines-5.pdf)
-- [DJI — DJI Mini 4 Pro Safety Guidelines (DJI RC-N2)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/DJI_Mini_4_Pro_DJI_RC_N2_Safety_Guidelines-5.pdf)
-- [DJI — DJI Mini 4 Pro Quick Start Guide (DJI RC 2)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/DJI_Mini_4_Pro_DJI_RC_2_Quick_Start_Guide.pdf)
-- [DJI — DJI Mini 4 Pro Release Notes](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20251105/DJI_Mini_4_Pro_Release_Notes_EN.pdf)
+- [DJI — Downloads zur DJI Mini 4 Pro (Handbuch, Kurzanleitungen, Sicherheitshinweise, Versionshinweise)](https://www.dji.com/downloads/products/mini-4-pro)
+- [DJI — DJI Mini 4 Pro Benutzerhandbuch v1.4 (portugiesische Ausgabe)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20240627/DJI_Mini_4_Pro_User_Manual_PT.pdf)
+- [DJI — DJI Mini 4 Pro Sicherheitshinweise (DJI RC 2)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/DJI_Mini_4_Pro_DJI_RC_2_Safety_Guidelines-5.pdf)
+- [DJI — DJI Mini 4 Pro Sicherheitshinweise (DJI RC-N2)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/DJI_Mini_4_Pro_DJI_RC_N2_Safety_Guidelines-5.pdf)
+- [DJI — DJI Mini 4 Pro Kurzanleitung (DJI RC 2)](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/DJI_Mini_4_Pro_DJI_RC_2_Quick_Start_Guide.pdf)
+- [DJI — DJI Mini 4 Pro Versionshinweise](https://dl.djicdn.com/downloads/DJI_Mini_4_Pro/20251105/DJI_Mini_4_Pro_Release_Notes_EN.pdf)
