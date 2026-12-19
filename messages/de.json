@@ -912,7 +912,7 @@
         "authority": "Ministerium für Land, Infrastruktur und Verkehr (MOLIT) · Drone OneStop",
         "summary": [
           "Je nach Gewicht und Zweck musst du deine Drohne anmelden und über das Portal Drone OneStop vorab eine Flugfreigabe einholen. Bei Foto- und Videoaufnahmen nutzt du den Antrag auf Luftaufnahmen bei Drone OneStop (er ersetzte im Dezember 2022 das frühere Genehmigungssystem), um zu prüfen, ob im Aufnahmegebiet Militär- oder Sicherheitsanlagen mit Aufnahmeverbot liegen.",
-          "Wer ohne die erforderliche Erlaubnis an einem genehmigungspflichtigen Ort fliegt, muss laut Drone OneStop mit Bußgeldern oder Strafen nach dem Flugsicherheitsgesetz rechnen; Verstöße gegen die Verhaltensregeln für Piloten können mit bis zu 2 Millionen Won Bußgeld geahndet werden. Teile der Seouler Innenstadt und Gebiete nahe der Waffenstillstandslinie sind Flugverbotszonen, und im Umkreis von 9,3 km um Flugplätze liegen Kontrollzonen – prüfe vor jedem Flug die Karte von Drone OneStop.",
+          "Wer ohne die erforderliche Erlaubnis an einem genehmigungspflichtigen Ort fliegt, muss laut Drone OneStop mit Maßnahmen nach dem Flugsicherheitsgesetz rechnen. Wer seit dem 17. September 2026 in einer Flugverbotszone ohne Freigabe fliegt, riskiert bis zu ein Jahr Freiheitsstrafe oder eine Geldstrafe von bis zu 10 Millionen Won; zuvor war es ein Bußgeld von bis zu 3 Millionen Won. Verstöße gegen die Verhaltensregeln für Piloten können mit bis zu 2 Millionen Won Bußgeld geahndet werden. Teile der Seouler Innenstadt und Gebiete nahe der Waffenstillstandslinie sind Flugverbotszonen, und im Umkreis von 9,3 km um Flugplätze liegen Kontrollzonen – prüfe vor jedem Flug die Karte von Drone OneStop.",
           "Auf dieser Website werden bei der Auswahl eines Standorts in Südkorea auch Flugverbotszonen, Kontrollzonen und weitere Luftraum-Ebenen farbig auf der Karte angezeigt."
         ],
         "highlights": [
@@ -920,7 +920,8 @@
           "Ob ein Pilotenzeugnis nötig ist und welche Klasse, kann unter anderem von Art und Gewicht der Drohne abhängen. Die Einzelheiten prüfst du direkt auf der Seite der Korea Transportation Safety Authority (KOTSA) zum Pilotenzeugnis.",
           "Flüge an folgenden Orten sind eingeschränkt und brauchen die Erlaubnis der regionalen Luftfahrtbehörde oder des Verteidigungsministeriums: im Umkreis von 9,3 km um einen Flugplatz (Kontrollzone), in Flugverbotszonen (nahe der Waffenstillstandslinie und in Teilen der Seouler Innenstadt) und ab 150 m Höhe. Auch Drohnen über 25 kg brauchen eine Flugfreigabe. Laut Drone OneStop braucht eine Drohne bis 25 kg bei Tageslicht unter 150 m außerhalb von Kontroll- und Flugverbotszonen keine Flugfreigabe.",
           "Flüge bei Nacht (Sonnenuntergang bis Sonnenaufgang) oder in einer Entfernung, in der du die Drohne mit bloßem Auge nicht mehr erkennen kannst, brauchen eine Sonderfreigabe der regionalen Luftfahrtbehörde. Die Sonderfreigabe ist von der normalen Flugfreigabe getrennt.",
-          "Die Verhaltensregeln für Piloten gelten für alle, unabhängig von Gewicht und Zweck (Artikel 129 des Flugsicherheitsgesetzes): keine Gegenstände abwerfen, nicht gefährlich über Menschenmengen oder dicht besiedelten Gebieten fliegen, nicht so nah an Gebäuden fliegen, dass eine Kollision droht, nicht unter Alkoholeinfluss fliegen und nicht fliegen, wenn du die Drohne nicht sehen kannst. Verstöße können mit einem Bußgeld von bis zu 2 Millionen Won geahndet werden."
+          "Die Verhaltensregeln für Piloten gelten für alle, unabhängig von Gewicht und Zweck (Artikel 129 des Flugsicherheitsgesetzes): keine Gegenstände abwerfen, nicht gefährlich über Menschenmengen oder dicht besiedelten Gebieten fliegen, nicht so nah an Gebäuden fliegen, dass eine Kollision droht, nicht unter Alkoholeinfluss fliegen und nicht fliegen, wenn du die Drohne nicht sehen kannst. Verstöße können mit einem Bußgeld von bis zu 2 Millionen Won geahndet werden.",
+          "Seit der Änderung des Flugsicherheitsgesetzes am 17. September 2026 kann ein Flug ohne Freigabe in einer Flugverbotszone mit bis zu einem Jahr Freiheitsstrafe oder einer Geldstrafe von bis zu 10 Millionen Won geahndet werden. Vorher war es ein Bußgeld von bis zu 3 Millionen Won – aus der Verwaltungsmaßnahme ist damit ein Strafverfahren geworden. Das ist unabhängig vom Bußgeld für Verstöße gegen die Verhaltensregeln für Piloten; wer in der Nähe einer Flugverbotszone fliegt, klärt deshalb zuerst, ob eine Freigabe nötig ist."
         ],
         "checklist": [
           "Gleiche die maximale Startmasse deiner Drohne und ihren Verwendungszweck (gewerblich oder nicht) mit der Registrierungs-FAQ von Drone OneStop ab.",
@@ -955,18 +956,20 @@
           "Drohnen ab 100 g, die im Freien fliegen, müssen registriert werden. Die Registrierung gilt 3 Jahre.",
           "Du musst die Registrierungskennung am Fluggerät anzeigen und es mit Remote ID ausstatten.",
           "Flüge in der Nähe von Flughäfen und ab 150 m über Boden oder Wasser sind grundsätzlich verboten, es sei denn, du stimmst dich mit der Behörde ab und erhältst eine Genehmigung. Um acht große Flughäfen sind auch Flüge unter den Anflug- und Übergangsflächen sowie über dem Flughafengelände grundsätzlich verboten.",
-          "Eine Erlaubnis oder Genehmigung brauchst du außerdem für Flüge über dicht besiedelten Gebieten (DID), bei Nacht, außerhalb der Sichtweite, näher als 30 m an Personen oder Objekten, über Veranstaltungsorten, beim Transport gefährlicher Güter oder beim Abwerfen von Gegenständen. Wer ohne die erforderliche Erlaubnis oder Genehmigung fliegt, riskiert Freiheitsstrafe (拘禁刑) oder Geldstrafe.",
+          "Eine Erlaubnis oder Genehmigung brauchst du außerdem für Flüge über dicht besiedelten Gebieten (DID), bei Nacht, außerhalb der Sichtweite, näher als 30 m an Personen oder Objekten, über Veranstaltungsorten, beim Transport gefährlicher Güter oder beim Abwerfen von Gegenständen. Für die DID gibt es eine Ausnahme: Seit dem 1. Juli 2026 sind reine Industriegebiete innerhalb einer DID nicht mehr genehmigungspflichtig – allerdings nur in Bezug auf die DID; die übrigen Bedingungen gelten weiter. Wer ohne die erforderliche Erlaubnis oder Genehmigung fliegt, riskiert Freiheitsstrafe (拘禁刑) oder Geldstrafe.",
           "Fluggeräte mit einem Gesamtgewicht ab 25 kg brauchen bei einem neuen Antrag auf Erlaubnis oder Genehmigung ab dem 1. Oktober 2025 eine Haftpflichtversicherung für Dritte.",
           "Über DIPS 2.0 laufen die Registrierung des Luftfahrzeugs, Anträge auf Fluggenehmigung und -zustimmung, die Flugplanmeldung und Unfallmeldungen. Das Konto wird mit Name, E-Mail und Telefonnummer angelegt, die Identität bestätigt man mit der My-Number-Karte (über Mynaportal) oder gBizID oder, laut englischer Anleitung des Registrierungsportals, mit dem Reisepass. Die Registrierungsgebühr lässt sich per Kreditkarte, Internetbanking, Geldautomat oder Pay-easy zahlen; die Höhe steht auf den offiziellen Seiten.",
           "Bei Flügen mit Genehmigung oder Zustimmung muss in DIPS 2.0 ein Flugplan gemeldet und ein Flugtagebuch geführt werden. Nach jedem Unfall, auch bei nicht spezifizierten Flügen, ist Hilfe zu leisten und das regionale Luftfahrtamt zu informieren.",
-          "Die FAQ des Registrierungsportals nennt für den Flug mit einem nicht registrierten Gerät eine Geldstrafe von bis zu 500.000 Yen oder eine Freiheitsstrafe von bis zu einem Jahr."
+          "Die FAQ des Registrierungsportals nennt für den Flug mit einem nicht registrierten Gerät eine Geldstrafe von bis zu 500.000 Yen oder eine Freiheitsstrafe von bis zu einem Jahr.",
+          "Das Gesetz zum Flugverbot für Kleindrohnen über wichtigen Anlagen ist vom Luftfahrtgesetz getrennt. Eine Änderung, die seit dem 14. Juli 2026 gilt, hat das Flugverbotsgebiet um die Zielanlagen (wichtige staatliche Einrichtungen, Verteidigungsanlagen und die bestimmten Flughäfen) auf das Gelände plus etwa 1.000 m ringsum ausgeweitet; bei Verteidigungsanlagen waren es zuvor rund 300 m. Mit Zustimmung des Anlagenbetreibers und vorheriger Meldung bei der Präfektur-Sicherheitskommission darfst du trotzdem fliegen."
         ],
         "checklist": [
           "Registriere die Drohne, bringe die Registrierungskennung an und richte Remote ID vor dem ersten Flug ein.",
           "Prüfe vor der Wahl des Flugorts auf einer Karte die Umgebung von Flughäfen und dicht besiedelte Gebiete (DID).",
           "Handelt es sich um einen besonderen Flug, beantrage ihn über DIPS 2.0 mindestens 10 Werktage vorher und plane insgesamt 3 bis 4 Wochen ein.",
           "Halte 30 m Abstand zu Personen und Objekten, sofern du keine Genehmigung hast.",
-          "Legen Sie das DIPS-2.0-Konto vor der Flugplanung an, mit Name, E-Mail, Telefonnummer und einem Identitätsnachweis (My-Number-Karte, gBizID oder Reisepass) zur Hand."
+          "Legen Sie das DIPS-2.0-Konto vor der Flugplanung an, mit Name, E-Mail, Telefonnummer und einem Identitätsnachweis (My-Number-Karte, gBizID oder Reisepass) zur Hand.",
+          "Prüfe, ob dein Flugort innerhalb von etwa 1.000 m um eine Verteidigungsanlage, eine wichtige staatliche Einrichtung oder einen bestimmten Flughafen liegt; falls ja, hole die Zustimmung des Betreibers ein und melde den Flug vorher bei der Sicherheitskommission (Polizei)."
         ],
         "summaryTitle": "Japans Drohnenregeln im Überblick",
         "topics": [
@@ -981,7 +984,8 @@
           {
             "title": "Flugverbotszonen und Flughäfen",
             "from": [
-              2
+              2,
+              8
             ]
           },
           {
@@ -1071,13 +1075,15 @@
           "Ab 250 g brauchst du einen EU-Kompetenznachweis. Das A1/A3-Zertifikat erhältst du mit einer Online-Schulung und einer Online-Prüfung (40 Fragen, mindestens 75 % richtig). Für die Unterkategorie A2 sind das A1/A3-Zertifikat, eine zusätzliche Theorieprüfung bei einer vom LBA anerkannten Prüfstelle und eine Drohne der Klasse C2 nötig.",
           "Eine Haftpflichtversicherung ist nach § 43 des Luftverkehrsgesetzes (LuftVG) Pflicht. Wer ohne sie fliegt, begeht eine Ordnungswidrigkeit, und die Versicherungsbestätigung muss mitgeführt werden.",
           "In der Kategorie Open beträgt die maximale Flughöhe 120 m über Grund.",
-          "Drohnen unter 250 g erfordern keine Prüfung, doch die Betreiber müssen die Regeln kennen und befolgen."
+          "Drohnen unter 250 g erfordern keine Prüfung, doch die Betreiber müssen die Regeln kennen und befolgen.",
+          "Seit dem 6. August 2026 gelten neue DFS-Regeln in den Kontrollzonen (CTR) der 15 Flughäfen, an denen die DFS die Flugplatzkontrolle erbringt, darunter Frankfurt, München, Berlin Brandenburg und Hamburg. Jede CTR ist in vier Zonen gegliedert. In Zone 1, rund um den Flugplatz und die Anfluglinien seiner Bahnen, braucht jeder Flug eine individuelle Flugverkehrskontrollfreigabe (FVK); sie wird über ais.dfs.de beantragt, plane etwa 14 Tage ein. In den Zonen 2 bis 4 gilt eine allgemeine Freigabe, wenn alle Bedingungen erfüllt sind: höchstens 25 m in Zone 2 (innerhalb von 4 km um den Flugplatzbezugspunkt) und 45 m in Zone 3 (innerhalb von 6 km), jeweils über Grund oder Flugplatzhöhe, was niedriger ist; in Zone 4 der höhere Wert aus 100 m über Flugplatzhöhe und 50 m über Grund; Bodensicht von mindestens 800 m; kein autonomer Flug; und höchstens 25 kg bei einer Drohne oder 5 kg bei einem Flugmodell. Vom Tower bekommst du keine Verkehrsinformationen und musst bemannten Luftfahrzeugen ausweichen. Weitere Flughäfen deckt eine eigene Mitteilung der DFS Aviation Services ab (NfL 2026-1-3981); prüfe vor Flügen in Flughafennähe DIPUL und die NfL."
         ],
         "checklist": [
           "Prüfe, ob deine LBA-Registrierung aktuell ist und die e-ID an der Drohne angebracht ist.",
           "Stelle sicher, dass deine Haftpflichtversicherung Drohnenflüge abdeckt, und führe die Versicherungsbestätigung mit.",
           "Stelle sicher, dass du den Kompetenznachweis (A1/A3 oder A2) besitzt, den deine Drohne verlangt. Drohnen unter 250 g erfordern keine Prüfung.",
-          "Prüfe vor jedem Flug die geografischen Zonen auf der DIPUL-Karte, auch in anderen EU-Ländern, wo die Regeln abweichen können."
+          "Prüfe vor jedem Flug die geografischen Zonen auf der DIPUL-Karte, auch in anderen EU-Ländern, wo die Regeln abweichen können.",
+          "Findest du dich in der Nähe eines DFS-kontrollierten Flughafens, klärst du vor der Planung, in welcher Zone der Kontrollzone du fliegst und ob eine allgemeine oder eine individuelle Freigabe gilt."
         ],
         "links": {
           "official": "LBA-Drohnenleitfaden",
@@ -1213,13 +1219,14 @@
         "highlights": [
           "Unter 250 g (Mikrodrohnen): Es sind weder Registrierung noch Pilotenzeugnis nötig, aber die übrigen Regeln gelten weiter, zum Beispiel Abstand zu Einsatzstellen und zu gesperrtem Luftraum. Das Gewicht von allem, was angebracht ist, etwa einer Kamera oder eines Schutzkäfigs, zählt mit; die Fernsteuerung nicht.",
           "Von 250 g bis 25 kg: Die Drohne muss bei Transport Canada registriert und mit ihrer Registrierungsnummer gekennzeichnet sein. Für das Fliegen einer nicht registrierten oder nicht gekennzeichneten Drohne drohen Strafen.",
-          "Basic-Operationen erfordern das Pilotenzeugnis – Basic Operations (Online-Prüfung Small Basic, Mindestalter 14 Jahre, das Zeugnis läuft nicht ab). Führe das Zeugnis und den Registrierungsnachweis mit. Das Advanced-Zeugnis (Mindestalter 16 Jahre) braucht man für Operationen wie Flüge in kontrolliertem Luftraum oder näher an Personen.",
+          "Basic-Operationen erfordern das Pilotenzeugnis – Basic Operations (Online-Prüfung Small Basic, Mindestalter 14 Jahre). Das Zeugnis bleibt nur gültig, wenn du innerhalb von 24 Monaten nach der Ausstellung eine Auffrischungsschulung absolvierst (das Selbststudienprogramm 2026–27 von Transport Canada ist eine Möglichkeit); prüfe also deine Frist. Führe das Zeugnis und den Registrierungsnachweis mit. Das Advanced-Zeugnis (Mindestalter 16 Jahre) braucht man für Operationen wie Flüge in kontrolliertem Luftraum oder näher an Personen.",
           "Um innerhalb der Basic-Operationen zu bleiben, behalte die Drohne stets in Sichtweite, halte horizontal mehr als 30 m Abstand zu jeder Person, fliege nur in nicht kontrolliertem Luftraum und halte mehr als 5,6 km (3 NM) Abstand zu zertifizierten Flughäfen und mehr als 1,9 km (1 NM) zu zertifizierten Hubschrauberlandeplätzen. Innerhalb von 5,6 km um einen Militärflugplatz brauchst du die Erlaubnis des Verteidigungsministeriums (DND).",
-          "Fliege nicht innerhalb des Sicherheitsbereichs eines Rettungs- oder Polizeieinsatzes und nicht innerhalb von 9,3 km (5 NM) um einen Waldbrand. Start und Landung in einem Nationalpark sind nicht erlaubt, außer die Parkleitung genehmigt es. Für Flüge in der Nähe öffentlich angekündigter Veranstaltungen im Freien ist selbst mit Mikrodrohnen ein SFOC nötig."
+          "Fliege nicht innerhalb des Sicherheitsbereichs eines Rettungs- oder Polizeieinsatzes und nicht innerhalb von 9,3 km (5 NM) um einen Waldbrand. Start und Landung in einem Nationalpark sind nicht erlaubt, außer die Parkleitung genehmigt es. Für Flüge in der Nähe öffentlich angekündigter Veranstaltungen im Freien ist selbst mit Mikrodrohnen ein SFOC nötig.",
+          "Seit dem 4. November 2025 sind die Regeln jenseits der Basic-Operationen weiter gefasst: Flüge außerhalb der Sichtweite mit geringerem Risiko, erweiterte Sichtweite (EVLOS) und geschützte Operationen (sheltered operations) sind möglich, und Advanced-Piloten dürfen mittelgroße Drohnen (über 25 kg) in Sichtweite fliegen. Für anspruchsvollere Arbeit gibt es das Pilotenzeugnis Level 1 Complex Operations und das RPAS-Betreiberzertifikat (RPOC). An den oben genannten Grenzen der Basic-Operationen ändert das nichts."
         ],
         "checklist": [
           "Prüfe das Betriebsgewicht deiner Drohne einschließlich Kamera und anderem Zubehör, um zu klären, ob Registrierung und Pilotenzeugnis gelten.",
-          "Prüfe, ob die Drohne registriert und gekennzeichnet ist, und führe dein Pilotenzeugnis und den Registrierungsnachweis mit.",
+          "Prüfe, ob die Drohne registriert und gekennzeichnet ist, und führe dein Pilotenzeugnis und den Registrierungsnachweis mit. Schau auch auf die 24-Monats-Frist für die Auffrischung.",
           "Sieh dir das Gelände an und prüfe vor jedem Flug das NRC Drone Site Selection Tool, NAV Drone und die aktuellen NOTAMs. Das NRC-Tool ist nur eine Orientierungshilfe.",
           "Eine Versicherung ist für Standardoperationen nicht vorgeschrieben, wird aber empfohlen. Höhenbegrenzungen und die Regeln für ausländische Betreiber prüfst du vor dem Flug direkt auf den Seiten von Transport Canada."
         ],
@@ -1290,7 +1297,8 @@
           "In sieben Provinzen bleiben kontrollierte Bezirke bestehen: Ubon Ratchathani, Si Sa Ket, Surin, Buri Ram, Sa Kaeo, Chanthaburi und Trat (jeweils bestimmte Bezirke). Freizeit- oder Tourismusflüge sind dort in der Regel nicht erlaubt, es sei denn, CAAT und Grundstückseigentümer genehmigen sie ausdrücklich.",
           "Die Flugfreigabe wird vor jedem Flug im UAS Portal beantragt; der Leitfaden beschreibt, Gebiet, Datum, Uhrzeit und Zweck mindestens 3 Tage im Voraus einzureichen und das Anti-Drohnen-Zentrum (Anti-Drone Centre) zu informieren. Eine Bearbeitungszeit wird nicht genannt, also warte nicht bis zum letzten Tag.",
           "Fliege nicht höher als 90 m (300 ft), bei Tageslicht, in Sichtweite und außerhalb von Wolken. Halte bei Drohnen unter 2 kg mindestens 30 m Abstand zu Personen, Fahrzeugen und Bauwerken und bei Drohnen von 2 bis 25 kg mindestens 50 m. Flüge über 90 m oder bei Nacht brauchen vorab eine schriftliche Genehmigung.",
-          "Der Leitfaden von 2025 verlangt eine Genehmigung innerhalb von 9 km um einen Flughafen, und die Mitteilung vom Februar 2026 behandelte einen Radius von 9 km um 14 bestimmte Flughäfen und Landebahnen als Verbotsgebiet. Betrachte Flughafenumgebungen daher als tabu, sofern die CAAT nichts anderes bestätigt. Flüge über Stadtgebieten, Menschenansammlungen, Regierungsgebäuden, Krankenhäusern und Militärzonen brauchen eine Genehmigung, und Verstöße können mit bis zu einem Jahr Haft, einer Geldstrafe bis 40.000 Baht oder beidem geahndet werden."
+          "Der Leitfaden von 2025 verlangt eine Genehmigung innerhalb von 9 km um einen Flughafen, und die Mitteilung vom Februar 2026 behandelte einen Radius von 9 km um 14 bestimmte Flughäfen und Landebahnen als Verbotsgebiet. Betrachte Flughafenumgebungen daher als tabu, sofern die CAAT nichts anderes bestätigt. Flüge über Stadtgebieten, Menschenansammlungen, Regierungsgebäuden, Krankenhäusern und Militärzonen brauchen eine Genehmigung, und Verstöße können mit bis zu einem Jahr Haft, einer Geldstrafe bis 40.000 Baht oder beidem geahndet werden.",
+          "Die neue CAAT-Bekanntmachung für Drohnen bis 25 kg, die seit dem 17. Mai 2026 gilt, hat für Flüge mit mittlerem Risiko die „Specific Category“ geschaffen: gewerbliche Arbeit, Filmaufnahmen, Vermessung, Flüge in Sperrgebieten oder jeder Flug, der von den allgemeinen Bedingungen abweicht. Für jeden solchen Einsatz sind eine Risikobewertung und die CAAT-Genehmigung über einen Online-Flugplan nötig; Piloten müssen eine von der CAAT zertifizierte Schulung absolvieren (verpflichtend innerhalb eines Jahres), und jede Drohne muss elektronisch registriert sein, mit sichtbar angebrachter Nummer. Genehmigungen gelten künftig fünf statt zwei Jahre, die Mindestversicherung von 1.000.000 Baht bleibt, und wer nach den Regeln von 2015 zugelassen wurde, darf bis zum Ablauf seiner Genehmigung weiterfliegen. Die Berichte dazu beschreiben keine eigene Regel für Touristen; bei einem einfachen Freizeitflug befolgst du also die oben genannten Mitteilungen und fragst bei der CAAT nach."
         ],
         "topics": [
           {
@@ -1305,7 +1313,8 @@
             "title": "Was sich 2026 geändert hat",
             "from": [
               3,
-              4
+              4,
+              8
             ]
           },
           {
@@ -1354,7 +1363,8 @@
           "Das Portal verlinkt auf eine Karte der Betriebsgebiete, mit der du prüfen kannst, wo du fliegen darfst. Sie dient nur zur Orientierung: Weicht sie von einer amtlichen Bekanntmachung ab, gilt die Bekanntmachung. Als wir nachsahen, deckten die Daten Bekanntmachungen bis zum 24. Juli 2026 ab.",
           "Die Karte vereint drei Arten von Zonen: von der CAA bekannt gemachten verbotenen oder beschränkten Luftraum, einschließlich fester Abstände rund um Flughäfen und Flugplätze; Gebiete, die Kreis- und Stadtregierungen aus Gründen des öffentlichen Interesses und der Sicherheit sperren; und Gebiete, die die Zentralbehörde die lokalen Regierungen bekannt machen lässt.",
           "Die Karte deckt andere Gesetze nicht ab. Das Portal nennt als Beispiele das Nationalparkgesetz und das Handelshafengesetz (Commercial Port Act); frage also die zuständige Stelle, wenn du in einem Park oder Hafen fliegen willst. Behörden, Schulen und juristische Personen brauchen die Zustimmung der zuständigen Stelle, bevor sie in einem Sperrgebiet fliegen.",
-          "Das Portal erinnert daran, dass das Zivilluftfahrtgesetz Geldbußen bis zu 1.500.000 NT$ erlaubt, und warnte vor vielen Verstößen an den Stauseen Zengwen, Hushan und Baoshan. Es veröffentlicht auch zeitlich begrenzte Flugverbote bei Veranstaltungen, also schau kurz vor dem Flug noch einmal nach."
+          "Das Portal erinnert daran, dass das Zivilluftfahrtgesetz Geldbußen bis zu 1.500.000 NT$ erlaubt, und warnte vor vielen Verstößen an den Stauseen Zengwen, Hushan und Baoshan. Es veröffentlicht auch zeitlich begrenzte Flugverbote bei Veranstaltungen, also schau kurz vor dem Flug noch einmal nach.",
+          "Einige Regeländerungen sind gut zu wissen. Das Mindestalter für die Registrierung einer Drohne und für das Lernzeugnis wurde von 16 auf 14 Jahre gesenkt. Eine Drohne ab 1 kg mit Navigationsgerät muss eine Kartensoftware tragen, die beim Annähern an Verbotsgebiete, Beschränkungsgebiete und Flughafenumgebungen aktiv begrenzt oder warnt; bei Drohnen, die ab 2026 neu registriert werden, müssen diese Kartendaten auch die Gebiete enthalten, die Landkreise und Städte gesperrt haben. Die Regeln verlangen außerdem eine Funktion zur Fernidentifizierung (RF ID), die der von der CAA veröffentlichten Spezifikation entspricht."
         ],
         "topics": [
           {
@@ -1362,7 +1372,8 @@
             "from": [
               0,
               1,
-              2
+              2,
+              7
             ]
           },
           {
@@ -1471,10 +1482,10 @@
         "summaryTitle": "Zwei Fragen entscheiden über die Regeln auf den Philippinen",
         "summary": [
           "Auf den Philippinen werden ferngesteuerte Luftfahrzeuge von der Zivilluftfahrtbehörde der Philippinen (CAAP) reguliert. Zwei Fragen entscheiden über das Meiste, was du brauchst: Ist der Flug gewerblich, und wiegt die Drohne 7 kg oder mehr?",
-          "Gewerblich heißt jede Nutzung zur Erzielung von Einnahmen. Eine gewerbliche Drohne muss unabhängig vom Gewicht registriert werden, und der Betreiber braucht ein Controller-Zertifikat (controller certificate) und ein RPAS-Betreiberzertifikat. Sport- und Freizeitflüge brauchen nichts davon, bis die Drohne 7 kg erreicht."
+          "Gewerblich heißt jede Nutzung zur Erzielung von Einnahmen. Eine gewerbliche Drohne muss unabhängig vom Gewicht registriert werden, und der Betreiber braucht ein Controller-Zertifikat (controller certificate) und laut CAAP-Seite ein RPAS-Betreiberzertifikat (der Verordnungstext weicht davon ab; mehr dazu weiter unten). Sport- und Freizeitflüge brauchen nichts davon, bis die Drohne 7 kg erreicht."
         ],
         "highlights": [
-          "Ein gewerblicher Betrieb, also der Einsatz einer Drohne zur Erzielung von Einnahmen, braucht die Registrierung der Drohne (jedes Gewicht), ein Fernpiloten-Zertifikat (Controller) und ein RPAS-Betreiberzertifikat. Die CAAP-Seiten führen das Betreiberzertifikat auf, beschreiben aber keine Schritte dafür.",
+          "Ein gewerblicher Betrieb, also der Einsatz einer Drohne zur Erzielung von Einnahmen, braucht die Registrierung der Drohne (jedes Gewicht), ein Fernpiloten-Zertifikat (Controller) und ein RPAS-Betreiberzertifikat. Die CAAP-Seiten führen das Betreiberzertifikat auf, beschreiben aber keine Schritte dafür. Die Ausgabe von Juli 2025 der PCAR Part 11 kennzeichnet die Abschnitte zum RPAS-Betreiberzertifikat dagegen als gestrichen und verlangt für Operationen der Specific Category ein Certificate of Authorization, eine Fernpilotenlizenz und eine Haftpflichtversicherung. Weil Webseite und Verordnungstext nicht übereinstimmen, frage vor einem bezahlten Auftrag bei der CAAP nach, welche Fassung gilt.",
           "Ein nicht gewerblicher Flug für Sport oder Freizeit braucht weder Registrierung noch Zertifikat, solange die Drohne nicht 7 kg oder mehr wiegt. Ab 7 kg muss die Drohne registriert werden, auch bei Eigenbauten, und der Betreiber braucht ein Controller-Zertifikat.",
           "Die Registrierung ist ein Papierverfahren mit Inspektion. Du beantragst per Brief eine Registrierungskennzeichnung (mit Modell und Seriennummer), wartest auf die Genehmigung, zahlst die Gebühr (die Seite nennt 1.500 Php zuzüglich 12 % MwSt.) und reichst Unterlagen wie Eigentumsnachweis und Versicherungspolice ein. Eine Inspektion prüft dann Seriennummer und Kennzeichnung, bevor das Registrierungszertifikat ausgestellt wird.",
           "Für das Controller-Zertifikat musst du mindestens 18 sein, den Herstellerkurs für den Drohnentyp absolviert haben, mindestens 5 Stunden Erfahrung außerhalb des kontrollierten Luftraums haben, die RPAS-Prüfung bestehen und einen Demonstrationsflug bestehen. Das Zertifikat ist fünf Jahre gültig.",
@@ -1486,7 +1497,8 @@
           "Wenn eine Registrierung nötig ist, fange früh an: Sie umfasst eine Unterlagenprüfung und eine Inspektion vor Ort.",
           "Prüfe die Anforderungen für das Controller-Zertifikat, einschließlich Herstellerkurs und 5 Stunden Erfahrung.",
           "Beantrage eine Sonderfluggenehmigung, wenn du bei Nacht, außer Sicht, nahe einem Flughafen, über bewohntem Gebiet oder über 400 ft AGL fliegen willst.",
-          "Als Besucher frage die CAAP vorab, ob und wie du fliegen darfst, denn ihre Seiten enthalten keine Besucherregeln."
+          "Als Besucher frage die CAAP vorab, ob und wie du fliegen darfst, denn ihre Seiten enthalten keine Besucherregeln.",
+          "Frage bei gewerblicher Arbeit bei der CAAP nach, ob ein RPAS-Betreiberzertifikat oder ein Certificate of Authorization gilt, denn Webseite und Part 11 weichen voneinander ab."
         ],
         "links": {
           "official": "CAAP-RPAS-Vorschriften",
@@ -1519,7 +1531,8 @@
           "Das Etikett lässt sich nicht selbst ausdrucken. Es wird persönlich im CAD-Hauptsitz abgeholt, von einem Bevollmächtigten mit unterschriebenem Schreiben abgeholt oder per örtlicher Normalpost an eine Adresse in Hongkong geschickt. Die CAD versendet keine Etiketten ins Ausland oder per Kurier, und eine Hoteladresse braucht einen Buchungsnachweis.",
           "Die maximale Höhe beträgt 300 ft (etwa 90 m) über Grund für Drohnen über 250 g und 100 ft (etwa 30 m) für die Standardklasse bis 250 g. Fliege nur bei Tageslicht, halte die Drohne in Sicht und fliege nicht, solange eine Regensturmwarnung, eine Tropenwirbelsturmwarnung oder ein starkes Monsunsignal gilt.",
           "In ein Flugbeschränkungsgebiet darf nur eingeflogen werden, wenn der Flug vollständig in einem umschlossenen Bereich bleibt. Die CAD nennt als Beispiele den Victoria Harbour, den Hongkonger Flughafen und die Umgebung des Hubschrauberlandeplatzes auf Cheung Chau, und sie bittet darum, vor jedem Flug die eSUA-Drohnenkarte zu prüfen.",
-          "Fliege nicht über Personen, die nicht am Flug beteiligt sind, und meide das Flugverbotsgebiet nahe Penny's Bay (die CAD nennt Hong Kong Disneyland als Beispiel). Flüge müssen in Hongkong bleiben, sofern die CAD nichts anderes genehmigt, und die CAD erinnert daran, die Datenschutz- und Telekommunikationsverordnungen zu beachten."
+          "Fliege nicht über Personen, die nicht am Flug beteiligt sind, und meide das Flugverbotsgebiet nahe Penny's Bay (die CAD nennt Hong Kong Disneyland als Beispiel). Flüge müssen in Hongkong bleiben, sofern die CAD nichts anderes genehmigt, und die CAD erinnert daran, die Datenschutz- und Telekommunikationsverordnungen zu beachten.",
+          "Seit dem 18. Juli 2025 erfasst die Small Unmanned Aircraft Order auch Drohnen über 25 kg bis 150 kg (Kategorie C). Die CAD verlangt für jeden solchen Einsatz ihre vorherige Genehmigung, mit einer Haftpflichtversicherung gegenüber Dritten von mindestens 15 Millionen HK$ zwischen 25 und 75 kg und 20 Millionen zwischen 75 und 150 kg. Eine gewöhnliche Reisedrohne liegt weit unter diesen Gewichten."
         ],
         "topics": [
           {
@@ -1527,7 +1540,8 @@
             "from": [
               0,
               1,
-              2
+              2,
+              8
             ]
           },
           {

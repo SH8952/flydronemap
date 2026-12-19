@@ -912,7 +912,7 @@
         "authority": "Ministerio de Tierra, Infraestructura y Transporte · Drone OneStop",
         "summary": [
           "Según el peso y la finalidad, debes registrar tu dron y obtener la aprobación de vuelo con antelación a través del portal Drone OneStop. Si vas a tomar fotos o vídeo, usa la solicitud de filmación aérea de Drone OneStop (sustituyó al antiguo sistema de permisos en diciembre de 2022) para comprobar si la zona incluye instalaciones militares o de seguridad donde está prohibido fotografiar.",
-          "Volar sin permiso en un lugar que lo exige puede acarrear multas o sanciones según la Ley de Seguridad de la Aviación, y el incumplimiento de las normas de conducta del piloto puede suponer una multa de hasta 2 millones de wones, según Drone OneStop. Partes del centro de Seúl y las zonas cercanas a la línea de armisticio son zonas de exclusión aérea, y los alrededores de los aeródromos (en un radio de 9,3 km) son zonas de control, así que consulta el mapa de Drone OneStop antes de cada vuelo.",
+          "Volar sin permiso en un lugar que lo exige puede acarrear sanciones según la Ley de Seguridad de la Aviación, según Drone OneStop. En concreto, desde el 17 de septiembre de 2026, volar sin aprobación en una zona de exclusión aérea puede costar hasta un año de prisión o una multa de hasta 10 millones de wones (antes bastaba una sanción administrativa de hasta 3 millones). Incumplir las normas de conducta del piloto puede suponer una multa de hasta 2 millones de wones. Partes del centro de Seúl y las zonas cercanas a la línea de armisticio son zonas de exclusión aérea, y los alrededores de los aeródromos (en un radio de 9,3 km) son zonas de control, así que consulta el mapa de Drone OneStop antes de cada vuelo.",
           "En este sitio, al seleccionar una ubicación en Corea del Sur también se muestran en el mapa, en color, las zonas de exclusión, zonas de control y otras capas de espacio aéreo."
         ],
         "highlights": [
@@ -920,7 +920,8 @@
           "Que haga falta un certificado de piloto, y de qué clase, puede depender de factores como el tipo y el peso del dron. Consulta los detalles directamente en la página de certificados de piloto de la Korea Transportation Safety Authority (KOTSA).",
           "Volar en estos lugares está restringido y requiere permiso de la oficina regional de aviación o del Ministerio de Defensa: a menos de 9,3 km de un aeródromo (zona de control), zonas de exclusión aérea (cerca de la línea de armisticio y partes del centro de Seúl) y altitudes de 150 m o más. Los drones de más de 25 kg también necesitan aprobación de vuelo. Según Drone OneStop, un dron de 25 kg o menos volado de día por debajo de 150 m fuera de las zonas de control y de exclusión no necesita aprobación de vuelo.",
           "Volar de noche (de la puesta a la salida del sol) o a una distancia a la que no puedas ver el dron a simple vista requiere una aprobación especial de vuelo de la oficina regional de aviación. La aprobación especial es independiente de la aprobación de vuelo ordinaria.",
-          "Las normas de conducta del piloto se aplican a todos, sin importar el peso ni la finalidad (artículo 129 de la Ley de Seguridad de la Aviación): no se pueden lanzar objetos, volar de forma peligrosa sobre multitudes o zonas densamente pobladas, volar tan cerca de edificios que haya riesgo de colisión, volar bajo los efectos del alcohol ni volar cuando no se ve el dron. Las infracciones pueden acarrear una multa de hasta 2 millones de wones."
+          "Las normas de conducta del piloto se aplican a todos, sin importar el peso ni la finalidad (artículo 129 de la Ley de Seguridad de la Aviación): no se pueden lanzar objetos, volar de forma peligrosa sobre multitudes o zonas densamente pobladas, volar tan cerca de edificios que haya riesgo de colisión, volar bajo los efectos del alcohol ni volar cuando no se ve el dron. Las infracciones pueden acarrear una multa de hasta 2 millones de wones.",
+          "La reforma de la Ley de Seguridad de la Aviación, en vigor desde el 17 de septiembre de 2026, endurece el vuelo sin aprobación en una zona de exclusión aérea: hasta un año de prisión o una multa de hasta 10 millones de wones, cuando antes se trataba de una sanción administrativa de hasta 3 millones. Es una norma distinta de la multa por incumplir las normas de conducta del piloto, así que, si vas a volar cerca de una zona de exclusión, comprueba primero si necesitas aprobación."
         ],
         "checklist": [
           "Compara la masa máxima de despegue de tu dron y su uso (empresarial o no) con las preguntas frecuentes de registro de Drone OneStop.",
@@ -955,18 +956,20 @@
           "Los drones de 100 g o más que vuelen al aire libre deben registrarse. El registro es válido durante 3 años.",
           "Debes mostrar el identificador de registro en la aeronave y equiparla con Remote ID.",
           "Los vuelos cerca de aeropuertos y a 150 m o más sobre el suelo o el agua están prohibidos en principio, salvo que se coordine con la autoridad y se obtenga aprobación. Alrededor de ocho aeropuertos principales también están prohibidos en principio los vuelos bajo las superficies de aproximación y de transición y sobre el recinto del aeropuerto.",
-          "También se necesita permiso o aprobación para volar sobre zonas densamente pobladas (DID), de noche, más allá del alcance visual, a menos de 30 m de personas u objetos, sobre lugares de eventos, al transportar mercancías peligrosas o al lanzar objetos. Volar sin el permiso o la aprobación adecuados puede acarrear prisión (拘禁刑) o una multa.",
+          "También se necesita permiso o aprobación para volar sobre zonas densamente pobladas (DID), de noche, más allá del alcance visual, a menos de 30 m de personas u objetos, sobre lugares de eventos, al transportar mercancías peligrosas o al lanzar objetos. Hay una excepción para las DID: desde el 1 de julio de 2026, los distritos exclusivamente industriales dentro de una DID ya no necesitan permiso por ese motivo, aunque el resto de las condiciones siguen vigentes. Volar sin el permiso o la aprobación adecuados puede acarrear prisión (拘禁刑) o una multa.",
           "Los drones con un peso total de 25 kg o más necesitan un seguro de responsabilidad civil frente a terceros cuando solicitan un nuevo permiso o aprobación a partir del 1 de octubre de 2025.",
           "DIPS 2.0 sirve para el registro de la aeronave, las solicitudes de permiso y aprobación de vuelo, la notificación del plan de vuelo y los informes de accidente. La cuenta se crea con nombre, correo y teléfono, y la identidad se verifica con la tarjeta My Number (por Mynaportal) o gBizID, o con el pasaporte según la guía en inglés del portal de registro. La tasa de registro puede pagarse con tarjeta de crédito, banca por internet, cajero o Pay-easy; el importe hay que consultarlo en las páginas oficiales.",
           "Los vuelos realizados con permiso o aprobación exigen presentar un plan de vuelo en DIPS 2.0 y llevar un diario de vuelo. Tras cualquier accidente, sea o no un vuelo específico, hay que prestar auxilio e informar a la oficina regional de aviación civil.",
-          "Las preguntas frecuentes del portal de registro indican que volar una aeronave sin registrar puede acarrear una multa de hasta 500.000 yenes o una pena de prisión de hasta un año."
+          "Las preguntas frecuentes del portal de registro indican que volar una aeronave sin registrar puede acarrear una multa de hasta 500.000 yenes o una pena de prisión de hasta un año.",
+          "La ley que prohíbe volar drones pequeños sobre instalaciones importantes es independiente de la Ley de Aviación. Una reforma en vigor desde el 14 de julio de 2026 amplió la zona de prohibición alrededor de las instalaciones protegidas (instalaciones nacionales importantes, instalaciones de defensa y los aeropuertos designados) hasta el recinto más unos 1.000 m a su alrededor; en las instalaciones de defensa antes eran unos 300 m. Se puede volar con el consentimiento del responsable de la instalación y una notificación previa a la comisión de seguridad pública de la prefectura."
         ],
         "checklist": [
           "Registra el dron, muestra el identificador de registro y configura el Remote ID antes del primer vuelo.",
           "Antes de elegir el lugar de vuelo, comprueba en un mapa los alrededores de los aeropuertos y las zonas densamente pobladas (DID).",
           "Si tu vuelo es un vuelo específico, solicita el permiso en DIPS 2.0 con al menos 10 días hábiles de antelación y cuenta con 3 a 4 semanas en total.",
           "Mantén 30 m de distancia de personas y objetos salvo que tengas aprobación.",
-          "Crea la cuenta DIPS 2.0 antes de planificar el vuelo, con nombre, correo, teléfono y un medio de identificación (tarjeta My Number, gBizID o pasaporte) a mano."
+          "Crea la cuenta DIPS 2.0 antes de planificar el vuelo, con nombre, correo, teléfono y un medio de identificación (tarjeta My Number, gBizID o pasaporte) a mano.",
+          "Comprueba si el lugar queda a menos de unos 1.000 m de una instalación de defensa, una instalación nacional importante o un aeropuerto designado; si es así, consigue el consentimiento del responsable y avisa antes a la comisión de seguridad pública (la policía)."
         ],
         "summaryTitle": "Resumen de la normativa de Japón",
         "topics": [
@@ -981,7 +984,8 @@
           {
             "title": "Espacio aéreo prohibido y aeropuertos",
             "from": [
-              2
+              2,
+              8
             ]
           },
           {
@@ -1071,13 +1075,15 @@
           "A partir de 250 g necesitas un certificado de competencia de la UE. El certificado A1/A3 se obtiene con un curso y un examen en línea (40 preguntas, al menos un 75 % de aciertos). La subcategoría A2 requiere el certificado A1/A3, un examen teórico adicional en un centro de exámenes aprobado por la LBA y un dron de clase C2.",
           "El seguro de responsabilidad civil es obligatorio según el artículo 43 de la Ley de Tráfico Aéreo (LuftVG). Volar sin él es una infracción administrativa y debes llevar el certificado del seguro.",
           "En la categoría abierta, la altura máxima de vuelo es de 120 m sobre el suelo.",
-          "Los drones de menos de 250 g no requieren examen, pero sus operadores deben conocer y cumplir las normas."
+          "Los drones de menos de 250 g no requieren examen, pero sus operadores deben conocer y cumplir las normas.",
+          "Desde el 6 de agosto de 2026 rigen nuevas normas de la DFS en las zonas de control (CTR) de los 15 aeropuertos en los que la DFS presta el control de aeródromo, entre ellos Fráncfort, Múnich, Berlín-Brandeburgo y Hamburgo. Cada CTR se divide en cuatro zonas. En la Zona 1, alrededor del aeródromo y de las trayectorias de aproximación a sus pistas, todo vuelo necesita una autorización individual de control de tránsito aéreo (FVK), que se solicita en ais.dfs.de y conviene pedir con unos 14 días de margen. En las Zonas 2 a 4 rige una autorización general si se cumplen todas las condiciones: como máximo 25 m en la Zona 2 (a menos de 4 km del punto de referencia del aeródromo) y 45 m en la Zona 3 (a menos de 6 km), en ambos casos sobre el suelo o la elevación del aeródromo, lo que resulte menor; en la Zona 4, el mayor de 100 m sobre la elevación del aeródromo o 50 m sobre el suelo; visibilidad en superficie de al menos 800 m; sin vuelo autónomo; y un máximo de 25 kg para un dron o 5 kg para un aeromodelo. La torre no te da información de tráfico y debes ceder el paso a las aeronaves tripuladas. Otros aeropuertos los cubre un aviso aparte de DFS Aviation Services (NfL 2026-1-3981); consulta DIPUL y los NfL antes de volar cerca de cualquier aeropuerto."
         ],
         "checklist": [
           "Comprueba que tu registro ante la LBA esté vigente y que el e-ID esté colocado en el dron.",
           "Asegúrate de que tu seguro de responsabilidad civil cubra los vuelos con drones y lleva el certificado del seguro.",
           "Asegúrate de tener el certificado de competencia (A1/A3 o A2) que exige tu dron. Los drones de menos de 250 g no requieren examen.",
-          "Consulta el mapa de DIPUL para ver las zonas geográficas antes de cada vuelo, también en otros países de la UE donde las normas pueden diferir."
+          "Consulta el mapa de DIPUL para ver las zonas geográficas antes de cada vuelo, también en otros países de la UE donde las normas pueden diferir.",
+          "Si vas a volar cerca de un aeropuerto con control de la DFS, averigua en qué zona de la CTR estás y si te corresponde una autorización general o individual antes de planificar el vuelo."
         ],
         "links": {
           "official": "Información oficial de drones de la LBA",
@@ -1213,13 +1219,14 @@
         "highlights": [
           "Menos de 250 g (microdrones): no se exige registro ni certificado de piloto, pero el resto de las normas siguen aplicándose, como mantenerse alejado de lugares de emergencia y de espacio aéreo restringido. Cuenta el peso de todo lo que lleve acoplado, como una cámara o una jaula de protección; el mando no cuenta.",
           "De 250 g hasta 25 kg: el dron debe registrarse en Transport Canada y llevar marcado su número de registro. Volar un dron sin registrar o sin marcar conlleva sanciones.",
-          "Las operaciones básicas exigen el Certificado de piloto – Operaciones básicas (examen en línea Small Basic, edad mínima de 14 años, el certificado no caduca). Lleva contigo el certificado y el justificante de registro. El certificado Avanzado (edad mínima de 16 años) hace falta para operaciones como volar en espacio aéreo controlado o más cerca de las personas.",
+          "Las operaciones básicas exigen el Certificado de piloto – Operaciones básicas (examen en línea Small Basic, edad mínima de 14 años). El certificado solo sigue siendo válido si completas una actividad de formación periódica en los 24 meses siguientes a la fecha de emisión (el programa de autoestudio 2026-27 de Transport Canada es una forma de hacerlo), así que revisa tu fecha. Lleva contigo el certificado y el justificante de registro. El certificado Avanzado (edad mínima de 16 años) hace falta para operaciones como volar en espacio aéreo controlado o más cerca de las personas.",
           "Para mantenerte dentro de las operaciones básicas, mantén el dron siempre a la vista, a más de 30 m en horizontal de cualquier persona, vuela solo en espacio aéreo no controlado y a más de 5,6 km (3 NM) de los aeropuertos certificados y a más de 1,9 km (1 NM) de los helipuertos certificados. A menos de 5,6 km de un aeródromo militar necesitas el permiso del Departamento de Defensa Nacional (DND).",
-          "No vueles dentro del perímetro de seguridad de una intervención de emergencia ni a menos de 9,3 km (5 NM) de un incendio forestal. El despegue y el aterrizaje dentro de un parque nacional no están permitidos salvo que lo autorice el superintendente del parque. Volar cerca de eventos al aire libre anunciados al público exige un SFOC, incluso con microdrones."
+          "No vueles dentro del perímetro de seguridad de una intervención de emergencia ni a menos de 9,3 km (5 NM) de un incendio forestal. El despegue y el aterrizaje dentro de un parque nacional no están permitidos salvo que lo autorice el superintendente del parque. Volar cerca de eventos al aire libre anunciados al público exige un SFOC, incluso con microdrones.",
+          "Desde el 4 de noviembre de 2025 se han ampliado las normas más allá de las operaciones básicas: se permiten los vuelos más allá del alcance visual de menor riesgo, el alcance visual extendido y las operaciones protegidas (sheltered operations), y los pilotos Avanzados pueden volar drones medianos (de más de 25 kg) dentro del alcance visual. Para el trabajo más exigente existen el Certificado de piloto – Operaciones complejas de nivel 1 y el Certificado de operador de RPAS (RPOC). Nada de esto cambia los límites de las operaciones básicas descritos arriba."
         ],
         "checklist": [
           "Confirma el peso operativo de tu dron, incluidas la cámara u otros accesorios, para saber si se aplican el registro y el certificado de piloto.",
-          "Comprueba que el dron está registrado y marcado, y lleva contigo tu certificado de piloto y el justificante de registro.",
+          "Comprueba que el dron está registrado y marcado, y lleva contigo tu certificado de piloto y el justificante de registro. Revisa también la fecha límite de tu formación periódica de 24 meses.",
           "Reconoce la zona y consulta la herramienta de selección de sitios del NRC, NAV Drone y los NOTAM vigentes antes de cada vuelo. La herramienta del NRC es solo una ayuda.",
           "El seguro no es obligatorio en las operaciones estándar, pero se recomienda. Para los límites de altura y las normas para operadores extranjeros, consulta las páginas de Transport Canada antes de volar."
         ],
@@ -1290,7 +1297,8 @@
           "Siguen existiendo distritos controlados en siete provincias: Ubon Ratchathani, Si Sa Ket, Surin, Buri Ram, Sa Kaeo, Chanthaburi y Trat (distritos concretos de cada una). Allí los vuelos recreativos o turísticos no se permiten por lo general salvo que la CAAT y el propietario de la zona los autoricen expresamente.",
           "La aprobación del vuelo se solicita en el UAS Portal antes de cada vuelo, y la guía describe presentar la zona, la fecha, la hora y la finalidad con al menos 3 días de antelación y avisar al Centro Antidrones (Anti-Drone Centre). No se indica plazo de tramitación, así que no lo dejes para el último día.",
           "Vuela a no más de 90 m (300 ft), de día, a la vista y sin entrar en nubes. Mantén al menos 30 m de personas, vehículos y estructuras con drones de menos de 2 kg, y al menos 50 m con drones de 2 a 25 kg. Los vuelos por encima de 90 m o nocturnos necesitan aprobación previa por escrito.",
-          "La guía de 2025 exige aprobación a menos de 9 km de un aeropuerto, y el aviso de febrero de 2026 trató como zona prohibida un radio de 9 km alrededor de 14 aeropuertos y pistas designados, así que considera el entorno de los aeropuertos como zona vedada salvo que la CAAT confirme otra cosa. Volar sobre zonas urbanas, concentraciones de gente, edificios públicos, hospitales y zonas militares requiere autorización, y las infracciones pueden castigarse con hasta un año de cárcel, una multa de hasta 40.000 bahts o ambas."
+          "La guía de 2025 exige aprobación a menos de 9 km de un aeropuerto, y el aviso de febrero de 2026 trató como zona prohibida un radio de 9 km alrededor de 14 aeropuertos y pistas designados, así que considera el entorno de los aeropuertos como zona vedada salvo que la CAAT confirme otra cosa. Volar sobre zonas urbanas, concentraciones de gente, edificios públicos, hospitales y zonas militares requiere autorización, y las infracciones pueden castigarse con hasta un año de cárcel, una multa de hasta 40.000 bahts o ambas.",
+          "El nuevo anuncio de la CAAT para drones de hasta 25 kg, en vigor desde el 17 de mayo de 2026, creó una «categoría específica» (Specific Category) para los vuelos de riesgo medio: trabajo comercial, filmación, topografía, vuelos en zonas restringidas o cualquier vuelo que se salga de las condiciones generales. Cada misión de este tipo necesita una evaluación de riesgos y la aprobación de la CAAT mediante un plan de vuelo en línea; los pilotos deben completar una formación certificada por la CAAT (obligatoria en el plazo de un año) y todo dron debe registrarse por vía electrónica con su número visible en la aeronave. Los permisos pasan de dos a cinco años de validez, se mantiene el seguro mínimo de 1.000.000 de bahts y quien tenga licencia conforme a las normas de 2015 puede seguir volando hasta que caduque su permiso. Las informaciones sobre este anuncio no describen una norma aparte para turistas, así que, en un vuelo recreativo sencillo, sigue los avisos de arriba y confirma con la CAAT."
         ],
         "topics": [
           {
@@ -1305,7 +1313,8 @@
             "title": "Qué cambió en 2026",
             "from": [
               3,
-              4
+              4,
+              8
             ]
           },
           {
@@ -1354,7 +1363,8 @@
           "El portal enlaza con un mapa de áreas de actividad para comprobar dónde puedes volar. Es solo de referencia: si difiere de un anuncio oficial, prevalece el anuncio. Cuando lo consultamos, sus datos cubrían los anuncios hasta el 24 de julio de 2026.",
           "El mapa combina tres tipos de zonas: el espacio aéreo que la CAA ha declarado prohibido o restringido, incluidas distancias fijas alrededor de aeropuertos y aeródromos; áreas que los gobiernos de condados y ciudades cierran por interés público y seguridad; y áreas que la autoridad central pide anunciar a los gobiernos locales.",
           "El mapa no abarca otras leyes. El portal cita como ejemplos la Ley de Parques Nacionales y la Ley de Puertos Comerciales (Commercial Port Act), así que consulta a la autoridad correspondiente si piensas volar en un parque o un puerto. Los organismos públicos, las escuelas y las personas jurídicas necesitan el consentimiento de la autoridad competente antes de volar en una zona restringida.",
-          "El portal recuerda que la Ley de Aeronáutica Civil permite multas de hasta 1.500.000 NT$ y advertía de muchas infracciones cerca de los embalses de Zengwen, Hushan y Baoshan. También publica avisos temporales de prohibición de vuelo por eventos, así que vuelve a consultarlo poco antes de volar."
+          "El portal recuerda que la Ley de Aeronáutica Civil permite multas de hasta 1.500.000 NT$ y advertía de muchas infracciones cerca de los embalses de Zengwen, Hushan y Baoshan. También publica avisos temporales de prohibición de vuelo por eventos, así que vuelve a consultarlo poco antes de volar.",
+          "Conviene conocer algunos cambios de la normativa. La edad mínima para registrar un dron y para solicitar el certificado de piloto en prácticas se redujo de 16 a 14 años. Un dron de 1 kg o más con dispositivo de navegación debe llevar un software de mapas que limite activamente el vuelo o avise cuando se acerque a zonas prohibidas, zonas restringidas y los alrededores de aeropuertos; en los drones que se registren por primera vez desde 2026, esos datos también deben incluir las zonas que los gobiernos de condados y ciudades hayan declarado cerradas. La norma exige además una función de identificación remota (RF ID) que cumpla la especificación publicada por la CAA."
         ],
         "topics": [
           {
@@ -1362,7 +1372,8 @@
             "from": [
               0,
               1,
-              2
+              2,
+              7
             ]
           },
           {
@@ -1471,10 +1482,10 @@
         "summaryTitle": "Dos preguntas deciden las normas de Filipinas",
         "summary": [
           "En Filipinas, las aeronaves pilotadas a distancia las regula la Autoridad de Aviación Civil de Filipinas (CAAP). Dos preguntas resuelven casi todo lo que necesitas: ¿es un vuelo comercial? y ¿pesa el dron 7 kg o más?",
-          "Comercial significa cualquier uso con fines de lucro. Un dron comercial debe registrarse sea cual sea su peso, y el operador necesita un certificado de controlador (controller certificate) y un certificado de operador de RPAS. El vuelo deportivo o recreativo no necesita ninguno de ellos hasta que el dron llega a 7 kg."
+          "Comercial significa cualquier uso con fines de lucro. Un dron comercial debe registrarse sea cual sea su peso, y el operador necesita un certificado de controlador (controller certificate) y, según la página de la CAAP, un certificado de operador de RPAS (el texto del reglamento difiere; lo explicamos más abajo). El vuelo deportivo o recreativo no necesita ninguno de ellos hasta que el dron llega a 7 kg."
         ],
         "highlights": [
-          "Una operación comercial, es decir, el uso de un dron con fines de lucro, necesita el registro del dron (de cualquier peso), un certificado de piloto remoto (controlador) y un certificado de operador de RPAS. Las páginas de la CAAP enumeran el certificado de operador pero no explican cómo obtenerlo.",
+          "Una operación comercial, es decir, el uso de un dron con fines de lucro, necesita el registro del dron (de cualquier peso), un certificado de piloto remoto (controlador) y un certificado de operador de RPAS. Las páginas de la CAAP enumeran el certificado de operador pero no explican cómo obtenerlo. Por su parte, la edición de julio de 2025 de la PCAR Parte 11 marca como eliminadas las secciones del certificado de operador de RPAS y, para las operaciones de la categoría específica, pide un Certificado de Autorización, una licencia de piloto remoto y un seguro de responsabilidad civil. Como la página web y el texto del reglamento no coinciden, pregunta a la CAAP cuál se aplica antes de aceptar un trabajo remunerado.",
           "Un vuelo no comercial deportivo o recreativo no necesita registro ni certificado salvo que el dron pese 7 kg o más. A partir de 7 kg, el dron debe registrarse, incluidos los construidos a medida, y el operador necesita un certificado de controlador.",
           "El registro es un trámite en papel con inspección. Solicitas por carta una marca de registro (indicando modelo y número de serie), esperas la aprobación, pagas la tasa (la página indica 1.500 Php más 12 % de IVA) y presentas documentos como la prueba de propiedad y una póliza de seguro. Después, una inspección comprueba el número de serie y la marca antes de emitir el certificado de registro.",
           "Para obtener el certificado de controlador debes tener al menos 18 años, haber completado el curso del fabricante para el tipo de dron, tener al menos 5 horas de experiencia fuera del espacio aéreo controlado, aprobar el examen de RPAS y superar un vuelo de demostración. El certificado es válido por cinco años.",
@@ -1486,7 +1497,8 @@
           "Si hace falta registro, empieza pronto: incluye revisión de documentos y una inspección en persona.",
           "Comprueba los requisitos del certificado de controlador, incluidos el curso del fabricante y las 5 horas de experiencia.",
           "Solicita un Permiso de vuelo especial si piensas volar de noche, fuera de la vista, cerca de un aeropuerto, sobre zonas pobladas o por encima de 400 ft AGL.",
-          "Si eres visitante, consulta a la CAAP con antelación si puedes volar y cómo, porque sus páginas no fijan normas para visitantes."
+          "Si eres visitante, consulta a la CAAP con antelación si puedes volar y cómo, porque sus páginas no fijan normas para visitantes.",
+          "Si el trabajo es comercial, pregunta a la CAAP si se aplica un certificado de operador de RPAS o un Certificado de Autorización, porque su página web y la Parte 11 no coinciden."
         ],
         "links": {
           "official": "Normativa RPAS de la CAAP",
@@ -1519,7 +1531,8 @@
           "La etiqueta no se puede imprimir en casa. Se recoge en persona en la sede del CAD, la recoge un representante autorizado con una carta firmada, o se envía por correo ordinario local a una dirección de Hong Kong. El CAD no envía etiquetas al extranjero ni por mensajería, y una dirección de hotel necesita un justificante de reserva.",
           "La altura máxima es de 300 ft (unos 90 m) sobre el suelo para drones de más de 250 g y de 100 ft (unos 30 m) para la clase estándar de 250 g. Vuela solo de día, mantén el dron a la vista y no vueles mientras esté en vigor una alerta por lluvia intensa, una alerta por ciclón tropical o una señal de monzón fuerte.",
           "Solo se puede entrar en una zona de vuelo restringido si el vuelo transcurre por completo dentro de un recinto cerrado. Entre los ejemplos del CAD están el puerto de Victoria, el Aeropuerto Internacional de Hong Kong y la zona cercana al helipuerto de Cheung Chau, y pide comprobar el mapa de drones de eSUA antes de cada vuelo.",
-          "No sobrevueles a personas que no participen en el vuelo y evita la zona de prohibición cercana a Penny's Bay (el CAD cita Hong Kong Disneyland como ejemplo). Los vuelos deben quedarse dentro de Hong Kong salvo permiso del CAD, que también recuerda respetar las ordenanzas de privacidad y de telecomunicaciones."
+          "No sobrevueles a personas que no participen en el vuelo y evita la zona de prohibición cercana a Penny's Bay (el CAD cita Hong Kong Disneyland como ejemplo). Los vuelos deben quedarse dentro de Hong Kong salvo permiso del CAD, que también recuerda respetar las ordenanzas de privacidad y de telecomunicaciones.",
+          "Desde el 18 de julio de 2025, la Small Unmanned Aircraft Order también abarca los drones de más de 25 kg y hasta 150 kg (categoría C). El CAD exige su permiso previo para cada operación de este tipo, con un seguro de responsabilidad civil frente a terceros de al menos 15 millones de HK$ entre 25 y 75 kg y de 20 millones entre 75 y 150 kg. Un dron de viaje normal queda muy por debajo de estos pesos."
         ],
         "topics": [
           {
@@ -1527,7 +1540,8 @@
             "from": [
               0,
               1,
-              2
+              2,
+              8
             ]
           },
           {

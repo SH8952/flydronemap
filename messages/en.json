@@ -912,7 +912,7 @@
         "authority": "Ministry of Land, Infrastructure and Transport (MOLIT) · Drone OneStop",
         "summary": [
           "Depending on weight and purpose, you must register your drone and obtain flight approval in advance through the Drone OneStop portal. For photos and video, use Drone OneStop's aerial-filming application (it replaced the old permit system in December 2022) to check whether prohibited-photography facilities, such as military or security facilities, lie in the filming area.",
-          "Flying in a place that needs permission without it can lead to fines or penalties under the Aviation Safety Act, and breaking the pilot conduct rules can bring a fine of up to KRW 2 million, according to Drone OneStop. Parts of central Seoul and areas near the armistice line are no-fly zones, and the surroundings of airfields (within 9.3 km) are control zones, so check the Drone OneStop map before every flight.",
+          "Flying where permission is required without it can lead to penalties under the Aviation Safety Act, according to Drone OneStop. Since 17 September 2026, flying a drone without approval in a no-fly zone can bring up to one year in prison or a fine of up to KRW 10 million; before, the penalty was an administrative fine of up to KRW 3 million. Breaking the pilot conduct rules can bring a fine of up to KRW 2 million. Parts of central Seoul and areas near the armistice line are no-fly zones, and the surroundings of airfields (within 9.3 km) are control zones, so check the Drone OneStop map before every flight.",
           "On this site, selecting a location in South Korea also shows no-fly zones, control zones, and other airspace layers in color on the map."
         ],
         "highlights": [
@@ -920,7 +920,8 @@
           "Whether a pilot certificate is needed, and which class, may depend on factors such as the type and weight of the drone. Check the details yourself on the Korea Transportation Safety Authority (KOTSA) pilot certificate page.",
           "Flying in the following places is restricted and needs permission from the regional aviation office or the Ministry of National Defense: within 9.3 km of an airfield (control zone), no-fly zones (near the armistice line and parts of central Seoul) and altitudes of 150 m or higher. Drones over 25 kg also need flight approval. According to Drone OneStop, a drone of 25 kg or less flown in daytime below 150 m outside control zones and no-fly zones does not need flight approval.",
           "Flying at night (sunset to sunrise) or beyond the distance where you can see the drone with your own eyes needs a special flight approval from the regional aviation office. Special flight approval is separate from ordinary flight approval.",
-          "Pilot conduct rules apply to everyone regardless of weight or purpose (Aviation Safety Act Article 129): do not drop objects, do not fly in a dangerous way over crowds or densely populated areas, do not fly so close to buildings that you could collide, do not fly under the influence of alcohol, and do not fly when you cannot see the drone. Violations can bring a fine of up to KRW 2 million."
+          "Pilot conduct rules apply to everyone regardless of weight or purpose (Aviation Safety Act Article 129): do not drop objects, do not fly in a dangerous way over crowds or densely populated areas, do not fly so close to buildings that you could collide, do not fly under the influence of alcohol, and do not fly when you cannot see the drone. Violations can bring a fine of up to KRW 2 million.",
+          "The Aviation Safety Act amendment in force since 17 September 2026 turned unapproved flying in a no-fly zone from an administrative fine into a criminal matter: up to one year in prison or a fine of up to KRW 10 million, where the old penalty was a fine of up to KRW 3 million. It is separate from the fine for breaking the pilot conduct rules, so check your approval status first when you fly near a no-fly zone."
         ],
         "checklist": [
           "Check your drone's maximum takeoff weight and how you use it (business or not) against Drone OneStop's registration FAQ.",
@@ -955,18 +956,20 @@
           "Drones weighing 100 g or more that are flown outdoors must be registered. Registration is valid for 3 years.",
           "You must display the registration ID on the aircraft and equip it with Remote ID.",
           "Flights near airports and at 150 m or higher above the ground or water are generally prohibited unless you coordinate with the authority and get approval. Around eight major airports, flights under the approach and transitional surfaces and above the airport grounds are also generally prohibited.",
-          "Permission or approval is also needed for flights over densely inhabited districts (DID), at night, beyond visual line of sight, within 30 m of people or objects, over event sites, when carrying dangerous goods or when dropping objects. Flying without the proper permission or approval can lead to imprisonment (拘禁刑) or a fine.",
+          "Permission or approval is also needed for flights over densely inhabited districts (DID), at night, beyond visual line of sight, within 30 m of people or objects, over event sites, when carrying dangerous goods or when dropping objects. One exception for the DID item: since 1 July 2026, areas zoned as exclusive industrial districts inside a DID no longer need DID permission, though the other conditions still apply. Flying without the proper permission or approval can lead to imprisonment (拘禁刑) or a fine.",
           "Drones with a total weight of 25 kg or more need third-party liability insurance when they apply for new permission or approval on or after 1 October 2025.",
           "DIPS 2.0 handles aircraft registration, flight permission and approval applications, flight plan notification and accident reports. An account takes a name, email and phone number, and identity is verified with a My Number Card (via Mynaportal) or gBizID, or with a passport as the registration portal's English guide says. The registration fee can be paid by credit card, internet banking, ATM or Pay-easy; check the official pages for the amount.",
           "Flights made under a permission or approval require a flight plan to be filed in DIPS 2.0 and a flight log to be kept. After any accident, whether or not the flight was a specified one, you must give assistance and report to the regional civil aviation bureau.",
-          "The registration portal's FAQ says that flying an unregistered aircraft can bring a fine of up to 500,000 yen or imprisonment of up to one year."
+          "The registration portal's FAQ says that flying an unregistered aircraft can bring a fine of up to 500,000 yen or imprisonment of up to one year.",
+          "The Small Unmanned Aircraft Flight Prohibition Act is a separate law from the Aviation Act. An amendment in force since 14 July 2026 widened the no-fly area around target facilities (important national facilities, defense facilities and the designated airports) to the premises plus roughly 1,000 m around them; for defense facilities that is up from about 300 m. You can still fly with the facility manager's consent and a prior notification to the prefectural public safety commission."
         ],
         "checklist": [
           "Register the drone, display the registration ID and set up Remote ID before the first flight.",
           "Check the surroundings of airports and densely inhabited districts (DID) on a map before you choose a flight location.",
           "If your flight is a specific flight, apply through DIPS 2.0 at least 10 business days ahead, and allow 3 to 4 weeks in total.",
           "Keep 30 m away from people and objects unless you have approval.",
-          "Set up your DIPS 2.0 account before planning the flight, with your name, email, phone number and an identity document (My Number Card, gBizID or passport) ready."
+          "Set up your DIPS 2.0 account before planning the flight, with your name, email, phone number and an identity document (My Number Card, gBizID or passport) ready.",
+          "Check whether your spot lies within about 1,000 m of a defense facility, an important national facility or a designated airport; if it does, get the manager's consent and notify the public safety commission (police) beforehand."
         ],
         "summaryTitle": "Japan drone rules in brief",
         "topics": [
@@ -981,7 +984,8 @@
           {
             "title": "No-fly airspace and airports",
             "from": [
-              2
+              2,
+              8
             ]
           },
           {
@@ -1071,13 +1075,15 @@
           "From 250 g you need an EU competence certificate. The A1/A3 certificate comes from an online course and exam (40 questions, at least 75% correct). Subcategory A2 requires the A1/A3 certificate, an additional theory exam at an LBA-approved test centre and a class C2 drone.",
           "Liability insurance is mandatory under § 43 of the Air Traffic Act (LuftVG). Flying without it is an administrative offence, and you must carry the insurance certificate.",
           "In the Open category, the maximum flight altitude is 120 m above ground.",
-          "Drones under 250 g need no exam, but their operators must still know and follow the rules."
+          "Drones under 250 g need no exam, but their operators must still know and follow the rules.",
+          "New DFS rules have applied since 6 August 2026 in the control zones (CTR) of the 15 airports where DFS provides aerodrome control, including Frankfurt, Munich, Berlin Brandenburg and Hamburg. Each CTR is split into four zones. In Zone 1, around the airfield and its runway approach lines, every flight needs an individual air traffic control clearance (FVK), requested through ais.dfs.de, with about 14 days to allow. In Zones 2 to 4 a general clearance applies if all conditions are met: at most 25 m in Zone 2 (within 4 km of the airfield reference point) and 45 m in Zone 3 (within 6 km), each measured above ground or airfield elevation, whichever is lower; in Zone 4 the higher of 100 m above airfield elevation or 50 m above ground; ground visibility of at least 800 m; no autonomous flight; and no more than 25 kg for a drone or 5 kg for a model aircraft. You get no traffic information from the tower and must give way to manned aircraft. Further airports are covered by a separate DFS Aviation Services notice (NfL 2026-1-3981); check DIPUL and the NfL before flying near any airport."
         ],
         "checklist": [
           "Check that your LBA registration is current and the e-ID is attached to the drone.",
           "Make sure your liability insurance covers drone flights, and carry the insurance certificate.",
           "Make sure you hold the competence certificate (A1/A3 or A2) that your drone requires. Drones under 250 g need no exam.",
-          "Check the DIPUL map for geographical zones before every flight, also in other EU countries where the rules can differ."
+          "Check the DIPUL map for geographical zones before every flight, also in other EU countries where the rules can differ.",
+          "Near one of the DFS-controlled airports, work out which CTR zone you are in and whether a general or an individual clearance applies before you plan the flight."
         ],
         "links": {
           "official": "LBA drone guidance",
@@ -1213,13 +1219,14 @@
         "highlights": [
           "Under 250 g (microdrones): no registration and no pilot certificate are required, but the other rules still apply, such as staying away from emergency sites and restricted airspace. The weight of anything attached, such as a camera or safety cage, counts; the remote controller does not.",
           "From 250 g up to 25 kg: the drone must be registered with Transport Canada and marked with its registration number. Penalties apply for flying an unregistered or unmarked drone.",
-          "Basic operations need the Pilot Certificate – Basic Operations (Small Basic online exam, minimum age 14, the certificate does not expire). Carry the certificate and your proof of registration. The Advanced certificate (minimum age 16) is needed for operations such as flying in controlled airspace or closer to people.",
+          "Basic operations need the Pilot Certificate – Basic Operations (Small Basic online exam, minimum age 14). The certificate stays valid only if you complete a recurrent training activity within 24 months of the issue date (Transport Canada's 2026–27 self-paced study program is one way), so check your date. Carry the certificate and your proof of registration. The Advanced certificate (minimum age 16) is needed for operations such as flying in controlled airspace or closer to people.",
           "To stay within basic operations, keep the drone in sight at all times, stay more than 30 m horizontally from any person, fly only in uncontrolled airspace, and stay more than 5.6 km (3 NM) from certified airports and more than 1.9 km (1 NM) from certified heliports. Within 5.6 km of a military aerodrome you need Department of National Defence permission.",
-          "Do not fly inside the security perimeter of an emergency response, or within 9.3 km (5 NM) of a wildfire. Takeoff and landing inside a national park are not permitted unless the park superintendent allows it. Flying near advertised outdoor events requires an SFOC, even for microdrones."
+          "Do not fly inside the security perimeter of an emergency response, or within 9.3 km (5 NM) of a wildfire. Takeoff and landing inside a national park are not permitted unless the park superintendent allows it. Flying near advertised outdoor events requires an SFOC, even for microdrones.",
+          "Since 4 November 2025 the rules beyond basic operations have widened: lower-risk beyond-visual-line-of-sight flights, extended visual line of sight and sheltered operations are permitted, and Advanced pilots may fly medium drones (heavier than 25 kg) within visual line of sight. A Pilot Certificate – Level 1 Complex Operations and an RPAS Operator Certificate (RPOC) exist for the more demanding work. None of this changes the basic-operations limits above."
         ],
         "checklist": [
           "Confirm your drone's operating weight, including any camera or other attachment, to see whether registration and a pilot certificate apply.",
-          "Check that the drone is registered and marked, and carry your pilot certificate and proof of registration.",
+          "Check that the drone is registered and marked, and carry your pilot certificate and proof of registration. Look at your 24-month recency date too.",
           "Survey the area and check the NRC Drone Site Selection Tool, NAV Drone and current NOTAMs before each flight. The NRC tool is a convenience tool only.",
           "Insurance is not required for standard operations but is recommended. For altitude limits and the rules for foreign operators, check Transport Canada's pages before you fly."
         ],
@@ -1290,7 +1297,8 @@
           "Controlled districts remain in seven provinces: Ubon Ratchathani, Si Sa Ket, Surin, Buri Ram, Sa Kaeo, Chanthaburi and Trat (specific districts in each). Recreational or tourism flights there are not generally permitted unless CAAT and the area owner specifically authorise them.",
           "Flight approval is requested on the UAS Portal before each flight, and the guidance describes submitting the area, date, time and purpose at least 3 days in advance and notifying the Anti-Drone Centre. No processing time is given, so do not leave it to the last day.",
           "Fly no higher than 90 m (300 ft), in daylight, within sight and out of clouds. Keep at least 30 m from people, vehicles and structures for drones under 2 kg, and at least 50 m for drones of 2–25 kg. Flights above 90 m or at night need prior written approval.",
-          "The 2025 guidance requires approval within 9 km of an airport, and the February 2026 notice treated a 9 km radius around 14 designated airports and airstrips as prohibited, so treat airport surroundings as off limits unless CAAT confirms otherwise. Flying over urban areas, gatherings, government buildings, hospitals and military zones needs authorisation, and violations can lead to up to one year in prison, a fine of up to 40,000 baht, or both."
+          "The 2025 guidance requires approval within 9 km of an airport, and the February 2026 notice treated a 9 km radius around 14 designated airports and airstrips as prohibited, so treat airport surroundings as off limits unless CAAT confirms otherwise. Flying over urban areas, gatherings, government buildings, hospitals and military zones needs authorisation, and violations can lead to up to one year in prison, a fine of up to 40,000 baht, or both.",
+          "CAAT's new announcement for drones up to 25 kg, in force since 17 May 2026, created a Specific Category for medium-risk flights: commercial work, filming, surveying, flights in restricted areas, or any flight that departs from the general conditions. Each such mission needs a risk assessment and CAAT approval through an online flight plan, pilots must complete CAAT-certified training (mandatory within a year), and every drone must be registered electronically with its number shown on the aircraft. Permits are now valid for five years instead of two, the 1,000,000 baht insurance minimum stays, and people licensed under the 2015 rules may keep flying until their permits expire. The reports on it do not describe a separate rule for tourists, so a visitor on a simple recreational flight should still follow the notices above and confirm with CAAT."
         ],
         "topics": [
           {
@@ -1305,7 +1313,8 @@
             "title": "What changed in 2026",
             "from": [
               3,
-              4
+              4,
+              8
             ]
           },
           {
@@ -1354,7 +1363,8 @@
           "The portal links to an active-area map for checking where you can fly. It is a reference only: if it differs from an official announcement, the announcement governs. When we checked, its data covered announcements up to 24 July 2026.",
           "The map combines three kinds of zones: airspace the CAA has announced as prohibited or restricted, including set distances around airports and airfields; areas that county and city governments close for public interest and safety; and areas the central authority asks local governments to announce.",
           "The map does not cover other laws. The portal gives the National Park Act and the Commercial Port Act as examples, so ask the relevant authority if you plan to fly in a park or a port. Government agencies, schools and legal persons need the relevant authority's consent before flying in a restricted area.",
-          "The portal reminds pilots that the Civil Aeronautics Act allows a fine of up to NT$1,500,000, and it warned of many violations near the Zengwen, Hushan and Baoshan reservoirs. It also posts temporary no-fly notices for events, so check it again shortly before you fly."
+          "The portal reminds pilots that the Civil Aeronautics Act allows a fine of up to NT$1,500,000, and it warned of many violations near the Zengwen, Hushan and Baoshan reservoirs. It also posts temporary no-fly notices for events, so check it again shortly before you fly.",
+          "Some rule changes are worth knowing. The minimum age to register a drone and to apply for a learner pilot certificate was lowered from 16 to 14. A drone of 1 kg or more with a navigation device must carry map software that actively limits or warns when it nears prohibited areas, restricted areas and airport surroundings, and for drones newly registered from 2026 that map data must also include the areas county and city governments have announced as closed. The rules also require a remote-identification (RF ID) function that meets the CAA's published specification."
         ],
         "topics": [
           {
@@ -1362,7 +1372,8 @@
             "from": [
               0,
               1,
-              2
+              2,
+              7
             ]
           },
           {
@@ -1471,10 +1482,10 @@
         "summaryTitle": "Two questions decide the Philippine rules",
         "summary": [
           "In the Philippines, remotely piloted aircraft are regulated by the Civil Aviation Authority of the Philippines (CAAP). Two questions settle most of what you need: is the flight commercial, and does the drone weigh 7 kg or more?",
-          "Commercial means any use for revenue. A commercial drone must be registered whatever its weight, and the operator needs a controller certificate and an RPAS operator certificate. Sports and recreational flying needs none of these until the drone reaches 7 kg."
+          "Commercial means any use for revenue. A commercial drone must be registered whatever its weight, and the operator needs a controller certificate and, according to CAAP's page, an RPAS operator certificate (the regulation text differs; details below). Sports and recreational flying needs none of these until the drone reaches 7 kg."
         ],
         "highlights": [
-          "A commercial operation, meaning use of a drone for revenue, needs registration of the drone (any weight), a Remote Pilot (Controller) Certificate and an RPAS operator certificate. CAAP's pages list the operator certificate but give no steps for it.",
+          "A commercial operation, meaning use of a drone for revenue, needs registration of the drone (any weight), a Remote Pilot (Controller) Certificate and an RPAS operator certificate. CAAP's pages list the operator certificate but give no steps for it. The July 2025 edition of PCAR Part 11 marks its RPAS operator certificate sections as deleted and asks for a Certificate of Authorization, a remote pilot licence and liability insurance for specific-category operations, so the web page and the regulation text do not match: ask CAAP which one applies before taking a paid job.",
           "A non-commercial flight for sports or recreation needs no registration or certificate unless the drone weighs 7 kg or more. From 7 kg, a drone must be registered and its operator needs a controller certificate, including custom-built drones.",
           "Registration is a paper process with an inspection. You request a registration marking by letter (with the model and serial number), wait for approval, pay the fee (the page lists Php 1,500 plus 12% VAT), and submit documents such as proof of ownership and an insurance policy. An inspection then checks the serial number and the marking before the certificate of registration is issued.",
           "To get a controller certificate you must be at least 18, have completed the manufacturer's training course for the type of drone, have at least 5 hours of experience outside controlled airspace, pass the RPAS exam and pass a demonstration flight. The certificate is valid for five years.",
@@ -1486,7 +1497,8 @@
           "If registration is required, start early: the process includes document review and an in-person inspection.",
           "Check the controller certificate requirements, including the manufacturer's training course and the 5 hours of experience.",
           "Apply for a Special Flight Permit if you plan to fly at night, out of sight, near an airport, over populated areas or above 400 ft AGL.",
-          "As a visitor, ask CAAP in advance whether and how you may fly, because its pages set out no visitor rules."
+          "As a visitor, ask CAAP in advance whether and how you may fly, because its pages set out no visitor rules.",
+          "For commercial work, ask CAAP whether an RPAS operator certificate or a Certificate of Authorization applies, because its web page and Part 11 differ."
         ],
         "links": {
           "official": "CAAP RPAS regulations",
@@ -1519,7 +1531,8 @@
           "The label cannot be printed at home. It is collected in person at the CAD headquarters, collected by an authorised representative with a signed letter, or posted to an address in Hong Kong by local surface mail. The CAD does not send labels overseas or by courier, and a hotel address needs a booking record.",
           "The maximum height is 300 ft (about 90 m) above the ground for drones above 250 g and 100 ft (about 30 m) for the standard 250 g class. Fly only in daylight, keep the drone in sight, and do not fly while a Rainstorm Warning, a Tropical Cyclone Warning or a Strong Monsoon Signal is in force.",
           "A Restricted Flying Zone may be entered only if the flight stays wholly inside an enclosed area. The CAD's examples include Victoria Harbour, Hong Kong International Airport and the area near the Cheung Chau helipad, and it asks pilots to check the eSUA drone map before each flight.",
-          "Do not fly over people who are not part of the flight, and stay out of the Prohibition Area near Penny's Bay (the CAD names Hong Kong Disneyland as an example). Flights must stay inside Hong Kong unless the CAD has given permission, and the CAD reminds pilots to respect the privacy and telecommunications ordinances."
+          "Do not fly over people who are not part of the flight, and stay out of the Prohibition Area near Penny's Bay (the CAD names Hong Kong Disneyland as an example). Flights must stay inside Hong Kong unless the CAD has given permission, and the CAD reminds pilots to respect the privacy and telecommunications ordinances.",
+          "Since 18 July 2025 the Small Unmanned Aircraft Order also covers drones above 25 kg and up to 150 kg (category C). The CAD requires its prior permission for every such operation, with third-party insurance of at least HK$15 million from 25 to 75 kg and HK$20 million from 75 to 150 kg. A typical travel drone is far below these weights."
         ],
         "topics": [
           {
@@ -1527,7 +1540,8 @@
             "from": [
               0,
               1,
-              2
+              2,
+              8
             ]
           },
           {

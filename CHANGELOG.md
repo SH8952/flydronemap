@@ -1,3 +1,18 @@
+## 2026-12-19 — 국가별 규정 페이지 최신화: 8개국(한국·일본·캐나다·필리핀·독일·대만·태국·홍콩) 5개 언어 문구 보강
+- 배경: "현재 구현된 국가 업데이트 여부 정밀 점검" 요청으로 15개국을 공식 자료 기준으로 확인한 결과, 수정 4개국(KR·JP·CA·PH)과 추가 6개국(DE·JP·CA·TW·TH·HK)이 필요하다고 보고했고, 사용자가 두 항목 모두 보강을 승인. 상시 규칙에 따라 모든 문구는 언어별 현지 맞춤으로 새로 씀(직역·같은 틀 금지).
+- 한국: 2026-09-17부터 비행금지구역 무승인 비행은 1년 이하 징역 또는 1천만 원 이하 벌금(이전 과태료 최대 300만 원)으로 바뀐 내용을 요약(summary)과 핵심 규정에 반영, 조종자 준수사항 위반 과태료 최대 200만 원은 유지.
+- 일본: DID 규정에 2026-07-01부터 공업 전용 지역은 DID 허가가 필요 없다는 예외 추가(다른 조건은 유지), 2026-07-14 개정 소형무인기 비행금지법의 대상시설 주변 금지구역(부지+약 1,000 m, 방위시설은 이전 약 300 m) 추가, 체크리스트 1개 추가. 지정 공항 수는 여전히 8곳이라 변경 없음.
+- 캐나다: "증명서는 만료되지 않는다"를 24개월 정기 훈련 요건으로 교체, 2025-11-04부터 시행된 저위험 BVLOS·EVLOS·차폐 운용 확대와 25 kg 초과 중형 드론(Advanced) 규정 추가, 체크리스트에 24개월 요건 반영.
+- 필리핀: CAAP 웹페이지(RPAS 운영자 증명)와 PCAR Part 11 2025년 7월판(운영자 증명 삭제, Certificate of Authorization 요구)이 서로 달라 단정하지 않고 두 내용을 병기, CAAP 확인 체크리스트 1개 추가.
+- 독일: 2026-08-06부터 DFS 관제 15개 공항 관제권(CTR)의 4개 구역별 규칙(1구역 개별 FVK, 2~4구역 일반 승인, 높이·시정·중량 조건; NfL 2026-1-3960)과 그 밖 공항(NfL 2026-1-3981) 안내 추가, 체크리스트 1개 추가.
+- 대만: 등록·학습 조종증 최소 연령 16→14세, 1 kg 이상 드론의 지오펜스 지도 소프트웨어(2026년 신규 등록분은 현·시 공고 금지구역 포함), RF ID 요건 추가. 시행일이 근거 자료에 없는 항목은 날짜를 쓰지 않음.
+- 태국: 2026-05-17 시행 CAAT 공고(25 kg 이하 특정 범주, 비행별 위험 평가·온라인 비행 계획 승인, CAAT 인증 교육, 전자 등록, 허가 2→5년, 보험 100만 바트 유지) 추가.
+- 홍콩: 2025-07-18부터 소형 무인항공기령이 25 kg 초과~150 kg(C 범주)까지 확대, 사전 허가·보험 하한(HK$1,500만/2,000만) 추가.
+- 방식: 변경 파일은 `messages/{ko,en,ja,es,de}.json` 5개뿐(코드·구조 데이터 `country-regulations.ts` 변경 없음). JSON을 다시 쓰지 않고 해당 국가 블록 안의 문자열만 원문 치환·배열 끝 추가 방식으로 수정해 다른 줄이 바뀌지 않게 함. 일본·대만·태국·홍콩은 소제목(topics) 묶음에 새 핵심 규정 번호를 추가해 화면에서 빠지지 않게 함.
+- 검증: 5개 JSON 파싱 정상, 백업과 비교해 8개국 외 변경 0, 8개국도 summary·highlights·checklist·topics 외 키 변경 0, 배열 길이와 topics 번호 유효성(누락 0) 확인, `git status` 변경은 messages 5개뿐(이 기록 전). 로컬(localhost) 화면 확인은 사용자 몫.
+- 한계: 15개국 공식 링크의 개별 생존 확인은 이번 범위에 포함하지 않음(점검 중 열어 본 페이지는 정상).
+- 롤백: `git revert <이번 커밋>`. 백업: `.backups/backup_20261219_140341_country-regulation-update_사전`.
+
 ## 2026-12-09 — 번역본 느낌 정리 6차(마무리): 스페인어·독일어 가이드 13편(26개 파일)을 현지 맞춤으로 다시 씀 — 73편 전체 완료
 - 배경: 1~5차에 이어 아직 다시 쓰지 않았던 마지막 13편을 한 번에 정리(사용자 지시: 한 번에 진행 후 푸시 준비). 이로써 es·de 가이드 73편 전부가 현지 맞춤 본문이 됨(사용자 상시 규칙: 모든 가이드·도구 텍스트는 같은 틀·대량 생산 느낌 없이 all 커스텀).
 - 대상 13편: best-practices-for-drone-firmware-updates, dew-point-and-drone-lens-fogging, dji-mini-3-pro-wind-resistance, dji-mini-5-pro-wind-resistance, faa-part-107-explained, flying-drones-in-national-parks-rules, fpv-drone-vs-camera-drone-differences, gps-jamming-and-spoofing-explained-for-drone-pilots, night-flying-rules-for-drone-pilots, packing-a-drone-travel-bag-checklist, understanding-us-airspace-classes, visibility-and-safe-drone-flight-standards, why-rain-is-dangerous-for-drone-flights (es·de 각 1개, 총 26개 파일).
