@@ -491,7 +491,7 @@ export const REGULATION_SOURCES: Record<
     { name: "Thailand Government — Flying a Drone in Thailand: Updated Guide for Tourists (from 6 Feb 2026)", url: "https://thailand.go.th/issue-focus-detail/flying-a-drone-in-thailand--updated-guide-for-tourists-from-6-feb-2026" },
     { name: "Thailand Government — Updated Guide for Tourists Regarding Flying a Drone in Thailand", url: "https://thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand" },
     { name: "Tourism Authority of Thailand (TAT) — Flying a Drone in Thailand: Updated Guide for Tourists", url: "https://www.tatnews.org/2026/06/flying-a-drone-in-thailand-updated-guide-for-tourists/" },
-    { name: "The Nation — Thailand tightens drone rules from May 17, 2026 (CAAT announcement, Specific Category)", url: "https://www.nationthailand.com/news/general/40066155" },
+    { name: "The Nation (news report on the CAAT announcement) — Thailand tightens drone rules from May 17, 2026", url: "https://www.nationthailand.com/news/general/40066155" },
   ],
   tw: [
     { name: "交通部民用航空局 — 無人機專區", url: "https://www.caa.gov.tw/article.aspx?a=188&lang=1" },
