@@ -1088,7 +1088,8 @@
         "links": {
           "official": "Información oficial de drones de la LBA",
           "registration": "Registro de operador (LBA)",
-          "airspaceMap": "Mapa de zonas geográficas de DIPUL"
+          "airspaceMap": "Mapa de zonas geográficas de DIPUL",
+          "flightApproval": "DFS: autorización de vuelo en zonas de control (FVK)"
         },
         "metaTitle": "Drones en Alemania: normativa y DIPUL",
         "metaDescription": "Normativa de drones en Alemania: marco EASA de la UE, registro ante el LBA y cómo consultar las zonas de restricción de vuelo en DIPUL antes de volar.",

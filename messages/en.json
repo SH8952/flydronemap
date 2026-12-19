@@ -1088,7 +1088,8 @@
         "links": {
           "official": "LBA drone guidance",
           "registration": "Operator registration (LBA)",
-          "airspaceMap": "DIPUL geographical zones map"
+          "airspaceMap": "DIPUL geographical zones map",
+          "flightApproval": "DFS flight clearance in control zones (FVK)"
         },
         "metaTitle": "Germany Drone Rules: EU Categories & DIPUL",
         "metaDescription": "Germany drone rules under the EU EASA framework: Open, Specific and Certified categories, LBA registration, and how to check DIPUL flight restriction zones.",

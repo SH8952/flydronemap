@@ -1094,7 +1094,8 @@
         "links": {
           "official": "LBA 드론 공식 안내",
           "registration": "운영자 등록(LBA)",
-          "airspaceMap": "DIPUL 지리적 구역 지도"
+          "airspaceMap": "DIPUL 지리적 구역 지도",
+          "flightApproval": "DFS 관제권 비행 승인(FVK) 안내"
         },
         "metaTitle": "독일 드론 규정: EU 카테고리와 DIPUL",
         "metaDescription": "독일 드론 규정: EU EASA 체계의 3개 카테고리, LBA 운영자 등록, 비행 전 DIPUL에서 비행제한·관제구역을 확인하는 방법을 안내합니다.",

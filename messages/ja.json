@@ -1088,7 +1088,8 @@
         "links": {
           "official": "LBAドローン公式情報",
           "registration": "運用者登録(LBA)",
-          "airspaceMap": "DIPUL地理的ゾーン地図"
+          "airspaceMap": "DIPUL地理的ゾーン地図",
+          "flightApproval": "DFS 管制圏での飛行承認(FVK)案内"
         },
         "metaTitle": "ドイツのドローン規制:EUカテゴリーとDIPUL",
         "metaDescription": "ドイツのドローン規制:EU共通のEASA規則の3カテゴリー、LBAへの運用者登録、飛行前にDIPULで飛行制限区域・管制区域を確認する方法を解説します。",

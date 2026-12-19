@@ -145,6 +145,11 @@ export const REGULATION_COUNTRIES: RegulationCountryDef[] = [
         key: "registration",
         url: "https://www.lba.de/DE/Drohnen/UAS_Betreiberregistrierung/UAS_Betreiberregistrierung_node.html",
       },
+      // 2026-12-19: 관제권(CTR) 비행의 FVK 신청 안내 — DFS 공식 "Anträge und Genehmigungen" 페이지(신청 양식 ais.dfs.de 연결).
+      {
+        key: "flightApproval",
+        url: "https://www.dfs.de/homepage/de/drohnenflug/antraege-und-genehmigungen/",
+      },
       {
         key: "airspaceMap",
         url: "https://www.dipul.de",
@@ -393,16 +398,21 @@ export const REGULATIONS_VERIFIED_ON_BY_COUNTRY: Partial<
 > = {
   fr: "2026-11-02",
   ch: "2026-11-02",
+  // 2026-12-19: 국가 규정 최신화 — 아래 7개국은 새로 반영한 내용의 근거 페이지(공식 자료·보도)를 이 날짜에 직접 열어 확인.
+  // 대만은 근거 페이지를 이번에 다시 열지 못해(민항국 본 사이트 robots 제한) 기존 확인일을 유지.
+  kr: "2026-12-19",
+  de: "2026-12-19",
+  ca: "2026-12-19",
   // 2026-12-08: 일본은 MLIT 등록 포털(영문)·DIPS 2.0 안내·비행 허가 안내 페이지를 직접 열어 DIPS 2.0 항목을 보강.
-  jp: "2026-12-08",
+  jp: "2026-12-19",
   // 2026-12-03: 1차 확대 5개국(각 공식 페이지를 이 날짜에 직접 열어 확인하고 작성)
   // 2026-12-07: 신청 전 점검 2차 — 태국·싱가포르·필리핀·홍콩은 공식 페이지를 다시 열어 보강.
   // 대만은 드론 포털만 열람 가능했고(민항국 본 사이트는 robots 제한) 기존 확인일을 유지.
-  th: "2026-12-07",
+  th: "2026-12-19",
   tw: "2026-12-03",
   sg: "2026-12-07",
-  ph: "2026-12-07",
-  hk: "2026-12-07",
+  ph: "2026-12-19",
+  hk: "2026-12-19",
 };
 
 export function getRegulationVerifiedOn(id: RegulationCountryId): string {
@@ -421,12 +431,16 @@ export const REGULATION_SOURCES: Record<
   kr: [
     { name: "드론원스톱 (국토교통부)", url: "https://drone.onestop.go.kr" },
     { name: "서울특별시 — 드론 비행 제한구역 안내", url: "https://news.seoul.go.kr/gov/archives/549810" },
+    { name: "서울특별시 — 비행금지구역 내 미승인 드론, 9월 17일부터 처벌 강화(한국교통안전공단 안내)", url: "https://news.seoul.go.kr/gov/?p=580601" },
   ],
   jp: [
     { name: "国土交通省 — 無人航空機の飛行ルール", url: "https://www.mlit.go.jp/koku/koku_fr10_000042.html" },
     { name: "国土交通省 — 無人航空機登録制度", url: "https://www.mlit.go.jp/koku/info/index.html" },
     { name: "国土交通省 — DIPS 2.0", url: "https://www.mlit.go.jp/koku/koku_ua_dips.html" },
     { name: "MLIT — Unmanned Aircraft Registration Web Portal (English)", url: "https://www.mlit.go.jp/koku/drone/en/" },
+    { name: "国土交通省 — 人口集中地区のうち工業専用地域の飛行(令和8年7月1日施行告示)", url: "https://www.mlit.go.jp/common/002009881.pdf" },
+    { name: "警察庁 — 小型無人機等飛行禁止法関係(令和8年改正)", url: "https://www.npa.go.jp/bureau/security/kogatamujinki/index.html" },
+    { name: "防衛省 — 小型無人機等飛行禁止法関係(対象防衛関係施設の周辺約1,000m)", url: "https://www.mod.go.jp/j/presiding/law/drone/index.html" },
   ],
   es: [
     { name: "AESA — Registro de operador de drones/UAS", url: "https://www.seguridadaerea.gob.es/en/ambitos/drones/registro-de-operador-de-drones-uas" },
@@ -437,6 +451,8 @@ export const REGULATION_SOURCES: Record<
   de: [
     { name: "LBA — Betreiberregistrierung", url: "https://www.lba.de/DE/Drohnen/UAS_Betreiberregistrierung/UAS_Betreiberregistrierung_node.html" },
     { name: "LBA — FAQ Drohnen", url: "https://www.lba.de/DE/Drohnen/FAQ/Uebersicht_FAQ_node.html" },
+    { name: "DFS — Anträge und Genehmigungen (Flüge in Kontrollzonen, NfL 2026-1-3960)", url: "https://www.dfs.de/homepage/de/drohnenflug/antraege-und-genehmigungen/" },
+    { name: "DFS Aviation Services — New regulations for drone flights in controlled airspace in Germany (NfL 2026-1-3981)", url: "https://dfs-as.aero/en/new-regulations-for-drone-flights-in-controlled-airspace-in-germany/" },
   ],
   fr: [
     { name: "DGAC — Exploitation de drones en catégorie ouverte", url: "https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte" },
@@ -462,6 +478,8 @@ export const REGULATION_SOURCES: Record<
     { name: "Transport Canada — Drone operation categories and pilot certificates", url: "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/drone-operation-categories-pilot-certificates" },
     { name: "Transport Canada — Registering your drone", url: "https://tc.canada.ca/en/aviation/drone-safety/registering-your-drone" },
     { name: "Transport Canada — Where to fly your drone", url: "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/where-fly-your-drone" },
+    { name: "Transport Canada — 2025 Summary of changes to Canada's drone regulations", url: "https://tc.canada.ca/en/aviation/drone-safety/2025-summary-changes-canada-drone-regulations" },
+    { name: "Transport Canada — Keep your drone pilot skills up to date (24-month recency)", url: "https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing/keep-your-drone-pilot-skills" },
   ],
   au: [
     { name: "CASA — Drone safety rules", url: "https://www.casa.gov.au/drones/drone-rules/drone-safety-rules" },
@@ -473,6 +491,7 @@ export const REGULATION_SOURCES: Record<
     { name: "Thailand Government — Flying a Drone in Thailand: Updated Guide for Tourists (from 6 Feb 2026)", url: "https://thailand.go.th/issue-focus-detail/flying-a-drone-in-thailand--updated-guide-for-tourists-from-6-feb-2026" },
     { name: "Thailand Government — Updated Guide for Tourists Regarding Flying a Drone in Thailand", url: "https://thailand.go.th/issue-focus-detail/updated-guide-for-tourists-regarding-flying-a-drone-in-thailand" },
     { name: "Tourism Authority of Thailand (TAT) — Flying a Drone in Thailand: Updated Guide for Tourists", url: "https://www.tatnews.org/2026/06/flying-a-drone-in-thailand-updated-guide-for-tourists/" },
+    { name: "The Nation — Thailand tightens drone rules from May 17, 2026 (CAAT announcement, Specific Category)", url: "https://www.nationthailand.com/news/general/40066155" },
   ],
   tw: [
     { name: "交通部民用航空局 — 無人機專區", url: "https://www.caa.gov.tw/article.aspx?a=188&lang=1" },
@@ -494,10 +513,12 @@ export const REGULATION_SOURCES: Record<
     { name: "CAAP — Remotely Piloted Aircraft Registration", url: "https://caap.gov.ph/rpa-registration-2" },
     { name: "CAAP — Remotely Piloted Aircraft Controller Certificate", url: "https://www.caap.gov.ph/rpa-controller-certificate/" },
     { name: "CAAP — Types of Operations", url: "https://www.caap.gov.ph/types-of-operations/" },
+    { name: "CAAP — PCAR Part 11, Aerial Work and Operating Limitations (July 2025 Edition)", url: "https://www.caap.gov.ph/wp-content/uploads/2025/07/PART-11-Aerial-Work-and-Operating-Limitations-for-Non-Type-Certificated-Aircraft.pdf" },
   ],
   hk: [
     { name: "CAD — Regulatory Requirements (small unmanned aircraft)", url: "https://www.cad.gov.hk/english/sua_overview_regulatoryreq.html" },
     { name: "CAD — General Safety Guidelines for Flying SUA", url: "https://www.cad.gov.hk/english/sua_safetyreg_safetyguidelines.html" },
     { name: "CAD — Tips for Visitors", url: "https://cad.gov.hk/english/sua_tipsforvisitors.html" },
+    { name: "CAD — AC-014 Permission for Category C Small Unmanned Aircraft Operations", url: "https://www.cad.gov.hk/documents/AC-014.pdf" },
   ],
 };

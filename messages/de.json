@@ -1088,7 +1088,8 @@
         "links": {
           "official": "LBA-Drohnenleitfaden",
           "registration": "Betreiberregistrierung (LBA)",
-          "airspaceMap": "DIPUL-Geografiezonenkarte"
+          "airspaceMap": "DIPUL-Geografiezonenkarte",
+          "flightApproval": "DFS: Freigabe in Kontrollzonen (FVK)"
         },
         "metaTitle": "Deutschland: Drohnenregeln & DIPUL-Karte",
         "metaDescription": "Drohnenregeln in Deutschland: EU-EASA-Rahmen mit drei Kategorien, Registrierung beim LBA und Prüfung von Flugbeschränkungs- und Kontrollzonen über DIPUL.",
