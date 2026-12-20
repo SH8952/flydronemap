@@ -90,3 +90,16 @@ export async function incrementBotCounts(): Promise<VisitorCounts> {
   await upstash("expire", dailyKey, DAILY_TTL_SECONDS);
   return { daily, total };
 }
+
+/**
+ * Server-side bot page hit (added 2026-12-21). Called from the proxy for bot
+ * page requests, so crawlers that never run the page's client JS are counted
+ * too. Increments the same keys as incrementBotCounts but returns nothing and
+ * only sets the TTL when the daily key was just created (saves one command).
+ */
+export async function recordBotPageHit(): Promise<void> {
+  const dailyKey = BOT_DAILY_KEY_PREFIX + todayKstDateString();
+  const daily = await upstash("incr", dailyKey);
+  await upstash("incr", BOT_TOTAL_KEY);
+  if (daily === 1) await upstash("expire", dailyKey, DAILY_TTL_SECONDS);
+}

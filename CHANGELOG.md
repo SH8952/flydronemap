@@ -1,3 +1,11 @@
+## 2026-12-21 — 봇 카운터를 서버 집계로 전환(ExifLens 12/19 방식 이식) + googleother 보강
+- 배경: 푸터 봇 수는 페이지 JS를 실행하는 봇만 잡아 실제 봇 방문 대부분이 빠졌다. ExifLens에서 검증된 서버 측 집계를 FlyDroneMap에 적용(사용자 승인, 읽기 전용 점검 후 진행). 12/20 Vercel 기준 봇 요청 약 1,486건/일, Redis 추가 명령은 최대 하루 약 3,000개 예상.
+- 변경: `src/lib/bot-detect.ts` 신설(공용 판별 정규식, googleother 추가), `src/lib/visitor-counter.ts`에 `recordBotPageHit()` 추가, `src/proxy.ts`에 봇 분기(언어 접두사 페이지·정적 파일 제외, 로컬 제외, `event.waitUntil`) + matcher 봇 항목 추가(5개 언어 ko|en|ja|es|de), `src/app/api/visitor-count/route.ts`는 정규식을 공용 파일로 옮기고 봇의 중복 증가를 제거.
+- 의도적으로 가져오지 않은 것: ExifLens의 307→308 리다이렉트 코드(FlyDroneMap 범위 밖).
+- 검증: `tsc --noEmit` 오류 0, 봇/사람 UA 샘플로 판별 정규식과 matcher 정규식 일치 확인(DaumApps 사용자는 봇 아님). 맥북이 아닌 환경이라 `next dev` 실행은 불가했으므로 localhost 화면 확인은 사용자 몫.
+- 주의: matcher의 봇 이름 목록은 `bot-detect.ts`와 수동으로 맞춰야 함. 언어 추가 시 proxy.ts의 (ko|en|ja|es|de) 위치와 `LOCALE_PAGE_PATH`도 함께 수정.
+- 롤백: `git revert <이번 커밋>`. 백업: `_backups/botcounter-*`.
+
 ## 2026-12-19 — 국가 규정 페이지 문구 정리 3건(일본·홍콩·태국 출처 표기)
 - 배경: 배포 사이트 확인에서 발견된 기존 문구 문제를 사용자 승인으로 수정.
 - 일본(ja): 같은 페이지에서 DIPS 신청 기한이 "10開庁日前"(요약)과 "10営業日前"(체크리스트)로 달라, 국토교통성 표기에 맞춰 체크리스트를 "10開庁日前"으로 통일.
