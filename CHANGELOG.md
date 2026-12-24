@@ -1,3 +1,11 @@
+## 2026-12-24 — 방문자 카운터를 "하루 1방문자" 기준으로 변경 (ExifLens 방식 이식, 로컬 확인 대기)
+- 배경: 푸터 Today가 페이지 로드 횟수(새로고침·페이지 이동마다 +1)라 실제 방문자 수로 읽히지 않음. ExifLens 12/24 변경과 동일하게 적용.
+- 변경: 페이지를 열 때는 숫자만 읽고(GET, 증가 없음), 첫 사람 행동(클릭·터치·키·스크롤·마우스 이동) 때 POST로 집계. 같은 브라우저는 KST 하루 1회만 집계(`v_seen` 쿠키, 자정 만료). 기존 누적(Total)은 유지, 새 기준은 12/25(KST)부터 비교.
+- 봇 보강: 페이지가 30초 보이는데 행동이 없으면 봇 카운터에만 +1(사람 수 미포함). 알려진 봇 UA·관리자 쿠키·로컬은 기존대로 미집계. POST는 same-origin만 허용.
+- 파일: `src/app/api/visitor-count/route.ts`, `src/lib/visitor-counter.ts`(KST 헬퍼 추가), `src/components/visitor-counter.tsx`.
+- 검증: tsc·eslint 통과. 로컬은 집계 제외라 푸터 표시만 확인 가능.
+- 백업: `_backups/visitor-counter-daily_20261224_142918`.
+
 ## 2026-12-21 — 봇 카운터를 서버 집계로 전환(ExifLens 12/19 방식 이식) + googleother 보강
 - 배경: 푸터 봇 수는 페이지 JS를 실행하는 봇만 잡아 실제 봇 방문 대부분이 빠졌다. ExifLens에서 검증된 서버 측 집계를 FlyDroneMap에 적용(사용자 승인, 읽기 전용 점검 후 진행). 12/20 Vercel 기준 봇 요청 약 1,486건/일, Redis 추가 명령은 최대 하루 약 3,000개 예상.
 - 변경: `src/lib/bot-detect.ts` 신설(공용 판별 정규식, googleother 추가), `src/lib/visitor-counter.ts`에 `recordBotPageHit()` 추가, `src/proxy.ts`에 봇 분기(언어 접두사 페이지·정적 파일 제외, 로컬 제외, `event.waitUntil`) + matcher 봇 항목 추가(5개 언어 ko|en|ja|es|de), `src/app/api/visitor-count/route.ts`는 정규식을 공용 파일로 옮기고 봇의 중복 증가를 제거.

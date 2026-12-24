@@ -21,7 +21,7 @@ const DAILY_TTL_SECONDS = 60 * 60 * 24 * 2;
 // GA4's "reporting time zone" and most visitor-counter tools work, so
 // every visitor sees the same "today" number regardless of where they are
 // (researched/confirmed with the user before implementing this way).
-function todayKstDateString(): string {
+export function todayKstDateString(): string {
   const kst = new Date(Date.now() + 9 * 60 * 60 * 1000);
   return kst.toISOString().slice(0, 10); // YYYY-MM-DD
 }
@@ -102,4 +102,15 @@ export async function recordBotPageHit(): Promise<void> {
   const daily = await upstash("incr", dailyKey);
   await upstash("incr", BOT_TOTAL_KEY);
   if (daily === 1) await upstash("expire", dailyKey, DAILY_TTL_SECONDS);
+}
+
+/** Seconds left until the next KST midnight (used as the daily cookie lifetime). */
+export function secondsUntilKstMidnight(): number {
+  const kstNow = new Date(Date.now() + 9 * 60 * 60 * 1000);
+  const next = Date.UTC(
+    kstNow.getUTCFullYear(),
+    kstNow.getUTCMonth(),
+    kstNow.getUTCDate() + 1,
+  );
+  return Math.max(60, Math.ceil((next - kstNow.getTime()) / 1000));
 }
